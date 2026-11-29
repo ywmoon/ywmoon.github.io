@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[테크 딥다이브] GS 동해 2.4GW AI 데이터센터와 도쿄전력 86조 투자로 본 발전원 인접형 기가와트 전력망 및 해수 열교환 아키텍처</title>
+  <meta name="description" content="인공지능 모델의 파라미터 확장과 추론 트래픽의 상시화가 맞물리면서 데이터센터의 용량 단위가 메가와트(MW)에서 기가와트(GW)로 전환되고 있다. 최근 GS그룹이 강원도 동해시 북평제2일반산업단지에서 총 2.4GW(1단계 1.2GW, 2029년 준공 목표) 규모의 인공지능 데이터센터(AIDC) 착공에 돌입한 것과 일본 도쿄전력(TEPCO)이 하이퍼스케일 AI" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://ywmoon.github.io/article/2026-11-30-deepdive-gw-scale-aidc-grid-seawater-architecture/" />
+  <!-- OpenGraph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="[테크 딥다이브] GS 동해 2.4GW AI 데이터센터와 도쿄전력 86조 투자로 본 발전원 인접형 기가와트 전력망 및 해수 열교환 아키텍처" />
+  <meta property="og:description" content="인공지능 모델의 파라미터 확장과 추론 트래픽의 상시화가 맞물리면서 데이터센터의 용량 단위가 메가와트(MW)에서 기가와트(GW)로 전환되고 있다. 최근 GS그룹이 강원도 동해시 북평제2일반산업단지에서 총 2.4GW(1단계 1.2GW, 2029년 준공 목표) 규모의 인공지능 데이터센터(AIDC) 착공에 돌입한 것과 일본 도쿄전력(TEPCO)이 하이퍼스케일 AI" />
+  <meta property="og:url" content="https://ywmoon.github.io/article/2026-11-30-deepdive-gw-scale-aidc-grid-seawater-architecture/" />
+  <meta property="og:image" content="https://ywmoon.github.io/assets/avatar.jpg" />
+  <meta property="og:site_name" content="Datacenter InfraOps &amp; Cloud Industry Notes" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="[테크 딥다이브] GS 동해 2.4GW AI 데이터센터와 도쿄전력 86조 투자로 본 발전원 인접형 기가와트 전력망 및 해수 열교환 아키텍처" />
+  <meta name="twitter:description" content="인공지능 모델의 파라미터 확장과 추론 트래픽의 상시화가 맞물리면서 데이터센터의 용량 단위가 메가와트(MW)에서 기가와트(GW)로 전환되고 있다. 최근 GS그룹이 강원도 동해시 북평제2일반산업단지에서 총 2.4GW(1단계 1.2GW, 2029년 준공 목표) 규모의 인공지능 데이터센터(AIDC) 착공에 돌입한 것과 일본 도쿄전력(TEPCO)이 하이퍼스케일 AI" />
+  <meta name="twitter:image" content="https://ywmoon.github.io/assets/avatar.jpg" />
+  <!-- Structured Data: Google Schema.org (Article) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "[테크 딥다이브] GS 동해 2.4GW AI 데이터센터와 도쿄전력 86조 투자로 본 발전원 인접형 기가와트 전력망 및 해수 열교환 아키텍처",
+  "description": "인공지능 모델의 파라미터 확장과 추론 트래픽의 상시화가 맞물리면서 데이터센터의 용량 단위가 메가와트(MW)에서 기가와트(GW)로 전환되고 있다. 최근 GS그룹이 강원도 동해시 북평제2일반산업단지에서 총 2.4GW(1단계 1.2GW, 2029년 준공 목표) 규모의 인공지능 데이터센터(AIDC) 착공에 돌입한 것과 일본 도쿄전력(TEPCO)이 하이퍼스케일 AI",
+  "datePublished": "2026-11-30T05:45:00+09:00",
+  "dateModified": "2026-11-30 05:42:00+09:00",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ywmoon.github.io/article/2026-11-30-deepdive-gw-scale-aidc-grid-seawater-architecture/"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "James Moon (문연욱)",
+    "jobTitle": "AWS Data Center Engineering Operations Cluster Manager",
+    "url": "https://www.linkedin.com/in/ywmoon"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "James Moon",
+    "url": "https://ywmoon.github.io",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ywmoon.github.io/assets/avatar.jpg"
+    }
+  },
+  "image": "https://ywmoon.github.io/assets/avatar.jpg",
+  "keywords": "테크딥다이브, 기가와트데이터센터, 초고압수전계통, 해수열교환, 데이터센터"
+}
+  </script>
+  <!-- Instant redirect for real users -->
+  <meta http-equiv="refresh" content="0; url=https://ywmoon.github.io/#article/2026-11-30-deepdive-gw-scale-aidc-grid-seawater-architecture" />
+  <script>window.location.replace('https://ywmoon.github.io/#article/2026-11-30-deepdive-gw-scale-aidc-grid-seawater-architecture');</script>
+</head>
+<body></body>
+</html>

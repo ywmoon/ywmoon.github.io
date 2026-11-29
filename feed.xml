@@ -5,8 +5,56 @@
     <link>https://ywmoon.github.io</link>
     <description>글로벌 AI 데이터센터 전력망, 냉각, 클라우드 인프라 엔지니어링 데일리 트렌드</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 27 Nov 2026 05:41:50 -0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:42:18 -0000</lastBuildDate>
     <atom:link href="https://ywmoon.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[월간 인프라 결산] 분기 279조 CapEx 총력전과 미·중 AI 공급망 봉쇄, K-인프라 2.4GW 착공 및 우주·방산 데이터센터 대전환</title>
+      <link>https://ywmoon.github.io/article/2026-11-30-monthly-recap-hyperscale-capex-geopolitics-gw-grid-recap/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-30-monthly-recap-hyperscale-capex-geopolitics-gw-grid-recap/</guid>
+      <pubDate>Mon, 30 Nov 2026 05:47:00 +0900</pubDate>
+      <category>Monthly Recap</category>
+      <description>MONTHLY INFRASTRUCTURE MEGA-TREND RECAP (2026.11.17 ~ 11.30) 자본 회전율 전쟁과 지정학적 공급망 재편, 기가와트(GW)급 오프그리드·우주 영토로의 인프라 패러다임 전환 글로벌 분기 CapEx: $208.7B (279.3조 원) 엔비디아 3Q 매출: $115.8B (+103%) GS 동해 AIDC: 2.4GW</description>
+    </item>
+    <item>
+      <title>[2026.11.30] 글로벌 인프라 브리핑: 동해 2.4GW AI 데이터센터 착공 &amp; 빅테크 279조 투자와 전력·보안 변수</title>
+      <link>https://ywmoon.github.io/article/2026-11-30-daily-infraops-briefing/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-30-daily-infraops-briefing/</guid>
+      <pubDate>Mon, 30 Nov 2026 05:46:00 +0900</pubDate>
+      <category>Daily Briefing</category>
+      <description>국내 최초 GW급 AI 데이터센터 착공: GS그룹이 강원도 동해 북평제2산단에서 총 2.4GW 계획 중 1단계 1.2GW 규모 AI 데이터센터 공사에 돌입했습니다. 자체 투자비 30조 원, 반도체 포함 생태계 규모는 최대 120조 원으로 추산됩니다. 빅테크 CapEx 부담과 수주잔고 방어: 글로벌 빅테크가 한 분기에만 2,087억 달러(약 279.34조 원</description>
+    </item>
+    <item>
+      <title>[테크 딥다이브] GS 동해 2.4GW AI 데이터센터와 도쿄전력 86조 투자로 본 발전원 인접형 기가와트 전력망 및 해수 열교환 아키텍처</title>
+      <link>https://ywmoon.github.io/article/2026-11-30-deepdive-gw-scale-aidc-grid-seawater-architecture/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-30-deepdive-gw-scale-aidc-grid-seawater-architecture/</guid>
+      <pubDate>Mon, 30 Nov 2026 05:45:00 +0900</pubDate>
+      <category>Tech Deep Dive</category>
+      <description>인공지능 모델의 파라미터 확장과 추론 트래픽의 상시화가 맞물리면서 데이터센터의 용량 단위가 메가와트(MW)에서 기가와트(GW)로 전환되고 있다. 최근 GS그룹이 강원도 동해시 북평제2일반산업단지에서 총 2.4GW(1단계 1.2GW, 2029년 준공 목표) 규모의 인공지능 데이터센터(AIDC) 착공에 돌입한 것과 일본 도쿄전력(TEPCO)이 하이퍼스케일 AI</description>
+    </item>
+    <item>
+      <title>[2026.11.30] [10-Min English Podcast] Donghae 2.4GW Groundbreaking, $208.7B CapEx Cash Burn, and AWS re:Invent 2026</title>
+      <link>https://ywmoon.github.io/article/2026-11-30-10min-tech-podcast/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-30-10min-tech-podcast/</guid>
+      <pubDate>Mon, 30 Nov 2026 05:44:00 +0900</pubDate>
+      <category>Podcast</category>
+      <description>오늘의 10분 심층 팟캐스트는 국내 최초 기가와트급 AI 데이터센터인 GS 동해 2.4GW 프로젝트 착공(1단계 1.2GW, 총 생태계 120조 원)과 보령·안산·CXL 메모리 혁신을 시작으로, 분기 2,087억 달러(약 279조 원) 투자 속 알파벳·메타의 잉여현금흐름 적자 전환 및 아마존 13동 매각과 네오클라우드 자금 공백을 분석합니다. 이어 일본 도</description>
+    </item>
+    <item>
+      <title>[인프라 용어사전] 해수 냉각 (Seawater Cooling) - 기가와트급 AI 데이터센터의 열관리 해법</title>
+      <link>https://ywmoon.github.io/article/2026-11-30-glossary-seawater-cooling/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-30-glossary-seawater-cooling/</guid>
+      <pubDate>Mon, 30 Nov 2026 05:43:00 +0900</pubDate>
+      <category>Terminology</category>
+      <description>카테고리: 냉각(Cooling) | 핵심 키워드: 판형 열교환기, 프리쿨링, 온배수 관리, 기가와트급 AIDC 해수 냉각(Seawater Cooling) 은 데이터센터 내부의 고집적 서버와 AI 가속기에서 발생한 대규모 열에너지를 인근 바다의 저온 해수와 열교환하여 외부로 방출하는 인프라 냉각 아키텍처입니다. 쉽게 비유하자면, 수천 대의 고성능 자동차 엔진</description>
+    </item>
+    <item>
+      <title>DC InfraOps Trends - 2026년 11월 30일</title>
+      <link>https://ywmoon.github.io/article/2026-11-30-dc-infraops-trends-report/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-30-dc-infraops-trends-report/</guid>
+      <pubDate>Mon, 30 Nov 2026 05:42:00 +0900</pubDate>
+      <category>Newsletter</category>
+      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. GS 동해 2.4GW AI 데이터센터 120조 착공과 보령 100MW·안산 가스터빈 수주 및 국내 메가 인프라 생태계 확장 | 국내 최초의 기가와트(GW)급 인공지능 데이터센터(AIDC) 메가프로젝트인 동해 GS AI 데이터센터가 1단계 1.2G... ͏</description>
+    </item>
     <item>
       <title>[주간 인프라 결산] 미 해외 DC 과세·동남아 GPU 차단발 65.8조 여신 쇼크와 AWS 2,000억 달러 에이전틱 인프라·스페이스X 우주 궤도 전환</title>
       <link>https://ywmoon.github.io/article/2026-11-27-weekly-recap-hyperscale-capex-grid-bottleneck-recap/</link>
@@ -1158,54 +1206,6 @@
       <pubDate>Tue, 20 Oct 2026 06:00:00 +0900</pubDate>
       <category>Tech Deep Dive</category>
       <description>Deep Dive Tech Column폐쇄 화력발전소 부지와 12기 SMR의 결합: 아마존이 제시한 AI 데이터센터 ‘그리드 큐(Queue) 우회’와 온사이트 기저전력 아키텍처송전망 증설 지연에 따른 하이퍼스케일러의 프로젝트 이탈이 가시화되는 가운데, 탈석탄 브라운필드 인프라와 4세대 소형모듈원자로(SMR)를 직결하여 계통 연계 병목을 돌파하는 새로운 엔지</description>
-    </item>
-    <item>
-      <title>[2026.10.20] [10-Min English Podcast] The Grid Reality Check: Contract Terminations, Nuclear Baseload Pivots, and Physical Hardening in AI Infrastructure</title>
-      <link>https://ywmoon.github.io/article/2026-10-20-10min-tech-podcast/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-20-10min-tech-podcast/</guid>
-      <pubDate>Tue, 20 Oct 2026 05:59:00 +0900</pubDate>
-      <category>Podcast</category>
-      <description>오늘의 10분 심층 팟캐스트는 마이크로소프트의 영국 엔스케일 20억 파운드 데이터센터 임대 계약 철회와 네오클라우드 IPO 위기, 아마존과 엑스에너지의 인디애나주 960MW SMR 프로젝트를 비롯한 온사이트 기저전원 내재화, 미국 전역 47개 프로젝트의 차질과 지자체 인허가 동결, 러-우 전쟁에서 현실화된 메가 데이터센터 물리적 타격과 글로벌 소버린 방호</description>
-    </item>
-    <item>
-      <title>[인프라 용어사전] 스위치기어 (Switchgear) - AI 데이터센터의 전력 제어 및 배전 안전 관문</title>
-      <link>https://ywmoon.github.io/article/2026-10-20-glossary-electrical-switchgear/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-20-glossary-electrical-switchgear/</guid>
-      <pubDate>Tue, 20 Oct 2026 05:58:00 +0900</pubDate>
-      <category>Terminology</category>
-      <description>스위치기어(Switchgear)는 데이터센터 인프라로 유입되는 전력을 분배하고, 이상 전류나 과부하 발생 시 회로를 즉각 차단하여 하부 IT 랙과 무정전 전원장치(UPS) 등의 핵심 설비를 보호하는 전력 개폐 및 보호 장치 어셈블리입니다. 공항의 출입국 심사대와 보안 게이트가 승객의 흐름을 안전하게 통제하듯, 스위치기</description>
-    </item>
-    <item>
-      <title>DC InfraOps Trends - 2026년 10월 20일</title>
-      <link>https://ywmoon.github.io/article/2026-10-20-dc-infraops-trends-report/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-20-dc-infraops-trends-report/</guid>
-      <pubDate>Tue, 20 Oct 2026 05:57:00 +0900</pubDate>
-      <category>Newsletter</category>
-      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 전력망 연계 지연에 따른 계약 철회 파장과 네오클라우드 IPO 위기 및 자구책 영국 국영 전력망(National Grid)의 송전 용량 포화와 계통 연계 지연이 2030년대까지 장기화될 것이라는 우려가 현실화되자 , 마이크로소프트(MS)가 영국 ... ͏</description>
-    </item>
-    <item>
-      <title>[2026.10.19] 글로벌 인프라 브리핑: 전력망 병목에 따른 하이퍼스케일러 계약 철회 &amp; 전시 하이브리드 표적이 된 물리적 설비</title>
-      <link>https://ywmoon.github.io/article/2026-10-19-daily-infraops-briefing/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-19-daily-infraops-briefing/</guid>
-      <pubDate>Mon, 19 Oct 2026 06:05:00 +0900</pubDate>
-      <category>Daily Briefing</category>
-      <description>Daily InfraOps Digest글로벌 클라우드 &amp; 데이터센터 인프라 핵심 동향 리포트발행일자: 2026년 10월 19일 | 작성: IT 인프라 전문 테크 에디터📌 오늘의 핵심 관전 포인트 (Key Highlights)전력망 병목에 따른 하이퍼스케일러 계약 철회: 영국 내 송전망 접속 지연(최대 2030년대)으로 마이크로소프트의 엔스케일 에식스 캠퍼스</description>
-    </item>
-    <item>
-      <title>[테크 딥다이브] 전력 계통 연계 병목과 AIDC 개발 리스크: MS-엔스케일 계약 파기가 드러낸 인프라 PF 및 공급망 구조의 균열</title>
-      <link>https://ywmoon.github.io/article/2026-10-19-deepdive-hyperscale-grid-bottleneck-nscale-datacenter/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-19-deepdive-hyperscale-grid-bottleneck-nscale-datacenter/</guid>
-      <pubDate>Mon, 19 Oct 2026 06:04:00 +0900</pubDate>
-      <category>Tech Deep Dive</category>
-      <description>글로벌 인공지능(AI) 인프라 확장이 전례 없는 구조적 장벽에 직면했습니다. 연산 가속기 칩의 공급 부족을 넘어, 송배전망의 '계통 연계 대기열(Interconnection Queue)' 적체가 기가와트(GW)급 메가 프로젝트의 물리적 존립을 위협하고 있습니다. 마이크로소프트의 영국 대규모 데이터센터 임대 계약 철회와 북미 47개 프로젝트의 제동은 '선(先</description>
-    </item>
-    <item>
-      <title>[2026.10.19] [10-Min English Podcast] Grid Saturation, Kinetic Vulnerabilities, and Hyperscale Infrastructure Realignment</title>
-      <link>https://ywmoon.github.io/article/2026-10-19-10min-tech-podcast/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-19-10min-tech-podcast/</guid>
-      <pubDate>Mon, 19 Oct 2026 06:03:00 +0900</pubDate>
-      <category>Podcast</category>
-      <description>오늘의 10분 심층 팟캐스트는 영국 내셔널그리드 연계 지체로 인한 마이크로소프트의 에식스주 Nscale 계약 철회 및 북미 47개 프로젝트 차질, 우크라이나의 대규모 드론 공습으로 인한 러시아 VKontakte 메가 데이터센터 직격과 물리적 안보 위협, 중앙 송전망 병목을 우회하는 니소스 1.1GW 장기 PPA 및 구글 텍사스 온사이트 태양광·BESS 구축</description>
     </item>
   </channel>
 </rss>
