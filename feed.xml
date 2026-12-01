@@ -5,8 +5,48 @@
     <link>https://ywmoon.github.io</link>
     <description>글로벌 AI 데이터센터 전력망, 냉각, 클라우드 인프라 엔지니어링 데일리 트렌드</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 01 Dec 2026 07:02:12 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:12:59 -0000</lastBuildDate>
     <atom:link href="https://ywmoon.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[2026.12.02] 글로벌 인프라 브리핑: AWS 리인벤트 2026 AI 에이전트 인프라 재편 &amp; 국내외 메가 데이터센터 투자 가속</title>
+      <link>https://ywmoon.github.io/article/2026-12-02-daily-infraops-briefing/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-02-daily-infraops-briefing/</guid>
+      <pubDate>Wed, 02 Dec 2026 06:16:00 +0900</pubDate>
+      <category>Daily Briefing</category>
+      <description>2026년 12월 2일 글로벌 IT 인프라 시장은 인공지능(AI) 에이전트 시대에 맞춘 하이퍼스케일러의 클라우드 아키텍처 전면 개편과, 대규모 연산 수요를 뒷받침하기 위한 국내외 전력·냉각·데이터센터 투자 확대가 동시에 전개되고 있습니다. 미국 라스베이거스에서 열린 ‘AWS 리인벤트(re:Invent) 2026’을 기점으로 클라우드 설계 기준이 인간에서 A</description>
+    </item>
+    <item>
+      <title>[테크 딥다이브] 에이전트 슈퍼 유저 시대의 추론 아키텍처: AWS 트레이니엄3SR·트레이니움4와 하이브리드 실리콘 전략</title>
+      <link>https://ywmoon.github.io/article/2026-12-02-deepdive-aws-agentic-inference-trainium3sr-silicon/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-02-deepdive-aws-agentic-inference-trainium3sr-silicon/</guid>
+      <pubDate>Wed, 02 Dec 2026 06:15:00 +0900</pubDate>
+      <category>Tech Deep Dive</category>
+      <description>핵심 요약: AWS는 리인벤트 2026을 통해 클라우드 설계 기준을 인간 사용자에서 밀리초 단위 응답과 돌발 부하를 요구하는 'AI 에이전트'로 전환한다고 선언했다. 이를 뒷받침하기 위해 SRAM 칩을 결합해 초당 2,200토큰을 생성하는 트레이니엄3SR과 차세대 트레이니움4, 그래비톤5(600Gbps), 그리고 엔비디아 베라 루빈 200만 개 배치 계획을</description>
+    </item>
+    <item>
+      <title>[2026.12.02] [10-Min English Podcast] AWS Reinvents Cloud for AI Agents, $13B Debt, and Global Grid-to-Orbit Expansion</title>
+      <link>https://ywmoon.github.io/article/2026-12-02-10min-tech-podcast/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-02-10min-tech-podcast/</guid>
+      <pubDate>Wed, 02 Dec 2026 06:14:00 +0900</pubDate>
+      <category>Podcast</category>
+      <description>오늘의 10분 심층 팟캐스트는 AWS 리인벤트 2026의 AI 에이전트 중심 인프라 재설계와 에르고·트레이니움4·베라 루빈 양면 칩 전략, 아마존의 130억 달러 전환사채 발행 및 오픈AI·앤트로픽 동맹, 포항·장성·세종·크래프톤 등 국내 메가 AI 데이터센터 투자 릴레이를 다룹니다. 이어 삼성중공업 텍사스 부유식 센터와 LG전자·가온전선 등 K-MEP 및</description>
+    </item>
+    <item>
+      <title>[인프라 용어사전] SRAM 기반 AI 추론 (SRAM-Based AI Inference) - 초당 2,200토큰을 여는 온칩 메모리 아키텍처</title>
+      <link>https://ywmoon.github.io/article/2026-12-02-glossary-sram-based-ai-inference/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-02-glossary-sram-based-ai-inference/</guid>
+      <pubDate>Wed, 02 Dec 2026 06:13:00 +0900</pubDate>
+      <category>Terminology</category>
+      <description>AI 에이전트가 실시간으로 도구를 호출하고 판단을 내리는 시대에는 연산량(FLOPS)보다 메모리에서 가중치를 얼마나 빠르게 읽어오는가 가 응답 속도를 결정합니다. AWS 리인벤트 2026에서 공개된 '트레이니엄3SR'의 핵심 동력인 SRAM 기반 AI 추론 아키텍처를 공학적 관점에서 정리합니다. SRAM 기반 AI 추론(SRAM-Based AI Infere</description>
+    </item>
+    <item>
+      <title>DC InfraOps Trends - 2026년 12월 02일</title>
+      <link>https://ywmoon.github.io/article/2026-12-02-dc-infraops-trends-report/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-02-dc-infraops-trends-report/</guid>
+      <pubDate>Wed, 02 Dec 2026 06:12:00 +0900</pubDate>
+      <category>Newsletter</category>
+      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. AWS 리인벤트 2026 인프라 전면 재설계와 에르고·트레이니움4·베라 루빈 양면 칩 전략 | 아마존웹서비스(AWS)가 AI 에이전트를 클라우드의 새로운 '슈퍼 유저'로 규정하고 인간 중심이던 인프라 설계 기준을 밀리초 단위 응답과 최대 부하 중... ͏</description>
+    </item>
     <item>
       <title>[2026.12.01] 글로벌 인프라 브리핑: GS 동해 2.4GW 앤트로픽 유치 협상·신안 500MW 투자 &amp; 아마존 트레이니움 외부 판매 승부수</title>
       <link>https://ywmoon.github.io/article/2026-12-01-daily-infraops-briefing/</link>
@@ -1166,46 +1206,6 @@
       <pubDate>Thu, 22 Oct 2026 05:58:00 +0900</pubDate>
       <category>Tech Deep Dive</category>
       <description>핵심 요약: 글로벌 데이터센터의 심장부로 불리는 미국 북버지니아 라우던 카운티(Loudoun County)에서 아마존이 4억 2,700만 달러 규모의 데이터센터 신규 개발 계획을 전격 철회하고 법적 소송 권리까지 포기하는 합의를 체결했습니다. 테네시주 멤피스에서도 신규 데이터센터 신청 동결안이 의회를 통과하는 등, AI 데이터센터의 급격한 확장이 송전망 병</description>
-    </item>
-    <item>
-      <title>[2026.10.22] [10-Min English Podcast] Hyperscaler Grid Outages, 221-Trillion-Won Credit Backstops, and the Race for Behind-the-Meter Power</title>
-      <link>https://ywmoon.github.io/article/2026-10-22-10min-tech-podcast/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-22-10min-tech-podcast/</guid>
-      <pubDate>Thu, 22 Oct 2026 05:57:00 +0900</pubDate>
-      <category>Podcast</category>
-      <description>오늘의 10분 심층 팟캐스트는 런던 구글 클라우드 리전 정전으로 촉발된 유럽 금융 마비와 단일 장애점(SPOF) 규제 리스크, 엔비디아의 221조 원 규모 신용 보증 및 14일 초고속 모듈형 데이터센터(DSX POD) 공개, 아마존·MS·구글의 960MW급 SMR 직접 건설 및 20년 PPA 추진, 버지니아 애슈번 프로젝트 철회와 트럼프 전력 배당 의무화</description>
-    </item>
-    <item>
-      <title>[인프라 용어사전] GSLB (Global Server Load Balancing) - 대규모 리전 정전을 방어하는 글로벌 트래픽 분산 아키텍처</title>
-      <link>https://ywmoon.github.io/article/2026-10-22-glossary-global-server-load-balancing/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-22-glossary-global-server-load-balancing/</guid>
-      <pubDate>Thu, 22 Oct 2026 05:56:00 +0900</pubDate>
-      <category>Terminology</category>
-      <description>핵심 정의: GSLB(Global Server Load Balancing)는 지리적으로 격리된 복수의 데이터센터 및 클라우드 리전(Region) 간에 유입되는 클라이언트 트래픽을 지능적으로 분산하고 장애 시 정상 거점으로 즉시 우회(Failover)시키는 글로벌 계층 네트워킹 제어 기술입니다. 📌 1. 30초 핵심 요약 &amp; 개념 정의 단일 데이터센터 내부에</description>
-    </item>
-    <item>
-      <title>DC InfraOps Trends - 2026년 10월 22일</title>
-      <link>https://ywmoon.github.io/article/2026-10-22-dc-infraops-trends-report/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-22-dc-infraops-trends-report/</guid>
-      <pubDate>Thu, 22 Oct 2026 05:55:00 +0900</pubDate>
-      <category>Newsletter</category>
-      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 런던 정전발 유럽 금융 전산 마비 파장과 하이퍼스케일러 SPOF 규제 리스크 구글 클라우드의 영국 런던 데이터센터 리전 전력 공급 장애로 유발된 대규모 전산 마비 사태가 유럽 전역의 금융·공공 규제 이슈로 비화하며 글로벌 CSP의 단일 장애점(S... ͏</description>
-    </item>
-    <item>
-      <title>[2026.10.21] 글로벌 인프라 브리핑: 구글 클라우드 런던 리전 전력 장애 &amp; 빅테크의 960MW 온사이트 SMR 직접 확보</title>
-      <link>https://ywmoon.github.io/article/2026-10-21-daily-infraops-briefing/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-21-daily-infraops-briefing/</guid>
-      <pubDate>Wed, 21 Oct 2026 05:56:00 +0900</pubDate>
-      <category>Daily Briefing</category>
-      <description>구글 클라우드 런던 리전 전력 장애: 가용영역 ‘europe-west2-b’에서 발생한 전력 공급 중단 사고로 주요 시중은행, 핀테크, 공공의료 서비스가 6시간 이상 마비되며 하이퍼스케일러 단일 장애점(SPOF) 리스크가 수면 위로 부상했습니다.빅테크의 960MW 온사이트 SMR 직접 확보: 아마존이</description>
-    </item>
-    <item>
-      <title>[테크 딥다이브] 단일 가용영역 전력 장애가 촉발한 금융 인프라 마비: 하이퍼스케일 장애 격리 도메인의 한계와 크로스 리전 복원력 아키텍처</title>
-      <link>https://ywmoon.github.io/article/2026-10-21-deepdive-gcp-london-outage-fault-domain-resilience/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-21-deepdive-gcp-london-outage-fault-domain-resilience/</guid>
-      <pubDate>Wed, 21 Oct 2026 05:55:00 +0900</pubDate>
-      <category>Tech Deep Dive</category>
-      <description>2026년 10월 20일, 구글 클라우드(GCP)의 영국 런던 리전(europe-west2) 내 단일 가용영역(europe-west2-b)에서 발생한 전력 공급 이상(Power Event)은 글로벌 금융 및 공공 전산망에 막대한 충격을 안겼다. 약 6시간 이상 지속된 이번 장애로 인해 로이즈(Lloyds), HSBC, 스코틀랜드 은행 등 영국 주요 시중은행</description>
     </item>
   </channel>
 </rss>

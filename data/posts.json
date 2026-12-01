@@ -1,5 +1,117 @@
 [
   {
+    "id": "2026-12-02-daily-infraops-briefing",
+    "title": "[2026.12.02] 글로벌 인프라 브리핑: AWS 리인벤트 2026 AI 에이전트 인프라 재편 & 국내외 메가 데이터센터 투자 가속",
+    "date": "2026-12-02",
+    "time": "06:16",
+    "updated": "2026-12-02 06:12",
+    "category": "Daily Briefing",
+    "labels": [
+      "AWS",
+      "클라우드",
+      "데이터센터",
+      "AI인프라",
+      "인프라동향"
+    ],
+    "summary": "2026년 12월 2일 글로벌 IT 인프라 시장은 인공지능(AI) 에이전트 시대에 맞춘 하이퍼스케일러의 클라우드 아키텍처 전면 개편과, 대규모 연산 수요를 뒷받침하기 위한 국내외 전력·냉각·데이터센터 투자 확대가 동시에 전개되고 있습니다. 미국 라스베이거스에서 열린 ‘AWS 리인벤트(re:Invent) 2026’을 기점으로 클라우드 설계 기준이 인간에서 A",
+    "char_count": 7123,
+    "read_time": 9,
+    "status": "published",
+    "content_file": "data/posts/2026-12-02-daily-infraops-briefing.md"
+  },
+  {
+    "id": "2026-12-02-deepdive-aws-agentic-inference-trainium3sr-silicon",
+    "title": "[테크 딥다이브] 에이전트 슈퍼 유저 시대의 추론 아키텍처: AWS 트레이니엄3SR·트레이니움4와 하이브리드 실리콘 전략",
+    "date": "2026-12-02",
+    "time": "06:15",
+    "updated": "2026-12-02 06:12",
+    "category": "Tech Deep Dive",
+    "labels": [
+      "테크딥다이브",
+      "AI에이전트인프라",
+      "트레이니움3SR",
+      "AWS",
+      "AI반도체"
+    ],
+    "summary": "핵심 요약: AWS는 리인벤트 2026을 통해 클라우드 설계 기준을 인간 사용자에서 밀리초 단위 응답과 돌발 부하를 요구하는 'AI 에이전트'로 전환한다고 선언했다. 이를 뒷받침하기 위해 SRAM 칩을 결합해 초당 2,200토큰을 생성하는 트레이니엄3SR과 차세대 트레이니움4, 그래비톤5(600Gbps), 그리고 엔비디아 베라 루빈 200만 개 배치 계획을",
+    "char_count": 6429,
+    "read_time": 9,
+    "status": "published",
+    "content_file": "data/posts/2026-12-02-deepdive-aws-agentic-inference-trainium3sr-silicon.md"
+  },
+  {
+    "id": "2026-12-02-10min-tech-podcast",
+    "title": "[2026.12.02] [10-Min English Podcast] AWS Reinvents Cloud for AI Agents, $13B Debt, and Global Grid-to-Orbit Expansion",
+    "date": "2026-12-02",
+    "time": "06:14",
+    "updated": "2026-12-02 06:12",
+    "category": "Podcast",
+    "labels": [
+      "EnglishPodcast",
+      "TechEnglish",
+      "비즈니스영어",
+      "AWS",
+      "AI인프라",
+      "데이터센터",
+      "액체냉각"
+    ],
+    "summary": "오늘의 10분 심층 팟캐스트는 AWS 리인벤트 2026의 AI 에이전트 중심 인프라 재설계와 에르고·트레이니움4·베라 루빈 양면 칩 전략, 아마존의 130억 달러 전환사채 발행 및 오픈AI·앤트로픽 동맹, 포항·장성·세종·크래프톤 등 국내 메가 AI 데이터센터 투자 릴레이를 다룹니다. 이어 삼성중공업 텍사스 부유식 센터와 LG전자·가온전선 등 K-MEP 및",
+    "char_count": 14322,
+    "read_time": 14,
+    "status": "published",
+    "content_file": "data/posts/2026-12-02-10min-tech-podcast.md"
+  },
+  {
+    "id": "2026-12-02-glossary-sram-based-ai-inference",
+    "title": "[인프라 용어사전] SRAM 기반 AI 추론 (SRAM-Based AI Inference) - 초당 2,200토큰을 여는 온칩 메모리 아키텍처",
+    "date": "2026-12-02",
+    "time": "06:13",
+    "updated": "2026-12-02 06:12",
+    "category": "Terminology",
+    "labels": [
+      "인프라용어사전",
+      "IT백과사전",
+      "SRAM기반AI추론",
+      "AWS",
+      "데이터센터"
+    ],
+    "summary": "AI 에이전트가 실시간으로 도구를 호출하고 판단을 내리는 시대에는 연산량(FLOPS)보다 메모리에서 가중치를 얼마나 빠르게 읽어오는가 가 응답 속도를 결정합니다. AWS 리인벤트 2026에서 공개된 '트레이니엄3SR'의 핵심 동력인 SRAM 기반 AI 추론 아키텍처를 공학적 관점에서 정리합니다. SRAM 기반 AI 추론(SRAM-Based AI Infere",
+    "char_count": 3608,
+    "read_time": 5,
+    "status": "published",
+    "content_file": "data/posts/2026-12-02-glossary-sram-based-ai-inference.md"
+  },
+  {
+    "id": "2026-12-02-dc-infraops-trends-report",
+    "title": "DC InfraOps Trends - 2026년 12월 02일",
+    "date": "2026-12-02",
+    "time": "06:12",
+    "updated": "2026-12-02 06:12",
+    "category": "Newsletter",
+    "labels": [
+      "AWS",
+      "데이터센터",
+      "클라우드",
+      "AI인프라",
+      "DC-Trends",
+      "Daily-Newsletter",
+      "SMR",
+      "원전",
+      "엔비디아",
+      "액체냉각",
+      "전력망",
+      "마이크로소프트",
+      "구글",
+      "오라클",
+      "신재생에너지"
+    ],
+    "summary": "Datacenter & Cloud Industry InfraOps Daily (2-Column) 1. AWS 리인벤트 2026 인프라 전면 재설계와 에르고·트레이니움4·베라 루빈 양면 칩 전략 | 아마존웹서비스(AWS)가 AI 에이전트를 클라우드의 새로운 '슈퍼 유저'로 규정하고 인간 중심이던 인프라 설계 기준을 밀리초 단위 응답과 최대 부하 중... ͏",
+    "char_count": 63989,
+    "read_time": 59,
+    "status": "published",
+    "content_file": "data/posts/2026-12-02-dc-infraops-trends-report.md"
+  },
+  {
     "id": "2026-12-01-daily-infraops-briefing",
     "title": "[2026.12.01] 글로벌 인프라 브리핑: GS 동해 2.4GW 앤트로픽 유치 협상·신안 500MW 투자 & 아마존 트레이니움 외부 판매 승부수",
     "date": "2026-12-01",
