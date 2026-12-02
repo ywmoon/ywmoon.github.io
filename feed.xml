@@ -5,8 +5,48 @@
     <link>https://ywmoon.github.io</link>
     <description>글로벌 AI 데이터센터 전력망, 냉각, 클라우드 인프라 엔지니어링 데일리 트렌드</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 02 Dec 2026 06:12:59 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:51:49 -0000</lastBuildDate>
     <atom:link href="https://ywmoon.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[2026.12.03] 글로벌 인프라 브리핑: 미 하원 인허가 개혁법(BAAJA) 통과 &amp; 엔비디아·스페이스X 우주 데이터센터 동맹</title>
+      <link>https://ywmoon.github.io/article/2026-12-03-daily-infraops-briefing/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-03-daily-infraops-briefing/</guid>
+      <pubDate>Thu, 03 Dec 2026 05:55:00 +0900</pubDate>
+      <category>Daily Briefing</category>
+      <description>전력망 규제 완화 및 자체 발전 가속 : 미국 연방 하원이 데이터센터·전력망·원전 인허가를 간소화하는 초당적 법안(BAAJA)을 찬성 249표 대 반대 176표로 가결했습니다. 빅테크와 에너지 기업들은 텍사스 486MW 합작 발전소 등 오프그리드 전력 확보로 병목을 돌파하고 있습니다. 우주 궤도 컴퓨팅 인프라 구체화 : 엔비디아와 스페이스X가 루빈 GPU</description>
+    </item>
+    <item>
+      <title>[테크 딥다이브] AWS AI 팩토리 기반 온프레미스 프라이빗 리전과 프론티어 모델의 규제 산업 로컬 추론·보안 격리 아키텍처</title>
+      <link>https://ywmoon.github.io/article/2026-12-03-deepdive-aws-ai-factories-onprem-private-region/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-03-deepdive-aws-ai-factories-onprem-private-region/</guid>
+      <pubDate>Thu, 03 Dec 2026 05:54:00 +0900</pubDate>
+      <category>Tech Deep Dive</category>
+      <description>EXECUTIVE SUMMARY · 클라우드·보안·복원력 AWS가 고객 자체 데이터센터 내부에 전용 AI 인프라를 배치하는 'AWS AI 팩토리(AWS AI Factories)'에 앤트로픽(Anthropic)의 클로드(Claude) 및 관리형 에이전트를 통합하고, 오픈AI(OpenAI) 역시 AWS를 통해 고객 데이터센터까지 모델을 직접 공급하기로 했다.</description>
+    </item>
+    <item>
+      <title>[2026.12.03] [10-Min English Podcast] Big Tech CapEx Meets Credit Spreads, BAAJA Permitting Reform, and Orbital Vera Rubin Compute</title>
+      <link>https://ywmoon.github.io/article/2026-12-03-10min-tech-podcast/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-03-10min-tech-podcast/</guid>
+      <pubDate>Thu, 03 Dec 2026 05:53:00 +0900</pubDate>
+      <category>Podcast</category>
+      <description>오늘의 10분 심층 팟캐스트는 빅테크의 천문학적 AI CapEx 조달과 신용도별 금리 격차 확대, 미 하원의 인허가 개혁법(BAAJA) 통과 및 486MW 텍사스 오프그리드 합작 투자, AWS·앤트로픽의 온프레미스 클로드와 보안 위협, 에이전트 중심 데이터·검증 스택 및 피지컬 AI 상용화, 아마존 에르고 모델과 트레이니엄3SR의 SRAM 변수, 그리고 스</description>
+    </item>
+    <item>
+      <title>[인프라 용어사전] 울트라커패시터 (Ultracapacitor) - AI GPU의 밀리초 단위 전력 급증을 흡수하는 초고속 완충 장치</title>
+      <link>https://ywmoon.github.io/article/2026-12-03-glossary-ultracapacitor-ai-datacenter/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-03-glossary-ultracapacitor-ai-datacenter/</guid>
+      <pubDate>Thu, 03 Dec 2026 05:52:00 +0900</pubDate>
+      <category>Terminology</category>
+      <description>⚡ 1분 핵심 요약 울트라커패시터(Ultracapacitor) 는 화학 반응이 아닌 정전기적 원리로 전하를 저장해, 밀리초(ms) 단위로 수십~수백 킬로와트(kW)의 전력을 즉시 방출·흡수하는 초고출력 에너지 저장 장치입니다. 대규모 AI GPU 클러스터의 순간적인 부하 급증(Power Spike)을 완충해 전력망과 무정전 전원장치(UPS)의 손상을 막는</description>
+    </item>
+    <item>
+      <title>DC InfraOps Trends - 2026년 12월 03일</title>
+      <link>https://ywmoon.github.io/article/2026-12-03-dc-infraops-trends-report/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-03-dc-infraops-trends-report/</guid>
+      <pubDate>Thu, 03 Dec 2026 05:51:00 +0900</pubDate>
+      <category>Newsletter</category>
+      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 구글 22.6조 투자와 블랙스톤 CMBS 등 빅테크 CapEx 자금 조달 및 수익성 시험대 | 알파벳이 한 분기에만 510억 달러(약 67.68조 원)를 지출하며 구글 클라우드의 103% 성장이 투자비 회수의 관건으로 떠오른 가운데 , 구글은 미... ͏</description>
+    </item>
     <item>
       <title>[2026.12.02] 글로벌 인프라 브리핑: AWS 리인벤트 2026 AI 에이전트 인프라 재편 &amp; 국내외 메가 데이터센터 투자 가속</title>
       <link>https://ywmoon.github.io/article/2026-12-02-daily-infraops-briefing/</link>
@@ -1166,46 +1206,6 @@
       <pubDate>Fri, 23 Oct 2026 06:00:00 +0900</pubDate>
       <category>Tech Deep Dive</category>
       <description>생성형 인공지능(AI) 인프라 시장에서 오랜 기간 유지되어 온 마이크로소프트와 오픈AI의 단일 독점 유통 동맹이 공식적으로 해체된 이후, 인프라 생태계는 급격한 지각변동을 맞이하고 있습니다. 오픈AI가 아마존웹서비스(AWS)에 이어 구글 클라우드의 인공지능 플랫폼 '모델 가든(Model Garden)'에 차세대 플</description>
-    </item>
-    <item>
-      <title>[2026.10.23] [10-Min English Podcast] Multi-Cloud Model Garden Expansions, Neocloud Financing Pressures, and Substation Grid Innovations</title>
-      <link>https://ywmoon.github.io/article/2026-10-23-10min-tech-podcast/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-23-10min-tech-podcast/</guid>
-      <pubDate>Fri, 23 Oct 2026 05:59:00 +0900</pubDate>
-      <category>Podcast</category>
-      <description>오늘의 10분 심층 팟캐스트는 오픈AI의 미국 3대 하이퍼스케일러 입점 완료 및 에이전틱 컴퓨팅 인프라 동향, 호주 퍼머스 IPO 무산과 엔비디아의 2,270억 달러 규모 순환 금융 리스크, 구글의 PJM 1GW 가상발전소(VPP) 계약 및 아마존의 960MW 인디애나 SMR 타당성 조사, 버지니아 애슈번 25에이커 부지 기부와 커뮤니티 배당 압박, KT클</description>
-    </item>
-    <item>
-      <title>[인프라 용어사전] HBM4 (High Bandwidth Memory 4) - AI 가속기 메모리 벽을 허무는 2048비트 인터페이스와 커스텀 로직 베이스 다이</title>
-      <link>https://ywmoon.github.io/article/2026-10-23-glossary-high-bandwidth-memory-4/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-23-glossary-high-bandwidth-memory-4/</guid>
-      <pubDate>Fri, 23 Oct 2026 05:58:00 +0900</pubDate>
-      <category>Terminology</category>
-      <description>HBM4(High Bandwidth Memory 4)는 국제반도체표준협의기구(JEDEC)에서 규격화한 6세대 고대역폭 메모리 표준 규격입니다. GPU 및 NPU 등 대규모 AI 가속기의 연산 처리 속도에 비해 시스템 메모리의 데이터 전송 속도가 미치지 못해 전체 시스템 처리율이 급격히 저하되는 '메모리 벽(Memory</description>
-    </item>
-    <item>
-      <title>DC InfraOps Trends - 2026년 10월 23일</title>
-      <link>https://ywmoon.github.io/article/2026-10-23-dc-infraops-trends-report/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-23-dc-infraops-trends-report/</guid>
-      <pubDate>Fri, 23 Oct 2026 05:57:00 +0900</pubDate>
-      <category>Newsletter</category>
-      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 오픈AI의 빅3 클라우드 완제 입점과 기업용 에이전틱 AI 컴퓨팅 연합 전선 오픈AI가 마이크로소프트와의 독점 유통 계약 종료 이후 아마존웹서비스(AWS)에 이어 구글 클라우드의 인공지능 모델 공급 플랫폼인 ‘모델 가든’에 자사 최상위 모델군을 ... ͏</description>
-    </item>
-    <item>
-      <title>[2026.10.22] 글로벌 인프라 브리핑: 구글 클라우드 런던 정전 사태의 일파만파 &amp; 엔비디아의 221조 원 신용 보증과 14일 초고속 모듈화</title>
-      <link>https://ywmoon.github.io/article/2026-10-22-daily-infraops-briefing/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-22-daily-infraops-briefing/</guid>
-      <pubDate>Thu, 22 Oct 2026 05:59:00 +0900</pubDate>
-      <category>Daily Briefing</category>
-      <description>구글 클라우드 런던 정전 사태의 일파만파: 6시간 이상 지속된 전력 공급 중단으로 영국 주요 은행과 핀테크 레볼루트의 340만 결제망이 마비되며, 유럽 금융 당국이 CSP의 단일 장애점(SPOF)에 대한 공식 규제 조사에 전격 착수했습니다. 엔비디아의 221조 원 신용 보증과 14일 초고속 모듈화:</description>
-    </item>
-    <item>
-      <title>[테크 딥다이브] 아마존의 4.27억 달러 애슈번 개발 철회가 던진 경고…데이터센터 앨리의 수용 한계와 입지 분산화</title>
-      <link>https://ywmoon.github.io/article/2026-10-22-deepdive-amazon-ashburn-withdrawal-datacenter-zoning/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-22-deepdive-amazon-ashburn-withdrawal-datacenter-zoning/</guid>
-      <pubDate>Thu, 22 Oct 2026 05:58:00 +0900</pubDate>
-      <category>Tech Deep Dive</category>
-      <description>핵심 요약: 글로벌 데이터센터의 심장부로 불리는 미국 북버지니아 라우던 카운티(Loudoun County)에서 아마존이 4억 2,700만 달러 규모의 데이터센터 신규 개발 계획을 전격 철회하고 법적 소송 권리까지 포기하는 합의를 체결했습니다. 테네시주 멤피스에서도 신규 데이터센터 신청 동결안이 의회를 통과하는 등, AI 데이터센터의 급격한 확장이 송전망 병</description>
     </item>
   </channel>
 </rss>
