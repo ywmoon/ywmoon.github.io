@@ -1,5 +1,117 @@
 [
   {
+    "id": "2026-12-08-daily-infraops-briefing",
+    "title": "[2026.12.08] 글로벌 인프라 브리핑: 국가·제조 인프라 연쇄 침해 비상 & 네오클라우드 지출 전망 40% 하향",
+    "date": "2026-12-08",
+    "time": "05:46",
+    "updated": "2026-12-08 05:42",
+    "category": "Daily Briefing",
+    "labels": [
+      "사이버보안",
+      "클라우드",
+      "데이터센터",
+      "AI인프라",
+      "인프라동향"
+    ],
+    "summary": "2026년 12월 8일 글로벌 IT 및 데이터센터 인프라 시장은 두 가지 상반된 압력에 직면해 있습니다. 국내에서는 국가 AI 데이터센터와 대기업 제조·업무용 클라우드망을 겨냥한 연쇄 사이버 침해가 현실화되며 인프라 보안 아키텍처의 전면적인 재점검이 요구되고 있습니다. 글로벌 시장에서는 신흥국 중심의 초대형 투자 발표가 이어지는 가운데, 자금 조달과 인허가",
+    "char_count": 6184,
+    "read_time": 8,
+    "status": "published",
+    "content_file": "data/posts/2026-12-08-daily-infraops-briefing.md"
+  },
+  {
+    "id": "2026-12-08-deepdive-gpu-driver-isolation-vdi-ot-resilience",
+    "title": "[테크 딥다이브] GPU 드라이버 취약점과 VDI 침투로 드러난 AI 데이터센터·제조 클라우드 보안 격리 아키텍처의 한계",
+    "date": "2026-12-08",
+    "time": "05:45",
+    "updated": "2026-12-08 05:42",
+    "category": "Tech Deep Dive",
+    "labels": [
+      "테크딥다이브",
+      "클라우드보안",
+      "GPU격리아키텍처",
+      "제로트러스트",
+      "데이터센터"
+    ],
+    "summary": "핵심 요약: 엔비디아 GPU 드라이버 취약점을 악용한 국내 국가AI데이터센터 침해와 계열사 클라우드PC(VDI) 및 글로벌 제조 공장 가동 중단이 동시다발적으로 발생하며, 고성능 가속기 클러스터와 제조 AX(AI 전환) 인프라의 구조적 보안 사각지대가 수면 위로 떠올랐다. 본 칼럼은 멀티테넌트 GPU 가상화 계층의 커널 공격 표면과 VDI-OT 간 횡적 이",
+    "char_count": 8022,
+    "read_time": 11,
+    "status": "published",
+    "content_file": "data/posts/2026-12-08-deepdive-gpu-driver-isolation-vdi-ot-resilience.md"
+  },
+  {
+    "id": "2026-12-08-10min-tech-podcast",
+    "title": "[2026.12.08] [10-Min English Podcast] Cyber Breaches on AI Hubs, Neocloud Forecast Cuts, and 200kW Liquid Cooling",
+    "date": "2026-12-08",
+    "time": "05:44",
+    "updated": "2026-12-08 05:42",
+    "category": "Podcast",
+    "labels": [
+      "EnglishPodcast",
+      "TechEnglish",
+      "비즈니스영어",
+      "AWS",
+      "AI인프라",
+      "데이터센터",
+      "액체냉각"
+    ],
+    "summary": "오늘의 10분 심층 팟캐스트는 2026년 12월 8일 글로벌 및 국내 데이터센터·클라우드 인프라의 6대 핵심 이슈를 분석합니다. 엔비디아 GPU 드라이버 취약점을 악용한 NHN클라우드 광주 국가AI데이터센터 침해와 LG에너지솔루션·LG CNS의 연쇄 사이버 대응 및 AWS의 양자내성암호(FIPS 203 ML-KEM) 도입을 시작으로, 블룸버그 인텔리전스의",
+    "char_count": 13466,
+    "read_time": 13,
+    "status": "published",
+    "content_file": "data/posts/2026-12-08-10min-tech-podcast.md"
+  },
+  {
+    "id": "2026-12-08-glossary-virtual-desktop-infrastructure",
+    "title": "[인프라 용어사전] VDI (가상 데스크톱 인프라) - 중앙 서버가 통제하는 기업용 가상 업무 환경",
+    "date": "2026-12-08",
+    "time": "05:43",
+    "updated": "2026-12-08 05:42",
+    "category": "Terminology",
+    "labels": [
+      "인프라용어사전",
+      "IT백과사전",
+      "VDI",
+      "클라우드보안",
+      "데이터센터"
+    ],
+    "summary": "가상 데스크톱 인프라(VDI, Virtual Desktop Infrastructure) 는 사용자의 개별 PC가 아닌 데이터센터의 중앙 서버에서 데스크톱 운영체제(OS)와 애플리케이션을 가상머신(VM) 형태로 실행하고, 사용자는 네트워크를 통해 화면 출력과 키보드·마우스 입력만을 주고받는 업무 환경 아키텍처입니다. 비유하자면 개인 금고(로컬 PC)마다 현금",
+    "char_count": 3086,
+    "read_time": 4,
+    "status": "published",
+    "content_file": "data/posts/2026-12-08-glossary-virtual-desktop-infrastructure.md"
+  },
+  {
+    "id": "2026-12-08-dc-infraops-trends-report",
+    "title": "DC InfraOps Trends - 2026년 12월 08일",
+    "date": "2026-12-08",
+    "time": "05:42",
+    "updated": "2026-12-08 05:42",
+    "category": "Newsletter",
+    "labels": [
+      "AWS",
+      "데이터센터",
+      "클라우드",
+      "AI인프라",
+      "DC-Trends",
+      "Daily-Newsletter",
+      "SMR",
+      "원전",
+      "엔비디아",
+      "액체냉각",
+      "전력망",
+      "마이크로소프트",
+      "구글",
+      "오라클",
+      "신재생에너지"
+    ],
+    "summary": "Datacenter & Cloud Industry InfraOps Daily (2-Column) 1. 국가 AI·제조 인프라 겨냥 연쇄 사이버 침해와 민관 합동 대응 | 엔비디아 GPU 드라이버 취약점을 악용한 해킹으로 NHN클라우드의 광주 국가AI데이터센터가 침해되고 악성코드가 확인되며 국내 공공 AI 인프라 보안에 비상이 걸림 . 이번 사고는... ͏",
+    "char_count": 63372,
+    "read_time": 58,
+    "status": "published",
+    "content_file": "data/posts/2026-12-08-dc-infraops-trends-report.md"
+  },
+  {
     "id": "2026-12-07-daily-infraops-briefing",
     "title": "[2026.12.07] 글로벌 인프라 브리핑: 삼성전자 20조 원대 냉각 M&A 임박 & 북미 전력망·입지 갈등 심화",
     "date": "2026-12-07",

@@ -5,8 +5,48 @@
     <link>https://ywmoon.github.io</link>
     <description>글로벌 AI 데이터센터 전력망, 냉각, 클라우드 인프라 엔지니어링 데일리 트렌드</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 05:44:07 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 05:42:14 -0000</lastBuildDate>
     <atom:link href="https://ywmoon.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[2026.12.08] 글로벌 인프라 브리핑: 국가·제조 인프라 연쇄 침해 비상 &amp; 네오클라우드 지출 전망 40% 하향</title>
+      <link>https://ywmoon.github.io/article/2026-12-08-daily-infraops-briefing/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-08-daily-infraops-briefing/</guid>
+      <pubDate>Tue, 08 Dec 2026 05:46:00 +0900</pubDate>
+      <category>Daily Briefing</category>
+      <description>2026년 12월 8일 글로벌 IT 및 데이터센터 인프라 시장은 두 가지 상반된 압력에 직면해 있습니다. 국내에서는 국가 AI 데이터센터와 대기업 제조·업무용 클라우드망을 겨냥한 연쇄 사이버 침해가 현실화되며 인프라 보안 아키텍처의 전면적인 재점검이 요구되고 있습니다. 글로벌 시장에서는 신흥국 중심의 초대형 투자 발표가 이어지는 가운데, 자금 조달과 인허가</description>
+    </item>
+    <item>
+      <title>[테크 딥다이브] GPU 드라이버 취약점과 VDI 침투로 드러난 AI 데이터센터·제조 클라우드 보안 격리 아키텍처의 한계</title>
+      <link>https://ywmoon.github.io/article/2026-12-08-deepdive-gpu-driver-isolation-vdi-ot-resilience/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-08-deepdive-gpu-driver-isolation-vdi-ot-resilience/</guid>
+      <pubDate>Tue, 08 Dec 2026 05:45:00 +0900</pubDate>
+      <category>Tech Deep Dive</category>
+      <description>핵심 요약: 엔비디아 GPU 드라이버 취약점을 악용한 국내 국가AI데이터센터 침해와 계열사 클라우드PC(VDI) 및 글로벌 제조 공장 가동 중단이 동시다발적으로 발생하며, 고성능 가속기 클러스터와 제조 AX(AI 전환) 인프라의 구조적 보안 사각지대가 수면 위로 떠올랐다. 본 칼럼은 멀티테넌트 GPU 가상화 계층의 커널 공격 표면과 VDI-OT 간 횡적 이</description>
+    </item>
+    <item>
+      <title>[2026.12.08] [10-Min English Podcast] Cyber Breaches on AI Hubs, Neocloud Forecast Cuts, and 200kW Liquid Cooling</title>
+      <link>https://ywmoon.github.io/article/2026-12-08-10min-tech-podcast/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-08-10min-tech-podcast/</guid>
+      <pubDate>Tue, 08 Dec 2026 05:44:00 +0900</pubDate>
+      <category>Podcast</category>
+      <description>오늘의 10분 심층 팟캐스트는 2026년 12월 8일 글로벌 및 국내 데이터센터·클라우드 인프라의 6대 핵심 이슈를 분석합니다. 엔비디아 GPU 드라이버 취약점을 악용한 NHN클라우드 광주 국가AI데이터센터 침해와 LG에너지솔루션·LG CNS의 연쇄 사이버 대응 및 AWS의 양자내성암호(FIPS 203 ML-KEM) 도입을 시작으로, 블룸버그 인텔리전스의</description>
+    </item>
+    <item>
+      <title>[인프라 용어사전] VDI (가상 데스크톱 인프라) - 중앙 서버가 통제하는 기업용 가상 업무 환경</title>
+      <link>https://ywmoon.github.io/article/2026-12-08-glossary-virtual-desktop-infrastructure/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-08-glossary-virtual-desktop-infrastructure/</guid>
+      <pubDate>Tue, 08 Dec 2026 05:43:00 +0900</pubDate>
+      <category>Terminology</category>
+      <description>가상 데스크톱 인프라(VDI, Virtual Desktop Infrastructure) 는 사용자의 개별 PC가 아닌 데이터센터의 중앙 서버에서 데스크톱 운영체제(OS)와 애플리케이션을 가상머신(VM) 형태로 실행하고, 사용자는 네트워크를 통해 화면 출력과 키보드·마우스 입력만을 주고받는 업무 환경 아키텍처입니다. 비유하자면 개인 금고(로컬 PC)마다 현금</description>
+    </item>
+    <item>
+      <title>DC InfraOps Trends - 2026년 12월 08일</title>
+      <link>https://ywmoon.github.io/article/2026-12-08-dc-infraops-trends-report/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-08-dc-infraops-trends-report/</guid>
+      <pubDate>Tue, 08 Dec 2026 05:42:00 +0900</pubDate>
+      <category>Newsletter</category>
+      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 국가 AI·제조 인프라 겨냥 연쇄 사이버 침해와 민관 합동 대응 | 엔비디아 GPU 드라이버 취약점을 악용한 해킹으로 NHN클라우드의 광주 국가AI데이터센터가 침해되고 악성코드가 확인되며 국내 공공 AI 인프라 보안에 비상이 걸림 . 이번 사고는... ͏</description>
+    </item>
     <item>
       <title>[2026.12.07] 글로벌 인프라 브리핑: 삼성전자 20조 원대 냉각 M&amp;A 임박 &amp; 북미 전력망·입지 갈등 심화</title>
       <link>https://ywmoon.github.io/article/2026-12-07-daily-infraops-briefing/</link>
@@ -1166,46 +1206,6 @@
       <pubDate>Wed, 28 Oct 2026 05:49:00 +0900</pubDate>
       <category>Daily Briefing</category>
       <description>네이버-브룩필드 12조 원 AI 인프라 본계약 체결: 브룩필드와 90억 달러(약 11.95조 원) 규모 계약을 체결하며 엔비디아의 전략적 지분 투자 전제 조건을 충족, 아시아 최대 규모 AI 팩토리 구축 및 소버린 클라우드 거점 확보를 본격화했습니다. 오라클(OCI) 중심의 이기종 가속기 연합: 2027년부터 구글 TPU 최초 타사 클라우드 서비스 제공,</description>
-    </item>
-    <item>
-      <title>[테크 딥다이브] 구글 TPU의 사상 첫 외부 개방과 OCI 이기종 실리콘 연합: 쿠다 독점 탈피와 '가속기 중립' 클라우드 아키텍처</title>
-      <link>https://ywmoon.github.io/article/2026-10-28-deepdive-oci-google-tpu-heterogeneous-accelerators/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-28-deepdive-oci-google-tpu-heterogeneous-accelerators/</guid>
-      <pubDate>Wed, 28 Oct 2026 05:48:00 +0900</pubDate>
-      <category>Tech Deep Dive</category>
-      <description>글로벌 인공지능(AI) 인프라 시장이 '단일 벤더 가속기 독점'에서 '다변화된 이기종 실리콘 패브릭'으로 급격한 구조적 전환을 맞이하고 있습니다. 지난 수년간 대규모 언어 모델(LLM) 학습과 추론 인프라는 엔비디아(NVIDIA)의 GPU와 쿠다(CUDA) 소프트웨어 생태계가 사실상 표준으로 군림해 왔습니다. 하이퍼스케일러들은 막대한 설비투자(CapEx)를</description>
-    </item>
-    <item>
-      <title>[2026.10.28] [10-Min English Podcast] Heterogeneous Silicon Alliances, Hyperscale Debt Pressures, Municipal Moratoriums, and Baseload Power Coupling</title>
-      <link>https://ywmoon.github.io/article/2026-10-28-10min-tech-podcast/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-28-10min-tech-podcast/</guid>
-      <pubDate>Wed, 28 Oct 2026 05:47:00 +0900</pubDate>
-      <category>Podcast</category>
-      <description>오늘의 10분 심층 팟캐스트는 2026년 10월 28일 기준 글로벌 데이터센터 및 클라우드 인프라 업계의 핵심 이슈 6가지를 심도 있게 분석합니다. 첫째, 네이버의 브룩필드 90억 달러(약 12조 원) AI 인프라 본계약 체결과 엔비디아 지분 유치 조건 충족, 그리고 구글 TPU·오픈AI 할라페뇨·세레브라스 웨이퍼 시스템을 포괄하는 오라클(OCI)의 이기종</description>
-    </item>
-    <item>
-      <title>[인프라 용어사전] AI 컴파일러 (AI Compiler) - 파이토치 코드를 이기종 AI 가속기 기계어로 변환하는 핵심 인프라 소프트웨어</title>
-      <link>https://ywmoon.github.io/article/2026-10-28-glossary-ai-graph-compiler/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-28-glossary-ai-graph-compiler/</guid>
-      <pubDate>Wed, 28 Oct 2026 05:46:00 +0900</pubDate>
-      <category>Terminology</category>
-      <description>직관적 비유: 파이토치(PyTorch)라는 공통 언어로 작성된 복잡한 악보를 전달받아, 엔비디아 GPU뿐만 아니라 AWS 트레니움, 구글 TPU 등 서로 다른 구조를 지닌 악기들이 최고의 성능으로 협연할 수 있도록 각 연주자의 손가락 번호와 호흡까지 맞춰 편곡해 주는 'AI 인프라의 수석 편곡가' 입니다. 공학적 정의: AI 컴파일러(AI Compiler</description>
-    </item>
-    <item>
-      <title>DC InfraOps Trends - 2026년 10월 28일</title>
-      <link>https://ywmoon.github.io/article/2026-10-28-dc-infraops-trends-report/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-28-dc-infraops-trends-report/</guid>
-      <pubDate>Wed, 28 Oct 2026 05:45:00 +0900</pubDate>
-      <category>Newsletter</category>
-      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 네이버 12조 원 AI 인프라 본계약과 오라클 중심의 이기종 가속기·클라우드 대연합 | 네이버가 글로벌 대체투자 운용사인 브룩필드(Brookfield)와 90억 달러(약 11.95조 원) 규모의 AI 인프라 본계약을 전격 체결하고 , 엔비디아의 ... ͏</description>
-    </item>
-    <item>
-      <title>[2026.10.27] 글로벌 인프라 브리핑: 53조 원 GPU 차입과 네오클라우드 구조조정 &amp; AWS 2027년 공급 용량 조기 매진</title>
-      <link>https://ywmoon.github.io/article/2026-10-27-daily-infraops-briefing/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-27-daily-infraops-briefing/</guid>
-      <pubDate>Tue, 27 Oct 2026 05:51:00 +0900</pubDate>
-      <category>Daily Briefing</category>
-      <description>Daily InfraOps Digest | 2026년 10월 27일 발행 인공지능(AI) 인프라 시장이 대규모 자본 조달 능력을 갖춘 하이퍼스케일러와 차입금 의존도가 높은 신흥 사업자 간의 구조적 양극화 국면에 진입했습니다. 연간 2,200억 달러에 달하는 설비투자를 집행하는 하이퍼스케일러는 2027년 가용 용량까지 사전 매진을 기록하는 반면, 순수 GPU</description>
     </item>
   </channel>
 </rss>

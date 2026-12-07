@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[테크 딥다이브] GPU 드라이버 취약점과 VDI 침투로 드러난 AI 데이터센터·제조 클라우드 보안 격리 아키텍처의 한계</title>
+  <meta name="description" content="핵심 요약: 엔비디아 GPU 드라이버 취약점을 악용한 국내 국가AI데이터센터 침해와 계열사 클라우드PC(VDI) 및 글로벌 제조 공장 가동 중단이 동시다발적으로 발생하며, 고성능 가속기 클러스터와 제조 AX(AI 전환) 인프라의 구조적 보안 사각지대가 수면 위로 떠올랐다. 본 칼럼은 멀티테넌트 GPU 가상화 계층의 커널 공격 표면과 VDI-OT 간 횡적 이" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://ywmoon.github.io/article/2026-12-08-deepdive-gpu-driver-isolation-vdi-ot-resilience/" />
+  <!-- OpenGraph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="[테크 딥다이브] GPU 드라이버 취약점과 VDI 침투로 드러난 AI 데이터센터·제조 클라우드 보안 격리 아키텍처의 한계" />
+  <meta property="og:description" content="핵심 요약: 엔비디아 GPU 드라이버 취약점을 악용한 국내 국가AI데이터센터 침해와 계열사 클라우드PC(VDI) 및 글로벌 제조 공장 가동 중단이 동시다발적으로 발생하며, 고성능 가속기 클러스터와 제조 AX(AI 전환) 인프라의 구조적 보안 사각지대가 수면 위로 떠올랐다. 본 칼럼은 멀티테넌트 GPU 가상화 계층의 커널 공격 표면과 VDI-OT 간 횡적 이" />
+  <meta property="og:url" content="https://ywmoon.github.io/article/2026-12-08-deepdive-gpu-driver-isolation-vdi-ot-resilience/" />
+  <meta property="og:image" content="https://ywmoon.github.io/assets/avatar.jpg" />
+  <meta property="og:site_name" content="Datacenter InfraOps &amp; Cloud Industry Notes" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="[테크 딥다이브] GPU 드라이버 취약점과 VDI 침투로 드러난 AI 데이터센터·제조 클라우드 보안 격리 아키텍처의 한계" />
+  <meta name="twitter:description" content="핵심 요약: 엔비디아 GPU 드라이버 취약점을 악용한 국내 국가AI데이터센터 침해와 계열사 클라우드PC(VDI) 및 글로벌 제조 공장 가동 중단이 동시다발적으로 발생하며, 고성능 가속기 클러스터와 제조 AX(AI 전환) 인프라의 구조적 보안 사각지대가 수면 위로 떠올랐다. 본 칼럼은 멀티테넌트 GPU 가상화 계층의 커널 공격 표면과 VDI-OT 간 횡적 이" />
+  <meta name="twitter:image" content="https://ywmoon.github.io/assets/avatar.jpg" />
+  <!-- Structured Data: Google Schema.org (Article) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "[테크 딥다이브] GPU 드라이버 취약점과 VDI 침투로 드러난 AI 데이터센터·제조 클라우드 보안 격리 아키텍처의 한계",
+  "description": "핵심 요약: 엔비디아 GPU 드라이버 취약점을 악용한 국내 국가AI데이터센터 침해와 계열사 클라우드PC(VDI) 및 글로벌 제조 공장 가동 중단이 동시다발적으로 발생하며, 고성능 가속기 클러스터와 제조 AX(AI 전환) 인프라의 구조적 보안 사각지대가 수면 위로 떠올랐다. 본 칼럼은 멀티테넌트 GPU 가상화 계층의 커널 공격 표면과 VDI-OT 간 횡적 이",
+  "datePublished": "2026-12-08T05:45:00+09:00",
+  "dateModified": "2026-12-08 05:42:00+09:00",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ywmoon.github.io/article/2026-12-08-deepdive-gpu-driver-isolation-vdi-ot-resilience/"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "James Moon (문연욱)",
+    "jobTitle": "AWS Data Center Engineering Operations Cluster Manager",
+    "url": "https://www.linkedin.com/in/ywmoon"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "James Moon",
+    "url": "https://ywmoon.github.io",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ywmoon.github.io/assets/avatar.jpg"
+    }
+  },
+  "image": "https://ywmoon.github.io/assets/avatar.jpg",
+  "keywords": "테크딥다이브, 클라우드보안, GPU격리아키텍처, 제로트러스트, 데이터센터"
+}
+  </script>
+  <!-- Instant redirect for real users -->
+  <meta http-equiv="refresh" content="0; url=https://ywmoon.github.io/#article/2026-12-08-deepdive-gpu-driver-isolation-vdi-ot-resilience" />
+  <script>window.location.replace('https://ywmoon.github.io/#article/2026-12-08-deepdive-gpu-driver-isolation-vdi-ot-resilience');</script>
+</head>
+<body></body>
+</html>
