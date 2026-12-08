@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[테크 딥다이브] EU의 AWS·애저 첫 클라우드 게이트키퍼 지정과 하이퍼스케일 벤더 종속 해체 아키텍처</title>
+  <meta name="description" content="핵심 요약: 유럽연합(EU) 집행위원회가 디지털시장법(DMA)에 따라 아마존웹서비스(AWS)와 마이크로소프트 애저(Azure)를 사상 첫 ‘클라우드 게이트키퍼’로 공식 지정하고 6개월 내 규제 준수를 명령했다. 정량적 기준 미달에도 시장 관문 지배력을 인정한 이번 결정은 하이퍼스케일러의 수직 통합 최적화 모델과 규제 기반 상호운용성 간의 구조적 충돌을 본격" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://ywmoon.github.io/article/2026-12-09-deepdive-eu-dma-cloud-gatekeeper-interoperability/" />
+  <!-- OpenGraph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="[테크 딥다이브] EU의 AWS·애저 첫 클라우드 게이트키퍼 지정과 하이퍼스케일 벤더 종속 해체 아키텍처" />
+  <meta property="og:description" content="핵심 요약: 유럽연합(EU) 집행위원회가 디지털시장법(DMA)에 따라 아마존웹서비스(AWS)와 마이크로소프트 애저(Azure)를 사상 첫 ‘클라우드 게이트키퍼’로 공식 지정하고 6개월 내 규제 준수를 명령했다. 정량적 기준 미달에도 시장 관문 지배력을 인정한 이번 결정은 하이퍼스케일러의 수직 통합 최적화 모델과 규제 기반 상호운용성 간의 구조적 충돌을 본격" />
+  <meta property="og:url" content="https://ywmoon.github.io/article/2026-12-09-deepdive-eu-dma-cloud-gatekeeper-interoperability/" />
+  <meta property="og:image" content="https://ywmoon.github.io/assets/avatar.jpg" />
+  <meta property="og:site_name" content="Datacenter InfraOps &amp; Cloud Industry Notes" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="[테크 딥다이브] EU의 AWS·애저 첫 클라우드 게이트키퍼 지정과 하이퍼스케일 벤더 종속 해체 아키텍처" />
+  <meta name="twitter:description" content="핵심 요약: 유럽연합(EU) 집행위원회가 디지털시장법(DMA)에 따라 아마존웹서비스(AWS)와 마이크로소프트 애저(Azure)를 사상 첫 ‘클라우드 게이트키퍼’로 공식 지정하고 6개월 내 규제 준수를 명령했다. 정량적 기준 미달에도 시장 관문 지배력을 인정한 이번 결정은 하이퍼스케일러의 수직 통합 최적화 모델과 규제 기반 상호운용성 간의 구조적 충돌을 본격" />
+  <meta name="twitter:image" content="https://ywmoon.github.io/assets/avatar.jpg" />
+  <!-- Structured Data: Google Schema.org (Article) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "[테크 딥다이브] EU의 AWS·애저 첫 클라우드 게이트키퍼 지정과 하이퍼스케일 벤더 종속 해체 아키텍처",
+  "description": "핵심 요약: 유럽연합(EU) 집행위원회가 디지털시장법(DMA)에 따라 아마존웹서비스(AWS)와 마이크로소프트 애저(Azure)를 사상 첫 ‘클라우드 게이트키퍼’로 공식 지정하고 6개월 내 규제 준수를 명령했다. 정량적 기준 미달에도 시장 관문 지배력을 인정한 이번 결정은 하이퍼스케일러의 수직 통합 최적화 모델과 규제 기반 상호운용성 간의 구조적 충돌을 본격",
+  "datePublished": "2026-12-09T05:45:00+09:00",
+  "dateModified": "2026-12-09 05:42:00+09:00",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ywmoon.github.io/article/2026-12-09-deepdive-eu-dma-cloud-gatekeeper-interoperability/"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "James Moon (문연욱)",
+    "jobTitle": "AWS Data Center Engineering Operations Cluster Manager",
+    "url": "https://www.linkedin.com/in/ywmoon"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "James Moon",
+    "url": "https://ywmoon.github.io",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ywmoon.github.io/assets/avatar.jpg"
+    }
+  },
+  "image": "https://ywmoon.github.io/assets/avatar.jpg",
+  "keywords": "테크딥다이브, EU-DMA, 클라우드게이트키퍼, 벤더락인, AWS, 애저, 멀티클라우드"
+}
+  </script>
+  <!-- Instant redirect for real users -->
+  <meta http-equiv="refresh" content="0; url=https://ywmoon.github.io/#article/2026-12-09-deepdive-eu-dma-cloud-gatekeeper-interoperability" />
+  <script>window.location.replace('https://ywmoon.github.io/#article/2026-12-09-deepdive-eu-dma-cloud-gatekeeper-interoperability');</script>
+</head>
+<body></body>
+</html>

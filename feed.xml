@@ -5,8 +5,48 @@
     <link>https://ywmoon.github.io</link>
     <description>글로벌 AI 데이터센터 전력망, 냉각, 클라우드 인프라 엔지니어링 데일리 트렌드</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 05:42:14 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:42:54 -0000</lastBuildDate>
     <atom:link href="https://ywmoon.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[2026.12.09] 글로벌 인프라 브리핑: EU AWS·애저 게이트키퍼 지정 &amp; NHN클라우드 하이퍼바이저 침해 파장</title>
+      <link>https://ywmoon.github.io/article/2026-12-09-daily-infraops-briefing/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-09-daily-infraops-briefing/</guid>
+      <pubDate>Wed, 09 Dec 2026 05:46:00 +0900</pubDate>
+      <category>Daily Briefing</category>
+      <description>2026년 12월 9일 글로벌 IT 및 클라우드 인프라 시장은 규제 환경의 구조적 변화와 하이퍼바이저 계층의 보안 위협, 그리고 대규모 자본 투자의 재편이 동시에 전개되는 양상을 보이고 있습니다. 유럽연합(EU)이 디지털시장법(DMA)을 클라우드 영역으로 본격 적용한 가운데, 국내에서는 GPU 드라이버 취약점을 악용한 클라우드 데이터센터 침해 사고가 대규모</description>
+    </item>
+    <item>
+      <title>[테크 딥다이브] EU의 AWS·애저 첫 클라우드 게이트키퍼 지정과 하이퍼스케일 벤더 종속 해체 아키텍처</title>
+      <link>https://ywmoon.github.io/article/2026-12-09-deepdive-eu-dma-cloud-gatekeeper-interoperability/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-09-deepdive-eu-dma-cloud-gatekeeper-interoperability/</guid>
+      <pubDate>Wed, 09 Dec 2026 05:45:00 +0900</pubDate>
+      <category>Tech Deep Dive</category>
+      <description>핵심 요약: 유럽연합(EU) 집행위원회가 디지털시장법(DMA)에 따라 아마존웹서비스(AWS)와 마이크로소프트 애저(Azure)를 사상 첫 ‘클라우드 게이트키퍼’로 공식 지정하고 6개월 내 규제 준수를 명령했다. 정량적 기준 미달에도 시장 관문 지배력을 인정한 이번 결정은 하이퍼스케일러의 수직 통합 최적화 모델과 규제 기반 상호운용성 간의 구조적 충돌을 본격</description>
+    </item>
+    <item>
+      <title>[2026.12.09] [10-Min English Podcast] EU Cloud Gatekeepers, NHN Hypervisor Breach, Hyperscaler Cash Inversion, and 54°C Cooling</title>
+      <link>https://ywmoon.github.io/article/2026-12-09-10min-tech-podcast/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-09-10min-tech-podcast/</guid>
+      <pubDate>Wed, 09 Dec 2026 05:44:00 +0900</pubDate>
+      <category>Podcast</category>
+      <description>오늘의 10분 심층 팟캐스트는 2026년 12월 9일 글로벌 및 국내 데이터센터·클라우드 인프라의 6대 핵심 이슈를 다룹니다. EU의 AWS·애저 클라우드 게이트키퍼 지정과 미국의 동남아 데이터센터 원격 접속 통제, NHN클라우드 하이퍼바이저 침해로 인한 페이코 606만 명 정보 유출 및 자율·양자내성암호(PQC) 보안 전환, 빅테크 4사의 영업현금흐름 역</description>
+    </item>
+    <item>
+      <title>[인프라 용어사전] 하이퍼바이저 (Hypervisor) - 클라우드 가상화의 심장이자 멀티테넌트 보안의 최후 방어선</title>
+      <link>https://ywmoon.github.io/article/2026-12-09-glossary-hypervisor-virtual-machine-monitor/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-09-glossary-hypervisor-virtual-machine-monitor/</guid>
+      <pubDate>Wed, 09 Dec 2026 05:43:00 +0900</pubDate>
+      <category>Terminology</category>
+      <description>카테고리: 인프라운영 | 핵심 키워드: 가상화 계층, VMM, Ring -1, GPU 패스스루, 멀티테넌트 격리 하이퍼바이저(Hypervisor) 는 단일 물리 서버(베어메탈)의 CPU, 메모리, 스토리지, GPU 같은 하드웨어 자원을 논리적으로 분할하여 여러 개의 독립된 가상 머신(VM)이 동시에 실행되도록 중재하는 가상 머신 모니터(VMM, Virtua</description>
+    </item>
+    <item>
+      <title>DC InfraOps Trends - 2026년 12월 09일</title>
+      <link>https://ywmoon.github.io/article/2026-12-09-dc-infraops-trends-report/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-09-dc-infraops-trends-report/</guid>
+      <pubDate>Wed, 09 Dec 2026 05:42:00 +0900</pubDate>
+      <category>Newsletter</category>
+      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. EU 클라우드 게이트키퍼 지정과 대중 AI 칩·원격접속 통제 강화 | 유럽연합 집행위원회가 디지털시장법(DMA)에 따라 아마존웹서비스(AWS)와 마이크로소프트 애저를 첫 '클라우드 게이트키퍼'로 공식 지정하고 6개월 내 벤더 락인 해소 등 강도 ... ͏</description>
+    </item>
     <item>
       <title>[2026.12.08] 글로벌 인프라 브리핑: 국가·제조 인프라 연쇄 침해 비상 &amp; 네오클라우드 지출 전망 40% 하향</title>
       <link>https://ywmoon.github.io/article/2026-12-08-daily-infraops-briefing/</link>
@@ -1166,46 +1206,6 @@
       <pubDate>Thu, 29 Oct 2026 05:49:00 +0900</pubDate>
       <category>Daily Briefing</category>
       <description>빅테크 설비투자 양극화와 수익성 시험대: 구글의 분기 설비투자 514억 달러 도달 및 메타의 133조 원 규모 주식 발행 추진 속에서, 코로케이션 임차(MS)와 직접 구축(아마존)으로 양분된 인프라 자본 배분 전략이 3분기 실적을 기점으로 본격적인 현금흐름 검증대에 올랐습니다. 계통 병목을 돌파하는 전력 인프라 재편: GE 버노바의 90억 달러(약 12.0</description>
-    </item>
-    <item>
-      <title>[테크 딥다이브] 임차(Lease)와 구축(Build)의 갈림길: 마이크로소프트와 아마존의 AI 인프라 자본 배분과 CapEx 경제학</title>
-      <link>https://ywmoon.github.io/article/2026-10-29-deepdive-hyperscale-ai-datacenter-lease-versus-build/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-29-deepdive-hyperscale-ai-datacenter-lease-versus-build/</guid>
-      <pubDate>Thu, 29 Oct 2026 05:48:00 +0900</pubDate>
-      <category>Tech Deep Dive</category>
-      <description>2026년 하반기 글로벌 클라우드 및 인공지능(AI) 인프라 시장은 분기 실적 발표를 기점으로 중대한 분기점에 진입했다. 주요 빅테크 기업들의 분기 설비투자(CapEx) 지출이 사상 최대치를 경신하며 분기당 수백억 달러 규모로 폭증하는 가운데, 금융 시장과 엔지니어링 업계는 단순한 매출 성장률을 넘어 '자본 회수율(ROI/ROIC)'과 '잉여현금흐름(FCF</description>
-    </item>
-    <item>
-      <title>[2026.10.29] [10-Min English Podcast] Hyperscale CapEx Tests, Grid Equipment Consolidation, and Liquid Cooling Standardization</title>
-      <link>https://ywmoon.github.io/article/2026-10-29-10min-tech-podcast/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-29-10min-tech-podcast/</guid>
-      <pubDate>Thu, 29 Oct 2026 05:47:00 +0900</pubDate>
-      <category>Podcast</category>
-      <description>2026년 10월 29일 오늘의 10분 심층 팟캐스트는 빅테크 3분기 실적 발표에 나타난 CapEx 현금흐름 시험대와 MS의 임차 대 아마존의 직접 구축 전략의 성패를 집중 조명합니다. 이어 GE 버노바의 90억 달러 전력망 장비사 인수와 HD현대·LS일렉트릭의 분산 전원 및 직류 배전 수주, 한전 수도권 공급 불가에 따른 전력 자립화 동향을 짚어봅니다.</description>
-    </item>
-    <item>
-      <title>[인프라 용어사전] D2D 위성통신 (Direct-to-Device) - 지상 기지국 한계를 넘어 우주로 확장되는 모바일 인터커넥트 아키텍처</title>
-      <link>https://ywmoon.github.io/article/2026-10-29-glossary-direct-to-device-satellite/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-29-glossary-direct-to-device-satellite/</guid>
-      <pubDate>Thu, 29 Oct 2026 05:46:00 +0900</pubDate>
-      <category>Terminology</category>
-      <description>직관적 비유: 사막이나 태평양 한가운데서 무거운 전용 위성 안테나(VSAT 접시 안테나)나 특수 위성 전화기 없이, 주머니 속 일반 상용 스마트폰으로 상공 500~600km의 저궤도(LEO) 인공위성에 직접 신호를 쏘아 올려 기지국 없는 격오지에서도 통신망을 복구하는 ‘우주 상공의 셀룰러 기지국’ 입니다. 공학적 정의: D2D(Direct-to-Device</description>
-    </item>
-    <item>
-      <title>DC InfraOps Trends - 2026년 10월 29일</title>
-      <link>https://ywmoon.github.io/article/2026-10-29-dc-infraops-trends-report/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-29-dc-infraops-trends-report/</guid>
-      <pubDate>Thu, 29 Oct 2026 05:45:00 +0900</pubDate>
-      <category>Newsletter</category>
-      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 빅테크 3분기 실적 호조와 임차·구축 분화 및 초대형 CapEx 현금흐름 시험대 | 인공지능(AI) 인프라 설비투자(CapEx) 회수율에 대한 시장의 의구심이 최고조에 달한 가운데, 마이크로소프트(MS)의 코로케이션 임차(Lease) 전략과 아마... ͏</description>
-    </item>
-    <item>
-      <title>[2026.10.28] 글로벌 인프라 브리핑: 네이버-브룩필드 12조 원 AI 인프라 본계약 체결 &amp; AWS '토치뉴런' 오픈소스 공개와 이기종 실리콘 대연합</title>
-      <link>https://ywmoon.github.io/article/2026-10-28-daily-infraops-briefing/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-28-daily-infraops-briefing/</guid>
-      <pubDate>Wed, 28 Oct 2026 05:49:00 +0900</pubDate>
-      <category>Daily Briefing</category>
-      <description>네이버-브룩필드 12조 원 AI 인프라 본계약 체결: 브룩필드와 90억 달러(약 11.95조 원) 규모 계약을 체결하며 엔비디아의 전략적 지분 투자 전제 조건을 충족, 아시아 최대 규모 AI 팩토리 구축 및 소버린 클라우드 거점 확보를 본격화했습니다. 오라클(OCI) 중심의 이기종 가속기 연합: 2027년부터 구글 TPU 최초 타사 클라우드 서비스 제공,</description>
     </item>
   </channel>
 </rss>
