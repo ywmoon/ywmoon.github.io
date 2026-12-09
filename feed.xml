@@ -5,8 +5,48 @@
     <link>https://ywmoon.github.io</link>
     <description>글로벌 AI 데이터센터 전력망, 냉각, 클라우드 인프라 엔지니어링 데일리 트렌드</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 05:42:54 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:42:12 -0000</lastBuildDate>
     <atom:link href="https://ywmoon.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[2026.12.10] 글로벌 인프라 브리핑: 삼성전자 19조 원대 모덱서스 인수 &amp; EU 클라우드 '게이트키퍼' 첫 지정</title>
+      <link>https://ywmoon.github.io/article/2026-12-10-daily-infraops-briefing/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-10-daily-infraops-briefing/</guid>
+      <pubDate>Thu, 10 Dec 2026 05:46:00 +0900</pubDate>
+      <category>Daily Briefing</category>
+      <description>열관리·전력설비 빅딜: 삼성전자가 미국 데이터센터 냉각 기업 모덱서스 솔루션스 지분 100%를 약 19조 원(144억 6,000만~145억 달러)에 전액 현금 인수하기로 의결하며 북미 하이퍼스케일러 공조 시장에 직접 진입했습니다. 클라우드 규제 전환점: 유럽연합(EU) 집행위원회가 마이크로소프트 애저(Azure)와 아마존웹서비스(AWS)를 디지털시장법(DM</description>
+    </item>
+    <item>
+      <title>[테크 딥다이브] 360MVA 전용 변전소 선매입과 IPP 공동 출자: AI 데이터센터 초고압 계통 연계 아키텍처와 SMR 지연의 현실 해법</title>
+      <link>https://ywmoon.github.io/article/2026-12-10-deepdive-ai-datacenter-substation-co-investment-grid/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-10-deepdive-ai-datacenter-substation-co-investment-grid/</guid>
+      <pubDate>Thu, 10 Dec 2026 05:45:00 +0900</pubDate>
+      <category>Tech Deep Dive</category>
+      <description>DEEP DIVE · POWER &amp; GRID INFRASTRUCTURE 루마니아 원전사의 NuScale SMR 결별이 차세대 원전 타임라인의 불확실성을 드러낸 가운데, 뉴질랜드 Datagrid와 Transpower가 선보인 220/33kV 전용 변전소 선매입 및 발전사 공동 출자 모델은 2027~2028년 대규모 AI 컴퓨팅 전력 확보의 공학적·재무적 표준</description>
+    </item>
+    <item>
+      <title>[2026.12.10] [10-Min English Podcast] Samsung's $14.5B Modexus Buyout, Grid Permitting Battles, and Agentic Cloud Security</title>
+      <link>https://ywmoon.github.io/article/2026-12-10-10min-tech-podcast/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-10-10min-tech-podcast/</guid>
+      <pubDate>Thu, 10 Dec 2026 05:44:00 +0900</pubDate>
+      <category>Podcast</category>
+      <description>오늘의 10분 심층 팟캐스트는 삼성전자의 144억 6,000만 달러(약 19.12조 원) 규모 미국 모덱서스 솔루션스 전액 현금 인수와 AI 데이터센터 열관리·800V 직류 전력 설비 경쟁을 시작으로, 당진·울산 16.4조 원 투자 지원 및 전력심사 2개월 단축, 글로벌 메가 캠퍼스 확장 속 오라클 180억 달러 대출단 이탈 및 루마니아 SMR 협력 파기</description>
+    </item>
+    <item>
+      <title>[인프라 용어사전] 버스덕트 (Busduct) - 고집적 AI 데이터센터의 대용량 전력 분배 동맥</title>
+      <link>https://ywmoon.github.io/article/2026-12-10-glossary-data-center-busduct/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-10-glossary-data-center-busduct/</guid>
+      <pubDate>Thu, 10 Dec 2026 05:43:00 +0900</pubDate>
+      <category>Terminology</category>
+      <description>핵심 키워드: 대용량 전력 분배, 부스바(Busbar), 탭오프 박스(Tap-off Box), 고밀도 랙 전력 공급, AI 데이터센터 전력망 가정에서 여러 전자기기를 쓰기 위해 얇은 전선을 벽마다 여러 가닥 깔아두는 대신, 천장에 튼튼한 전력 레일을 하나 설치해 두고 필요한 위치마다 콘센트를 꽂아 전기를 끌어다 쓰는 구조를 떠올리면 이해가 쉽습니다. 버스덕</description>
+    </item>
+    <item>
+      <title>DC InfraOps Trends - 2026년 12월 10일</title>
+      <link>https://ywmoon.github.io/article/2026-12-10-dc-infraops-trends-report/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-10-dc-infraops-trends-report/</guid>
+      <pubDate>Thu, 10 Dec 2026 05:42:00 +0900</pubDate>
+      <category>Newsletter</category>
+      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 삼성전자 19조 원대 모덱서스 인수 확정과 열관리·전력설비 패권 경쟁 | 삼성전자가 9일 임시 이사회를 열고 미국 데이터센터 냉각 전문기업 모덱서스 솔루션스 지분 100%를 144억 6,000만 달러(약 19.12조 원)에 전액 현금 인수하기로 ... ͏</description>
+    </item>
     <item>
       <title>[2026.12.09] 글로벌 인프라 브리핑: EU AWS·애저 게이트키퍼 지정 &amp; NHN클라우드 하이퍼바이저 침해 파장</title>
       <link>https://ywmoon.github.io/article/2026-12-09-daily-infraops-briefing/</link>
@@ -1166,46 +1206,6 @@
       <pubDate>Fri, 30 Oct 2026 05:50:00 +0900</pubDate>
       <category>Daily Briefing</category>
       <description>Daily InfraOps Digest 발행일: 2026년 10월 30일 | 대상: 클라우드 아키텍트, IT 인프라 엔지니어, 기술 의사결정권자 빅테크 3분기 실적과 현금흐름 분화: 알파벳은 클라우드 매출이 103% 급증해 307억 달러를 돌파했으나 90억 달러의 FCF 적자를 기록했고, 아마존은 AWS 매출이 39% 성장한 460억 달러를 달성했으나 분기</description>
-    </item>
-    <item>
-      <title>[테크 딥다이브] 외부 송전망을 넘어 구내 배전(Inside-the-Fence)으로: 하이퍼스케일러의 직발주(OFCI) 전환과 중전압(MV) 직결 배전 아키텍처</title>
-      <link>https://ywmoon.github.io/article/2026-10-30-deepdive-hyperscale-inside-the-fence-power/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-30-deepdive-hyperscale-inside-the-fence-power/</guid>
-      <pubDate>Fri, 30 Oct 2026 05:49:00 +0900</pubDate>
-      <category>Tech Deep Dive</category>
-      <description>전력·에너지 아키텍처 심층 분석 빅테크의 설비투자 집행 지연과 공기 지연의 근본 원인이 외부 전력망 연계를 넘어 데이터센터 부지 내부의 중·저압 배전 자재 병목으로 이동하고 있습니다. 200MW급 초고밀도 AI 팩토리가 직면한 물리적 배전 한계와 이를 극복하기 위한 중전압(MV) 토폴로지 및 직발주 공급망 재편을 공학적으로 분석합니다. 글로벌 빅테크의 20</description>
-    </item>
-    <item>
-      <title>[2026.10.30] [10-Min English Podcast] Mega CapEx Divergence, Grid Interconnection Bottlenecks, and High-Density Liquid Infrastructure</title>
-      <link>https://ywmoon.github.io/article/2026-10-30-10min-tech-podcast/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-30-10min-tech-podcast/</guid>
-      <pubDate>Fri, 30 Oct 2026 05:48:00 +0900</pubDate>
-      <category>Podcast</category>
-      <description>오늘의 10분 심층 팟캐스트는 빅테크 3분기 실적에서 극명하게 갈린 설비투자(CapEx) 현금흐름 충격과 직구축 대 리스 조달 전략의 차이를 집중 분석합니다. 또한 외부 데이터센터 건설 지연과 네오클라우드 병목 현상, 가온전선과 제네락 및 HD건설기계의 온사이트 전력 기자재 대규모 수주, 엔비디아 베라 루빈 200MW급 설계 및 삼성SDS의 DBO 수주,</description>
-    </item>
-    <item>
-      <title>[인프라 용어사전] 청정소화설비 (Clean Agent Fire Suppression) - 무수분·비전도성 가스로 전산 장비를 보호하는 데이터센터 방재 표준</title>
-      <link>https://ywmoon.github.io/article/2026-10-30-glossary-clean-agent-fire-suppression/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-30-glossary-clean-agent-fire-suppression/</guid>
-      <pubDate>Fri, 30 Oct 2026 05:47:00 +0900</pubDate>
-      <category>Terminology</category>
-      <description>초보자를 위한 직관적 비유: 서버 수천 대가 가동 중인 데이터센터 룸에 불이 났을 때 일반 스프링클러처럼 천장에서 물을 뿌리면, 불은 꺼질지 몰라도 수백억 원 상당의 GPU와 스토리지가 누전과 침수로 영구 파손됩니다. 청정소화설비 는 전자기기에 물기나 화학 잔여물을 전혀 남기지 않고 전기를 통하지 않는 특수 불활성 가스 또는 친환경 소화약제를 분사하여, 장</description>
-    </item>
-    <item>
-      <title>DC InfraOps Trends - 2026년 10월 30일</title>
-      <link>https://ywmoon.github.io/article/2026-10-30-dc-infraops-trends-report/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-30-dc-infraops-trends-report/</guid>
-      <pubDate>Fri, 30 Oct 2026 05:46:00 +0900</pubDate>
-      <category>Newsletter</category>
-      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 빅테크 실적 분화와 초대형 CapEx 현금흐름 충격 및 투자 방식의 명암 | 글로벌 빅테크의 3분기 실적 발표가 본격화된 가운데 막대한 설비투자(CapEx) 집행 방식에 따른 현금흐름의 명암이 극명하게 엇갈림. 알파벳은 구글 클라우드 매출이 전년... ͏</description>
-    </item>
-    <item>
-      <title>[2026.10.29] 글로벌 인프라 브리핑: 빅테크 설비투자 분기 500억 달러 돌파와 임차·구축 셈법 분화 &amp; GE 버노바 12조 원 전력망 인수와 AIDC 냉각 표준화</title>
-      <link>https://ywmoon.github.io/article/2026-10-29-daily-infraops-briefing/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-10-29-daily-infraops-briefing/</guid>
-      <pubDate>Thu, 29 Oct 2026 05:49:00 +0900</pubDate>
-      <category>Daily Briefing</category>
-      <description>빅테크 설비투자 양극화와 수익성 시험대: 구글의 분기 설비투자 514억 달러 도달 및 메타의 133조 원 규모 주식 발행 추진 속에서, 코로케이션 임차(MS)와 직접 구축(아마존)으로 양분된 인프라 자본 배분 전략이 3분기 실적을 기점으로 본격적인 현금흐름 검증대에 올랐습니다. 계통 병목을 돌파하는 전력 인프라 재편: GE 버노바의 90억 달러(약 12.0</description>
     </item>
   </channel>
 </rss>
