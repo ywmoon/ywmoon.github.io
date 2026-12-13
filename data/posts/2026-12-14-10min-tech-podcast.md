@@ -1,0 +1,143 @@
+---
+id: 2026-12-14-10min-tech-podcast
+title: "[2026.12.14] [10-Min English Podcast] Nvidia's Retained-Ownership Shift, Texas Grid Audits, and Waterless Cooling"
+date: 2026-12-14
+time: "05:45"
+category: Podcast
+status: published
+summary: "오늘의 10분 심층 팟캐스트는 엔비디아의 해외 클라우드 대상 GPU 판매 중단 및 소유권 유지 임대 전환이 불러온 네오클라우드 자금난과 빅테크 설비투자 둔화 전망, 미국 텍사스 ERCOT의 11GW 규모 허수 데이터센터 계통 연기 및 원전·가스·소음 갈등, MS의 한국 투자 일본 선회 검토와 국내 인프라 안전 과제를 분석합니다. 이어 삼성전자 모덱서스 인수"
+labels:
+  - EnglishPodcast
+  - TechEnglish
+  - 비즈니스영어
+  - AWS
+  - AI인프라
+  - 데이터센터
+  - 액체냉각
+---
+
+
+    <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.8; color: #1E293B; max-width: 820px; margin: 0 auto;">
+        
+        <!-- Podcast Hero Audio Player Card -->
+        <div style="background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%); border-radius: 12px; padding: 24px 28px; margin-bottom: 28px; color: #FFFFFF; box-shadow: 0 4px 12px rgba(0,0,0,0.15); border-top: 4px solid #38BDF8;">
+            <div style="display: flex; align-items: center; margin-bottom: 8px;">
+                <span style="background: #38BDF8; color: #0F172A; font-size: 11.5px; font-weight: 800; padding: 3px 10px; border-radius: 4px; text-transform: uppercase; letter-spacing: 1px;">🎧 10-MIN TECH ENGLISH PODCAST</span>
+            </div>
+            <h2 style="font-size: 20px; font-weight: 800; color: #FFFFFF; margin: 8px 0 10px 0; line-height: 1.4;">[2026.12.14] [10-Min English Podcast] Nvidia's Retained-Ownership Shift, Texas Grid Audits, and Waterless Cooling</h2>
+            <p style="font-size: 13.5px; color: #CBD5E1; line-height: 1.6; margin-bottom: 16px;">
+                오늘의 10분 심층 팟캐스트는 엔비디아의 해외 클라우드 대상 GPU 판매 중단 및 소유권 유지 임대 전환이 불러온 네오클라우드 자금난과 빅테크 설비투자 둔화 전망, 미국 텍사스 ERCOT의 11GW 규모 허수 데이터센터 계통 연기 및 원전·가스·소음 갈등, MS의 한국 투자 일본 선회 검토와 국내 인프라 안전 과제를 분석합니다. 이어 삼성전자 모덱서스 인수와 카르만 인더스트리즈의 무수 초임계 이산화탄소 냉각, 800V DC 전력 부품 및 국내 EPC 모듈러 공법, AWS 자체 칩·에이전트 공세, 그리고 NHN클라우드 해킹 확산과 AI 해킹 에이전트 방어 전략까지 6대 핵심 축을 심층 해설합니다.
+            </p>
+            
+            <div style="background: rgba(255,255,255,0.08); padding: 12px 16px; border-radius: 8px; margin-bottom: 12px;">
+                <div style="font-size: 12.5px; color: #38BDF8; font-weight: 700; margin-bottom: 6px;">🎙️ AI Tech Anchor: Christopher (American English Neural HD) • ⏱️ 약 10분</div>
+                <audio controls preload="metadata" style="width: 100%; height: 42px; outline: none;">
+                    <source src="https://raw.githubusercontent.com/ywmoon/dc-infraops-podcast/main/podcasts/podcast_20261214.mp3" type="audio/mp3">
+                    Your browser does not support the audio player.
+                </audio>
+            </div>
+        
+            <div style="font-size: 12px; color: #94A3B8; text-align: right;">
+                Hosting: GitHub CDN • Duration: ~10 mins • Datacenter & Cloud InfraOps
+            </div>
+        </div>
+
+        <!-- Section 1: Full English Transcript -->
+        <h3 style="font-size: 18px; font-weight: 700; color: #0F172A; border-left: 4px solid #0284C7; padding-left: 12px; margin: 36px 0 16px 0;">
+            📜 Full English Transcript (영문 전체 대본)
+        </h3>
+        <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 8px; padding: 22px 26px; margin-bottom: 30px;">
+            <div style='font-size: 12px; font-weight: 800; color: #0284C7; letter-spacing: 0.5px; text-transform: uppercase; margin: 2px 0 8px 0;'>🎙️ Part 1 · Executive Overview &amp; Headline Briefing</div><p style='margin-bottom: 14px; font-size: 14.5px; line-height: 1.8; color: #334155;'>Good Morning Cloud Architects, Infrastructure Engineers, and Technology Leaders! Welcome to today&#x27;s DC InfraOps Daily In-Depth Briefing for 2026.12.14. Today, we examine a pivotal structural shift across global compute supply chains, power grids, and thermal engineering. On Capitol Hill, Nvidia announced it is ending direct GPU sales to regional cloud providers in favor of an end-to-end compliance leasing structure, triggering immediate shockwaves across neocloud financing. Simultaneously, Texas grid operator ERCOT disqualified 18 speculative data center projects totaling 11 gigawatts, while South Korea faces a potential multi-trillion-won investment diversion to Japan due to domestic grid bottlenecks. On the engineering front, <span style="background-color: #FEF9C3; color: #0F172A; font-weight: 700; padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #FACC15;">waterless supercritical cooling</span>, 800-volt direct-current rack architectures, and prefabricated modular construction are redefining physical buildouts. Finally, we assess AWS&#x27;s custom silicon push, a 900,000-record cloud breach spillover in Korea, and new decoy-based cyber defenses against autonomous hacking agents. Let us begin with the capital and power realities shaping today&#x27;s market. First, Nvidia CEO Jensen Huang testified before the US House Permanent Select Committee on Intelligence that Nvidia will stop selling GPUs directly to certain regional cloud providers to prevent illegal hardware diversion to China. Beginning immediately with the Vera Rubin architecture, Nvidia will supply complete, integrated computer systems under a <span style="background-color: #FEF9C3; color: #0F172A; font-weight: 700; padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #FACC15;">retained-ownership model</span>, maintaining legal title for the hardware&#x27;s entire useful life so providers cannot resell equipment they do not own. This regulatory gatekeeping has intensified financing pressure on smaller neocloud operators. In the United Kingdom, Nscale halted construction on its West Virginia data center despite holding a 44.6 billion dollar contract with Anthropic, as it faces a February financing deadline that could trigger contract termination. Following warnings from Elon Musk about potential neocloud insolvencies, thermal and power equipment supplier Vertiv saw its shares drop 8 percent. Elsewhere, Rowan Digital paused a 300-megawatt Texas facility due to grid approval delays, and Blue Owl put a 25 billion dollar data center sale on hold. Macro indicators reinforce this caution: analysts project hyperscaler capital expenditure growth to decelerate from 110 percent this year to roughly 45 percent, while Bloomberg Intelligence reduced its hyperscale cloud investment forecast by 300 billion dollars. Second, power grid constraints are forcing stricter vetting of interconnection pipelines. In Texas, an ERCOT audit ordered earlier this year revealed that 67 percent of data center grid applicants lacked firm end customers. Consequently, ERCOT disqualified 18 projects totaling 11 gigawatts while clearing 234 viable projects. Even after removing speculative load, ERCOT projects peak Texas electricity demand could double from its record 91.1 gigawatts to 184.3 gigawatts by 2032. As grid timelines stretch, on-site generation is sparking local friction. SpaceX&#x27;s Mississippi data center generators emitted nitrogen oxides at 19 times the regulatory threshold, prompting resident lawsuits and pushing Elon Musk to construct a 64-foot sound wall around the site. Similarly, Microsoft committed 35 million dollars to local infrastructure in Cheyenne, Wyoming, following an air-pollution reduction order. Meanwhile, Amazon announced a 3 billion dollar, seven-building campus in Sidney, Ohio, and secured Texas Public Utility Commission approval for a 1,200-megawatt power deal at the Comanche Peak nuclear plant. To secure baseload power, Amazon-backed X-energy advanced four nuclear reactors at a Dow Chemical site in Texas, and I Squared-backed LCI reached a final investment decision on a 400-megawatt gas and carbon-capture plant in Illinois linked to Google. Complementing these physical builds, Google DeepMind unveiled AI models designed for millisecond-level <span style="background-color: #FEF9C3; color: #0F172A; font-weight: 700; padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #FACC15;">grid congestion mitigation</span>. Third, interconnection delays are reshaping sovereign investment decisions in Asia. Grid bottlenecks have stalled Microsoft&#x27;s planned Busan AI data center, prompting reports that Microsoft is considering shifting trillions of won in investment from South Korea to Japan. Although South Korea&#x27;s AI power demand forecast tripled over the past year, the upcoming AI Data Center Special Act—just three months from enforcement—faces criticism for lacking clear permitting timeout rules and renewable procurement standards. At the same time, South Korea&#x27;s 12th Basic Plan for Electricity Supply and Demand remains deadlocked over a 32-percentage-point gap in 2040 nuclear power targets. Domestic hubs are still advancing, however: Jeonnam-Gwangju proposed co-locating a semiconductor fab, AI data center, and cooling manufacturing plant, while SK Telecom is pursuing staged investments toward a 15-gigawatt target by 2035. Safety enforcement is also tightening after a National Fire Agency inspection in Pangyo found 17 data centers without physical separation between server rooms and battery rooms. Turning to engineering and supply chains, thermal management and power distribution are undergoing rapid consolidation. Samsung Electronics confirmed its 14.5 billion dollar acquisition of US cooling specialist Modexus, sharpening competition with LG Electronics. In parallel, cooling startup Karman Industries raised 320 million dollars at a 1.6 billion dollar valuation, backed by Google and Microsoft. Karman has already secured over 3 gigawatts of data center demand using <span style="background-color: #FEF9C3; color: #0F172A; font-weight: 700; padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #FACC15;">waterless supercritical cooling</span>, which relies on supercritical carbon dioxide instead of evaporative water. Inside the server rack, Nvidia&#x27;s shift toward 800-volt direct-current power is opening opportunities for component makers such as South Korea&#x27;s Aetum, which is targeting AI servers with ultra-slim magnetic parts. Korean engineering and electrical firms are also capturing global demand: Daewoo E&amp;C partnered with Eon on prefabricated modular data centers to compress construction schedules, STX Engine and ABB Korea signed an agreement to integrate emergency diesel generators with high-voltage uninterruptible power supplies, and Gaon Cable won a busduct order for an 800-megawatt US AI facility. In silicon supply chains, Samsung Electro-Mechanics expanded AI chip substrate deliveries from Nvidia to Amazon and Tesla, while Samsung Electronics is reportedly evaluating a 226 million dollar stake in domestic NPU designer Rebellions. Fifth, hyperscalers are diversifying compute, memory, and agent stacks. AWS&#x27;s CEO stated that Amazon will deploy 2 million Nvidia chips over the next two years to address severe supply constraints, yet noted that its custom Trainium 3 chip demonstrated twice the performance of Nvidia&#x27;s GB300, signaling pressure on Nvidia&#x27;s pricing power and CUDA software moat. Amazon also reported cutting DRAM usage by up to 90 percent in select services through software rewrites, while negotiating next-generation HBM supply with Samsung Electronics and SK Hynix. To capture enterprise AI workloads, AWS introduced Bedrock Gateway and Smart Routing to reduce AI spending by 50 percent, alongside Claude Managed Agents in preview, entering direct competition with Google and Microsoft. Google Cloud, meanwhile, locked in at least 121.3 billion dollars in cloud commitments from Anthropic. Beyond terrestrial builds, Amazon booked 28 Terran R rocket launches with Relativity Space for its Leo satellite network. In the Middle East, AWS experienced a UAE data center outage after external objects struck a facility, though executives confirmed regional investments remain on track, and Microsoft added three availability zones in Abu Dhabi to reach six. Sixth, cybersecurity incidents and geopolitical regulations are testing operational resilience. In South Korea, a breach at NHN Cloud&#x27;s Gwangju National AI Data Center cascaded through NHN Commerce to Kia Shop, exposing 900,000 customer records and fueling debate over migrating government systems to private clouds. Following a separate breach at NHN Techorus, Japan&#x27;s Cygames decided to migrate five game server environments to AWS. Globally, HashiCorp took HCP Terraform offline after confirming a cloud-credential breach, and HotSchedules suffered a major outage days after emergency Microsoft IIS patching. Warning that cyberattacks could target AI data center power grids, Microsoft&#x27;s president proposed a five-point Know Your Customer framework for cloud AI. On the defensive side, AWS implemented an <span style="background-color: #FEF9C3; color: #0F172A; font-weight: 700; padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #FACC15;">adversarial decoy defense</span> that traps AI hacking agents using fake administrator keys and classic games like Tetris, Pong, and Frogger, slowing attacks by 2.5 times and cutting success rates by 21 percent. AWS also partnered with IBM on quantum-safe transitions, while Korea&#x27;s Vessl AI released GC-Bench to evaluate GPU cluster fault recovery. Finally, geopolitical friction persists: US remote-access curbs on overseas AI chips stalled Southeast Asian builds, Brazil restricted domestic private clouds in government decrees, and local protests are challenging India&#x27;s 200 billion dollar AI infrastructure push. Before we wrap up, let us review five essential business English and engineering terms from today&#x27;s briefing. First, <span style="background-color: #FEF9C3; color: #0F172A; font-weight: 700; padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #FACC15;">retained-ownership model</span>. In today&#x27;s script: Beginning immediately with the Vera Rubin architecture, Nvidia will supply complete, integrated computer systems under a <span style="background-color: #FEF9C3; color: #0F172A; font-weight: 700; padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #FACC15;">retained-ownership model</span>, maintaining legal title for the hardware&#x27;s entire useful life so providers cannot resell equipment they do not own. In infrastructure finance, this shifts capital from outright asset purchases to controlled operational leases. Second, <span style="background-color: #FEF9C3; color: #0F172A; font-weight: 700; padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #FACC15;">interconnection queue audit</span>. We noted: In Texas, an ERCOT audit ordered earlier this year revealed that 67 percent of data center grid applicants lacked firm end customers. Conducting an <span style="background-color: #FEF9C3; color: #0F172A; font-weight: 700; padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #FACC15;">interconnection queue audit</span> allows utilities to strip out speculative capacity and allocate transmission upgrades to viable loads. Third, <span style="background-color: #FEF9C3; color: #0F172A; font-weight: 700; padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #FACC15;">grid congestion mitigation</span>. As covered earlier: Complementing these physical builds, Google DeepMind unveiled AI models designed for millisecond-level <span style="background-color: #FEF9C3; color: #0F172A; font-weight: 700; padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #FACC15;">grid congestion mitigation</span>. This refers to real-time software and hardware controls that relieve transmission bottlenecks before curtailment occurs. Fourth, <span style="background-color: #FEF9C3; color: #0F172A; font-weight: 700; padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #FACC15;">waterless supercritical cooling</span>. We highlighted: Karman has already secured over 3 gigawatts of data center demand using <span style="background-color: #FEF9C3; color: #0F172A; font-weight: 700; padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #FACC15;">waterless supercritical cooling</span>, which relies on supercritical carbon dioxide instead of evaporative water. For site planners in arid regions, this eliminates municipal water dependency. Fifth, <span style="background-color: #FEF9C3; color: #0F172A; font-weight: 700; padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #FACC15;">adversarial decoy defense</span>. We reported: On the defensive side, AWS implemented an <span style="background-color: #FEF9C3; color: #0F172A; font-weight: 700; padding: 1px 5px; border-radius: 4px; border-bottom: 2px solid #FACC15;">adversarial decoy defense</span> that traps AI hacking agents using fake administrator keys and classic games like Tetris, Pong, and Frogger, slowing attacks by 2.5 times and cutting success rates by 21 percent. Engineers use this technique to waste an attacker&#x27;s compute budget and buy time for automated containment. To close today&#x27;s briefing, the defining theme across compute, power, and cooling is verification. Hardware vendors are verifying end-user custody through retained ownership, grid operators are auditing interconnection queues for firm demand, and security teams are verifying identity through stricter customer controls. For infrastructure leaders, capital discipline, verifiable power access, and waterless thermal resilience will determine which projects actually reach commissioning in 2027. Thank you for listening to DC InfraOps Daily In-Depth Briefing. Have a productive and resilient day.</p>
+        </div>
+
+        <!-- Section 2: Key Expressions -->
+        <h3 style="font-size: 18px; font-weight: 700; color: #0F172A; border-left: 4px solid #3B82F6; padding-left: 12px; margin: 30px 0 16px 0;">
+            💡 Today's Essential Business English (오늘의 핵심 비즈니스 영어 표현 5선)
+        </h3>
+        <p style="font-size: 13.5px; color: #64748B; margin-bottom: 16px;">
+            오늘 팟캐스트에서 글로벌 빅테크와 데이터센터 엔지니어링을 다루며 등장한 핵심 실무 표현입니다.
+        </p>
+        
+        <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-left: 4px solid #3B82F6; border-radius: 8px; padding: 16px 20px; margin-bottom: 14px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+            <div style="font-size: 16px; font-weight: 700; color: #1E293B; margin-bottom: 4px;">
+                <span style="background: #EFF6FF; color: #2563EB; font-size: 12px; padding: 2px 8px; border-radius: 12px; margin-right: 6px; font-weight: bold;">Key 1</span>
+                retained-ownership model
+            </div>
+            <div style="font-size: 14px; color: #059669; font-weight: 600; margin-bottom: 8px;">
+                💡 뜻: 소유권 유지 모델 (장비를 판매하지 않고 공급사가 수명 종료 시까지 법적 소유권을 보유하는 임대·통제 방식)
+            </div>
+            <div style="font-size: 13.5px; color: #334155; background: #F8FAFC; padding: 8px 12px; border-radius: 6px; margin-bottom: 6px; font-style: italic;">
+                "Beginning immediately with the Vera Rubin architecture, Nvidia will supply complete, integrated computer systems under a retained-ownership model, maintaining legal title for the hardware's entire useful life so providers cannot resell equipment they do not own."
+            </div>
+            <div style="font-size: 12.5px; color: #64748B; line-height: 1.6;">
+                엔비디아가 수출 통제 준수와 재판매 차단을 위해 GPU 직접 판매 대신 채택한 공급 구조로, 클라우드 사업자의 자산 보유 방식과 자본 조달(CapEx/OpEx) 셈법을 근본적으로 바꾸는 핵심 비즈니스 용어입니다.
+            </div>
+        </div>
+        
+        <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-left: 4px solid #3B82F6; border-radius: 8px; padding: 16px 20px; margin-bottom: 14px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+            <div style="font-size: 16px; font-weight: 700; color: #1E293B; margin-bottom: 4px;">
+                <span style="background: #EFF6FF; color: #2563EB; font-size: 12px; padding: 2px 8px; border-radius: 12px; margin-right: 6px; font-weight: bold;">Key 2</span>
+                interconnection queue audit
+            </div>
+            <div style="font-size: 14px; color: #059669; font-weight: 600; margin-bottom: 8px;">
+                💡 뜻: 계통 연계 대기열 감사 (전력망 접속 신청 사업의 실수요와 타당성을 전수 검증하는 절차)
+            </div>
+            <div style="font-size: 13.5px; color: #334155; background: #F8FAFC; padding: 8px 12px; border-radius: 6px; margin-bottom: 6px; font-style: italic;">
+                "Conducting an interconnection queue audit allows utilities to strip out speculative capacity and allocate transmission upgrades to viable loads."
+            </div>
+            <div style="font-size: 12.5px; color: #64748B; line-height: 1.6;">
+                텍사스 ERCOT가 확정 고객 없는 허수 데이터센터 11GW를 걸러낸 것처럼, 전력망 병목이 심화된 지역에서 실제 착공 가능한 프로젝트를 선별할 때 사용하는 필수 인프라·규제 표현입니다.
+            </div>
+        </div>
+        
+        <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-left: 4px solid #3B82F6; border-radius: 8px; padding: 16px 20px; margin-bottom: 14px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+            <div style="font-size: 16px; font-weight: 700; color: #1E293B; margin-bottom: 4px;">
+                <span style="background: #EFF6FF; color: #2563EB; font-size: 12px; padding: 2px 8px; border-radius: 12px; margin-right: 6px; font-weight: bold;">Key 3</span>
+                grid congestion mitigation
+            </div>
+            <div style="font-size: 14px; color: #059669; font-weight: 600; margin-bottom: 8px;">
+                💡 뜻: 전력망 혼잡 완화 (송배전망 병목을 실시간으로 해소해 계통 안정성을 확보하는 조치)
+            </div>
+            <div style="font-size: 13.5px; color: #334155; background: #F8FAFC; padding: 8px 12px; border-radius: 6px; margin-bottom: 6px; font-style: italic;">
+                "Complementing these physical builds, Google DeepMind unveiled AI models designed for millisecond-level grid congestion mitigation."
+            </div>
+            <div style="font-size: 12.5px; color: #64748B; line-height: 1.6;">
+                대규모 AI 데이터센터 부하가 급증할 때 물리적 송전선 증설 전까지 출력 제한(curtailment)을 피하고 전력망 효율을 극대화하는 계통 운영 핵심 개념입니다.
+            </div>
+        </div>
+        
+        <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-left: 4px solid #3B82F6; border-radius: 8px; padding: 16px 20px; margin-bottom: 14px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+            <div style="font-size: 16px; font-weight: 700; color: #1E293B; margin-bottom: 4px;">
+                <span style="background: #EFF6FF; color: #2563EB; font-size: 12px; padding: 2px 8px; border-radius: 12px; margin-right: 6px; font-weight: bold;">Key 4</span>
+                waterless supercritical cooling
+            </div>
+            <div style="font-size: 14px; color: #059669; font-weight: 600; margin-bottom: 8px;">
+                💡 뜻: 무수 초임계 냉각 (증발식 냉각수 대신 초임계 이산화탄소 등을 활용해 물 소비 없이 열을 식히는 기술)
+            </div>
+            <div style="font-size: 13.5px; color: #334155; background: #F8FAFC; padding: 8px 12px; border-radius: 6px; margin-bottom: 6px; font-style: italic;">
+                "Karman has already secured over 3 gigawatts of data center demand using waterless supercritical cooling, which relies on supercritical carbon dioxide instead of evaporative water."
+            </div>
+            <div style="font-size: 12.5px; color: #64748B; line-height: 1.6;">
+                수자원 부족 지역의 인허가 장벽을 넘고 고발열 AI 랙을 처리하기 위해 빅테크들이 주목하는 차세대 데이터센터 열관리 엔지니어링 용어입니다.
+            </div>
+        </div>
+        
+        <div style="background: #FFFFFF; border: 1px solid #E2E8F0; border-left: 4px solid #3B82F6; border-radius: 8px; padding: 16px 20px; margin-bottom: 14px; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+            <div style="font-size: 16px; font-weight: 700; color: #1E293B; margin-bottom: 4px;">
+                <span style="background: #EFF6FF; color: #2563EB; font-size: 12px; padding: 2px 8px; border-radius: 12px; margin-right: 6px; font-weight: bold;">Key 5</span>
+                adversarial decoy defense
+            </div>
+            <div style="font-size: 14px; color: #059669; font-weight: 600; margin-bottom: 8px;">
+                💡 뜻: 적대적 미끼 방어 (가짜 권한 키나 함정 환경을 배치해 공격자의 자동화 침투를 지연·무력화하는 보안 기법)
+            </div>
+            <div style="font-size: 13.5px; color: #334155; background: #F8FAFC; padding: 8px 12px; border-radius: 6px; margin-bottom: 6px; font-style: italic;">
+                "On the defensive side, AWS implemented an adversarial decoy defense that traps AI hacking agents using fake administrator keys and classic games like Tetris, Pong, and Frogger, slowing attacks by 2.5 times and cutting success rates by 21 percent."
+            </div>
+            <div style="font-size: 12.5px; color: #64748B; line-height: 1.6;">
+                자율형 AI 해킹 에이전트의 고속 공격에 맞서 공격자의 연산 자원과 시간을 소모시키고 방어팀의 대응 시간을 벌어주는 최신 클라우드 보안 전략을 설명할 때 활용됩니다.
+            </div>
+        </div>
+        
+    
+<div class='infraops-series-crosslinks' style='margin-top: 44px; padding: 20px 24px; background-color: #F8FAFC; border: 1px solid #CBD5E1; border-top: 3px solid #0284C7; border-radius: 8px; font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, sans-serif;'><div style='font-size: 13.5px; font-weight: 800; color: #0F172A; letter-spacing: 0.2px; margin-bottom: 12px;'>📚 오늘 함께 발행된 InfraOps 인텔리전스 시리즈 (2026.12.14)</div><table border='0' cellpadding='0' cellspacing='0' width='100%' style='background-color: #FFFFFF; border: 1px solid #E2E8F0; border-collapse: collapse;'><tr style='background-color: #FFFFFF;'><td width='120' valign='middle' style='padding: 9px 8px 9px 12px; border-bottom: 1px solid #F1F5F9; white-space: nowrap;'><span style='background-color: #E0F2FE; color: #0369A1; font-size: 11px; font-weight: 800; padding: 2px 7px; border-radius: 4px; display: inline-block;'>📰 BRIEFING</span></td><td valign='middle' style='padding: 9px 12px 9px 4px; border-bottom: 1px solid #F1F5F9; font-size: 13.5px; line-height: 1.45;'><a href='https://ywmoon.github.io/#article/2026-12-14-daily-infraops-briefing' target='_blank' style='color: #0F172A; font-weight: 700; text-decoration: none;'>글로벌 인프라 브리핑: 엔비디아 GPU 임대 전환·네오클라우드 자금난 &amp; 텍사스 11GW 계통 제동 <span style='color: #0369A1; font-size: 11.5px; font-weight: 700;'>➔</span></a></td></tr><tr style='background-color: #F8FAFC;'><td width='120' valign='middle' style='padding: 9px 8px 9px 12px; border-bottom: 1px solid #F1F5F9; white-space: nowrap;'><span style='background-color: #CCFBF1; color: #0F766E; font-size: 11px; font-weight: 800; padding: 2px 7px; border-radius: 4px; display: inline-block;'>🔬 DEEP DIVE</span></td><td valign='middle' style='padding: 9px 12px 9px 4px; border-bottom: 1px solid #F1F5F9; font-size: 13.5px; line-height: 1.45;'><a href='https://ywmoon.github.io/#article/2026-12-14-deepdive-ercot-batch-zero-modular-ai-dc-governance' target='_blank' style='color: #0F172A; font-weight: 700; text-decoration: none;'>ERCOT &#x27;배치 제로&#x27; 적격성 심사와 소음·금융 3중 병목에 대응하는 모듈러 AI 데이터센터 거버넌스 아키텍처 <span style='color: #0F766E; font-size: 11.5px; font-weight: 700;'>➔</span></a></td></tr><tr style='background-color: #FFFFFF;'><td width='120' valign='middle' style='padding: 9px 8px 9px 12px; border-bottom: 1px solid #F1F5F9; white-space: nowrap;'><span style='background-color: #FEF3C7; color: #B45309; font-size: 11px; font-weight: 800; padding: 2px 7px; border-radius: 4px; display: inline-block;'>💡 GLOSSARY</span></td><td valign='middle' style='padding: 9px 12px 9px 4px; border-bottom: 1px solid #F1F5F9; font-size: 13.5px; line-height: 1.45;'><a href='https://ywmoon.github.io/#article/2026-12-14-glossary-data-center-acoustic-mitigation' target='_blank' style='color: #0F172A; font-weight: 700; text-decoration: none;'>데이터센터 소음 저감 공학 (Data Center Acoustic Mitigation) - AI 클러스터의 24시간 굉음을 제어하는 물리적 방어선 <span style='color: #B45309; font-size: 11.5px; font-weight: 700;'>➔</span></a></td></tr><tr style='background-color: #F8FAFC;'><td width='120' valign='middle' style='padding: 9px 8px 9px 12px;  white-space: nowrap;'><span style='background-color: #F1F5F9; color: #334155; font-size: 11px; font-weight: 800; padding: 2px 7px; border-radius: 4px; display: inline-block;'>📧 FULL ARCHIVE</span></td><td valign='middle' style='padding: 9px 12px 9px 4px;  font-size: 13.5px; line-height: 1.45;'><a href='https://ywmoon.github.io/#article/2026-12-14-dc-infraops-trends-report' target='_blank' style='color: #0F172A; font-weight: 700; text-decoration: none;'>DC InfraOps Trends (2026년 12월 14일) — 국내외 전체 기사 아카이브 <span style='color: #334155; font-size: 11.5px; font-weight: 700;'>➔</span></a></td></tr></table></div>
+</div>
