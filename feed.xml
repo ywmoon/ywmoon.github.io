@@ -5,8 +5,48 @@
     <link>https://ywmoon.github.io</link>
     <description>글로벌 AI 데이터센터 전력망, 냉각, 클라우드 인프라 엔지니어링 데일리 트렌드</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 05:43:09 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 05:42:22 -0000</lastBuildDate>
     <atom:link href="https://ywmoon.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[2026.12.15] 글로벌 인프라 브리핑: MS 애저 37개 리전 장애로 드러난 클라우드 집중 리스크 &amp; AI CapEx 자금 경색과 국내 인프라 병목</title>
+      <link>https://ywmoon.github.io/article/2026-12-15-daily-infraops-briefing/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-15-daily-infraops-briefing/</guid>
+      <pubDate>Tue, 15 Dec 2026 05:46:00 +0900</pubDate>
+      <category>Daily Briefing</category>
+      <description>2026년 12월 15일 글로벌 IT 및 데이터센터 인프라 시장은 대규모 클라우드 서비스의 동시 장애로 인한 단일 장애점(SPOF) 리스크와 인공지능(AI) 설비투자(CapEx) 확장에 따른 자금 조달 병목 현상이 동시에 부각된 하루였습니다. 마이크로소프트 애저(Azure)와 메타(Meta)의 연쇄 서비스 장애가 전 세계 항공 및 디지털 서비스에 직접적인</description>
+    </item>
+    <item>
+      <title>[테크 딥다이브] 애저 37개 리전 스토리지 마비로 본 클라우드 호스트 에이전트 장애 전파 메커니즘과 분산 복원력 아키텍처</title>
+      <link>https://ywmoon.github.io/article/2026-12-15-deepdive-azure-storage-host-agent-blast-radius/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-15-deepdive-azure-storage-host-agent-blast-radius/</guid>
+      <pubDate>Tue, 15 Dec 2026 05:45:00 +0900</pubDate>
+      <category>Tech Deep Dive</category>
+      <description>핵심 요약: 마이크로소프트 애저(Azure)의 스토리지 인프라 호스트 에이전트 비정상 종료로 글로벌 37개 리전이 11시간 동안 마비되고, 같은 시기 메타의 주요 플랫폼 역시 약 4시간 동안 동시 장애를 겪었다. 이번 사태는 물리적 이중화를 넘어 소프트웨어 제어 평면과 에이전트 계층의 장애 반경(Blast Radius) 격리가 현대 클라우드 복원력의 핵심</description>
+    </item>
+    <item>
+      <title>[2026.12.15] [10-Min English Podcast] Cloud Concentration Risk, $198B US Grid Gridlock, and AI CapEx Divergence</title>
+      <link>https://ywmoon.github.io/article/2026-12-15-10min-tech-podcast/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-15-10min-tech-podcast/</guid>
+      <pubDate>Tue, 15 Dec 2026 05:44:00 +0900</pubDate>
+      <category>Podcast</category>
+      <description>오늘의 10분 심층 팟캐스트는 애저(Azure) 37개 리전 11시간 장애와 메타 동시 접속 장애로 드러난 클라우드 집중 리스크, 현대차 새만금·동해·신세계 등 국내 AI 데이터센터 착수 속 MS 125MW 부산 프로젝트의 일본 이탈 위기와 특별법 과제, 모건스탠리의 하이퍼스케일러 CapEx 1.6조 달러 전망과 네오클라우드 40% 축소 및 사모자본 유입,</description>
+    </item>
+    <item>
+      <title>[인프라 용어사전] 소프트웨어 정의 스토리지 (Software-Defined Storage, SDS) - 클라우드 장애의 심장부를 관통하는 추상화 계층</title>
+      <link>https://ywmoon.github.io/article/2026-12-15-glossary-software-defined-storage/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-15-glossary-software-defined-storage/</guid>
+      <pubDate>Tue, 15 Dec 2026 05:43:00 +0900</pubDate>
+      <category>Terminology</category>
+      <description>한눈에 보는 핵심 키워드: 스토리지 추상화, 컨트롤 플레인(Control Plane), 데이터 플레인(Data Plane), 스케일아웃 아키텍처, 범용 x86 서버 소프트웨어 정의 스토리지(Software-Defined Storage, SDS) 는 데이터 저장을 담당하는 물리적 디스크 하드웨어(HDD, NVMe SSD)와 이를 관리·제어하는 스토리지 소프트</description>
+    </item>
+    <item>
+      <title>DC InfraOps Trends - 2026년 12월 15일</title>
+      <link>https://ywmoon.github.io/article/2026-12-15-dc-infraops-trends-report/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-15-dc-infraops-trends-report/</guid>
+      <pubDate>Tue, 15 Dec 2026 05:42:00 +0900</pubDate>
+      <category>Newsletter</category>
+      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 애저 37개 리전 마비와 메타 동시 장애로 드러난 클라우드 집중 리스크 | 마이크로소프트 애저가 호스트 에이전트 비정상 종료로 스토리지 인프라 장애를 일으켜 글로벌 37개 리전의 가상머신과 데이터베이스가 마비된 지 11시간 만에 복구됨 . 서울과... ͏</description>
+    </item>
     <item>
       <title>[2026.12.14] 글로벌 인프라 브리핑: 엔비디아 GPU 임대 전환·네오클라우드 자금난 &amp; 텍사스 11GW 계통 제동</title>
       <link>https://ywmoon.github.io/article/2026-12-14-daily-infraops-briefing/</link>
@@ -1166,46 +1206,6 @@
       <pubDate>Thu, 05 Nov 2026 05:55:00 +0900</pubDate>
       <category>Newsletter</category>
       <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 美 중간선거 민주당 양원 장악과 텍사스·오하이오 등 거점 주민투표 가결發 인허가 연쇄 모라토리엄 쇼크 | 2026년 미국 중간선거에서 민주당이 상원과 하원 다수당 지위를 모두 탈환하는 블루 쓰나미가 현실화되면서 글로벌 빅테크의 AI 데이터센터 확... ͏</description>
-    </item>
-    <item>
-      <title>[2026.11.04] 글로벌 인프라 브리핑: 엔비디아 글로벌 DC 탈중국 51% 룰 강제 &amp; 영국 270억 달러 1GW 바이오매스 AIDC 추진</title>
-      <link>https://ywmoon.github.io/article/2026-11-04-daily-infraops-briefing/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-04-daily-infraops-briefing/</guid>
-      <pubDate>Wed, 04 Nov 2026 05:48:00 +0900</pubDate>
-      <category>Daily Briefing</category>
-      <description>엔비디아의 글로벌 클라우드 지침 전면화 : 전 세계 데이터센터 파트너사에 서비스 매출의 최소 51%를 비중국 기업에 배정하도록 구두 지침을 하달하며 제3국을 통한 중국 기업의 AI 가속기 우회 임대 경로를 전면 통제하기 시작했습니다. 빅테크 인프라 확장과 천문학적 금융 조달 : 아마존의 180억 달러 루이지애나 캠퍼스 및 800억 달러 공급업체 금융, 앤트</description>
-    </item>
-    <item>
-      <title>[테크 딥다이브] 송전망 대기열 10년의 돌파구: 영국 드랙스(Drax) 1GW 바이오매스 직결과 BTM 기저부하 전력 아키텍처</title>
-      <link>https://ywmoon.github.io/article/2026-11-04-tech-deepdive/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-04-tech-deepdive/</guid>
-      <pubDate>Wed, 04 Nov 2026 05:47:00 +0900</pubDate>
-      <category>Tech Deep Dive</category>
-      <description>글로벌 AI 데이터센터 인프라의 확장을 가로막는 병목 지점이 반도체 공급에서 전력 계통 연계(Grid Interconnection)로 급격히 전이되고 있습니다. 특히 영국을 비롯한 서유럽과 북미 주요 국가의 공용 송전망(National Grid) 접속 대기 기간은 짧게는 7년에서 길게는 15년까지 지연되고 있습니다. 수백 메가와트(MW)에서 기가와트(GW)</description>
-    </item>
-    <item>
-      <title>[2026.11.04] [10-Min English Podcast] Geopolitical Capacity Caps, Megawatt Off-Grid Power, and Single-Phase Immersion Frontiers</title>
-      <link>https://ywmoon.github.io/article/2026-11-04-10min-tech-podcast/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-04-10min-tech-podcast/</guid>
-      <pubDate>Wed, 04 Nov 2026 05:46:00 +0900</pubDate>
-      <category>Podcast</category>
-      <description>오늘의 10분 심층 팟캐스트는 2026년 11월 4일 글로벌 데이터센터 및 클라우드 인프라 전반을 뒤흔든 6대 핵심 동향을 종합적으로 다룹니다. 첫째, 엔비디아가 전 세계 클라우드 고객사에 중국 기업 매출 비중을 49% 이하로 제한하고 51% 이상을 비중국 기업에 할당하도록 구두 지침을 통보하여 우회 수출 통로를 차단한 조치와 100만 달러 규모의 LLM재</description>
-    </item>
-    <item>
-      <title>[인프라 용어사전] LLM 재킹 (LLMJacking) - 탈취된 클라우드 자격 증명으로 생성형 AI API와 고성능 컴퓨팅 자원을 무단 편취하는 신종 보안 위협</title>
-      <link>https://ywmoon.github.io/article/2026-11-04-glossary-llm-jacking/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-04-glossary-llm-jacking/</guid>
-      <pubDate>Wed, 04 Nov 2026 05:45:00 +0900</pubDate>
-      <category>Terminology</category>
-      <description>탈취된 클라우드 자격 증명을 악용해 완전관리형 파운데이션 모델 API를 무단 호출하고 고비용 AI 인프라 자원을 편취하는 신종 클라우드 침해 공격 공식 정의: LLM 재킹(LLMJacking) 은 유출된 클라우드 자격 증명(AWS IAM Access Key, 서비스 계정 토큰 등)을 악용하여 기업의 클라우드 환경 내에 배포된 대형언어모델(LLM) API 엔</description>
-    </item>
-    <item>
-      <title>DC InfraOps Trends - 2026년 11월 04일</title>
-      <link>https://ywmoon.github.io/article/2026-11-04-dc-infraops-trends-report/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-04-dc-infraops-trends-report/</guid>
-      <pubDate>Wed, 04 Nov 2026 05:44:00 +0900</pubDate>
-      <category>Newsletter</category>
-      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 엔비디아의 글로벌 데이터센터 51% 비중국 할당 강제와 대중국 우회 차단 | 엔비디아가 전 세계 클라우드 및 데이터센터 협력사에 서비스 매출의 최소 51%를 중국 이외 기업에 판매하도록 구두 지침을 전격 통보함 . 이는 데이터센터 파트너들의 중국... ͏</description>
     </item>
   </channel>
 </rss>

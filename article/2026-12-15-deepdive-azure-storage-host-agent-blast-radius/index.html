@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[테크 딥다이브] 애저 37개 리전 스토리지 마비로 본 클라우드 호스트 에이전트 장애 전파 메커니즘과 분산 복원력 아키텍처</title>
+  <meta name="description" content="핵심 요약: 마이크로소프트 애저(Azure)의 스토리지 인프라 호스트 에이전트 비정상 종료로 글로벌 37개 리전이 11시간 동안 마비되고, 같은 시기 메타의 주요 플랫폼 역시 약 4시간 동안 동시 장애를 겪었다. 이번 사태는 물리적 이중화를 넘어 소프트웨어 제어 평면과 에이전트 계층의 장애 반경(Blast Radius) 격리가 현대 클라우드 복원력의 핵심" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://ywmoon.github.io/article/2026-12-15-deepdive-azure-storage-host-agent-blast-radius/" />
+  <!-- OpenGraph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="[테크 딥다이브] 애저 37개 리전 스토리지 마비로 본 클라우드 호스트 에이전트 장애 전파 메커니즘과 분산 복원력 아키텍처" />
+  <meta property="og:description" content="핵심 요약: 마이크로소프트 애저(Azure)의 스토리지 인프라 호스트 에이전트 비정상 종료로 글로벌 37개 리전이 11시간 동안 마비되고, 같은 시기 메타의 주요 플랫폼 역시 약 4시간 동안 동시 장애를 겪었다. 이번 사태는 물리적 이중화를 넘어 소프트웨어 제어 평면과 에이전트 계층의 장애 반경(Blast Radius) 격리가 현대 클라우드 복원력의 핵심" />
+  <meta property="og:url" content="https://ywmoon.github.io/article/2026-12-15-deepdive-azure-storage-host-agent-blast-radius/" />
+  <meta property="og:image" content="https://ywmoon.github.io/assets/avatar.jpg" />
+  <meta property="og:site_name" content="Datacenter InfraOps &amp; Cloud Industry Notes" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="[테크 딥다이브] 애저 37개 리전 스토리지 마비로 본 클라우드 호스트 에이전트 장애 전파 메커니즘과 분산 복원력 아키텍처" />
+  <meta name="twitter:description" content="핵심 요약: 마이크로소프트 애저(Azure)의 스토리지 인프라 호스트 에이전트 비정상 종료로 글로벌 37개 리전이 11시간 동안 마비되고, 같은 시기 메타의 주요 플랫폼 역시 약 4시간 동안 동시 장애를 겪었다. 이번 사태는 물리적 이중화를 넘어 소프트웨어 제어 평면과 에이전트 계층의 장애 반경(Blast Radius) 격리가 현대 클라우드 복원력의 핵심" />
+  <meta name="twitter:image" content="https://ywmoon.github.io/assets/avatar.jpg" />
+  <!-- Structured Data: Google Schema.org (Article) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "[테크 딥다이브] 애저 37개 리전 스토리지 마비로 본 클라우드 호스트 에이전트 장애 전파 메커니즘과 분산 복원력 아키텍처",
+  "description": "핵심 요약: 마이크로소프트 애저(Azure)의 스토리지 인프라 호스트 에이전트 비정상 종료로 글로벌 37개 리전이 11시간 동안 마비되고, 같은 시기 메타의 주요 플랫폼 역시 약 4시간 동안 동시 장애를 겪었다. 이번 사태는 물리적 이중화를 넘어 소프트웨어 제어 평면과 에이전트 계층의 장애 반경(Blast Radius) 격리가 현대 클라우드 복원력의 핵심",
+  "datePublished": "2026-12-15T05:45:00+09:00",
+  "dateModified": "2026-12-15 05:42:00+09:00",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ywmoon.github.io/article/2026-12-15-deepdive-azure-storage-host-agent-blast-radius/"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "James Moon (문연욱)",
+    "jobTitle": "AWS Data Center Engineering Operations Cluster Manager",
+    "url": "https://www.linkedin.com/in/ywmoon"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "James Moon",
+    "url": "https://ywmoon.github.io",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ywmoon.github.io/assets/avatar.jpg"
+    }
+  },
+  "image": "https://ywmoon.github.io/assets/avatar.jpg",
+  "keywords": "테크딥다이브, 클라우드복원력, 애저장애, 스토리지아키텍처, 데이터센터"
+}
+  </script>
+  <!-- Instant redirect for real users -->
+  <meta http-equiv="refresh" content="0; url=https://ywmoon.github.io/#article/2026-12-15-deepdive-azure-storage-host-agent-blast-radius" />
+  <script>window.location.replace('https://ywmoon.github.io/#article/2026-12-15-deepdive-azure-storage-host-agent-blast-radius');</script>
+</head>
+<body></body>
+</html>
