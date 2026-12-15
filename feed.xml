@@ -5,8 +5,48 @@
     <link>https://ywmoon.github.io</link>
     <description>글로벌 AI 데이터센터 전력망, 냉각, 클라우드 인프라 엔지니어링 데일리 트렌드</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 05:42:22 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:42:37 -0000</lastBuildDate>
     <atom:link href="https://ywmoon.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[2026.12.16] 글로벌 인프라 브리핑: 엔비디아 '1년 외상' 전략과 오라클 146% 클라우드 성장, 그리고 K-전력기기·해상 원전 투자</title>
+      <link>https://ywmoon.github.io/article/2026-12-16-daily-infraops-briefing/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-16-daily-infraops-briefing/</guid>
+      <pubDate>Wed, 16 Dec 2026 05:46:00 +0900</pubDate>
+      <category>Daily Briefing</category>
+      <description>글로벌 인공지능(AI) 인프라 시장이 대규모 자본 투입의 수확과 재무적 부담이 동시에 교차하는 국면에 진입했습니다. 엔비디아의 대금 결제 유예 정책과 오라클의 기가와트(GW)급 캠퍼스 조기 완공 사례는 컴퓨팅 확보 경쟁의 현주소를 보여주는 한편, 국내외 전력망 설비 증설과 데이터센터 탄소 배출 관리 문제는 인프라 운영의 구조적 과제를 드러내고 있습니다. 2</description>
+    </item>
+    <item>
+      <title>[테크 딥다이브] 45만 GB200 기가와트급 클러스터 조기 가동과 AI 반도체 1년 외상 거래가 드러낸 컴퓨팅 인프라 자본·아키텍처 재편</title>
+      <link>https://ywmoon.github.io/article/2026-12-16-deepdive-gw-gb200-cluster-vendor-financing/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-16-deepdive-gw-gb200-cluster-vendor-financing/</guid>
+      <pubDate>Wed, 16 Dec 2026 05:45:00 +0900</pubDate>
+      <category>Tech Deep Dive</category>
+      <description>핵심 요약: 오라클이 텍사스 애빌린 스타게이트 캠퍼스에 832MW IT 부하 규모의 엔비디아 GB200 45만 5,000개를 조기 완공하고 반납된 GPU 클러스터를 6.5시간 만에 12% 프리미엄으로 재판매한 가운데, 엔비디아는 아마존에 최대 364일·메타에 90일의 대금 지급 유예를 제공하며 빅테크 이탈 방어에 나섰다. 본 칼럼은 기가와트급 AI 컴퓨팅</description>
+    </item>
+    <item>
+      <title>[2026.12.16] [10-Min English Podcast] Nvidia's 364-Day GPU Terms, Oracle's CapEx Strain &amp; Floating Nuclear Power</title>
+      <link>https://ywmoon.github.io/article/2026-12-16-10min-tech-podcast/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-16-10min-tech-podcast/</guid>
+      <pubDate>Wed, 16 Dec 2026 05:44:00 +0900</pubDate>
+      <category>Podcast</category>
+      <description>오늘의 10분 심층 팟캐스트는 빅테크의 자체 칩 개발에 대응한 엔비디아의 최대 364일 대금 결제 유예 전략과 오라클의 클라우드 매출 146% 급증 및 308억 달러 CapEx로 인한 잉여현금흐름 적자 전환을 분석합니다. 또한 클라우드플레어·앤트로픽의 초대형 컴퓨팅 계약, HD현대일렉트릭의 5,919억 원 전력기기 투자, 한화오션·한전기술의 해상 원전 개발</description>
+    </item>
+    <item>
+      <title>[인프라 용어사전] 제어 평면과 데이터 평면 (Control Plane &amp; Data Plane) - 대규모 클라우드 장애를 막는 아키텍처 분리 원칙</title>
+      <link>https://ywmoon.github.io/article/2026-12-16-glossary-control-plane-data-plane/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-16-glossary-control-plane-data-plane/</guid>
+      <pubDate>Wed, 16 Dec 2026 05:43:00 +0900</pubDate>
+      <category>Terminology</category>
+      <description>제어 평면(Control Plane) 은 인프라 자원의 생성, 설정 변경, 라우팅 경로 계산, 인증 및 상태 관리를 담당하는 ‘지휘 통제실’이며, 데이터 평면(Data Plane) 은 이미 결정된 규칙에 따라 실제 사용자 트래픽과 패킷, 워크로드 연산을 초고속으로 처리하는 ‘물류 고속도로’다. 핵심 목적은 단순하다. 설정 오류나 관리 API 폭주로 지휘 통</description>
+    </item>
+    <item>
+      <title>DC InfraOps Trends - 2026년 12월 16일</title>
+      <link>https://ywmoon.github.io/article/2026-12-16-dc-infraops-trends-report/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-16-dc-infraops-trends-report/</guid>
+      <pubDate>Wed, 16 Dec 2026 05:42:00 +0900</pubDate>
+      <category>Newsletter</category>
+      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 엔비디아 '1년 외상' 전략과 오라클의 AI 인프라 실적·재무 명암 | 엔비디아는 아마존의 자체 칩 확대와 메타의 AMD 600억 달러(약 80.5조 원) 장기 계약 등 이탈 압박을 방어하기 위해 아마존에 최첨단 GPU 납품 후 최대 364일, ... ͏</description>
+    </item>
     <item>
       <title>[2026.12.15] 글로벌 인프라 브리핑: MS 애저 37개 리전 장애로 드러난 클라우드 집중 리스크 &amp; AI CapEx 자금 경색과 국내 인프라 병목</title>
       <link>https://ywmoon.github.io/article/2026-12-15-daily-infraops-briefing/</link>
@@ -1166,46 +1206,6 @@
       <pubDate>Fri, 06 Nov 2026 06:33:00 +0900</pubDate>
       <category>Newsletter</category>
       <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 美 중간선거發 지자체 모라토리엄 확산과 오픈AI의 전력비 전액 부담·무NDA 선언 및 빅테크 해외 우회 검토 | 미국 중간선거 직후 주지사 당선 및 우세를 확정한 후보 36명 중 무려 34명이 데이터센터 규제를 공식 지지하는 것으로 집계되었으며 ... ͏</description>
-    </item>
-    <item>
-      <title>[2026.11.05] 글로벌 인프라 브리핑: 美 중간선거發 데이터센터 모라토리엄 쇼크 &amp; 구글 동남아 20조원 투자 가속</title>
-      <link>https://ywmoon.github.io/article/2026-11-05-daily-infraops-briefing/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-05-daily-infraops-briefing/</guid>
-      <pubDate>Thu, 05 Nov 2026 05:59:00 +0900</pubDate>
-      <category>Daily Briefing</category>
-      <description>2026년 11월 5일, 글로벌 IT 인프라 시장은 미국 중간선거 결과로 인한 전례 없는 정책적·지역적 인허가 규제 국면과 동남아시아 및 국내를 아우르는 대규모 설비투자 확장이 교차하는 중대한 분기점을 맞이하고 있습니다. 전력 수급과 냉각 기술, 인프라 금융 조달의 현실적인 과제들을 심층 점검합니다. 美 중간선거發 인허가 연쇄 모라토리엄: 민주당의 양원 장</description>
-    </item>
-    <item>
-      <title>[테크 딥다이브] 美 중간선거 주민투표 연쇄 셧다운 쇼크: 공공 전력망 종속 탈피와 '완전 고립형 아일랜드 마이크로그리드' 전력 아키텍처</title>
-      <link>https://ywmoon.github.io/article/2026-11-05-deepdive-us-midterms-grid-defection-islanded-microgrid/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-05-deepdive-us-midterms-grid-defection-islanded-microgrid/</guid>
-      <pubDate>Thu, 05 Nov 2026 05:58:00 +0900</pubDate>
-      <category>Tech Deep Dive</category>
-      <description>Grid Infrastructure Disruption 2026년 미국 중간선거에서 전국 45개 주민투표 중 44개 지역이 데이터센터 신규 건설 금지안을 가결했습니다. 일반 가구로 전가되는 전력 요금 폭등과 계통망 포화에 직면한 하이퍼스케일러들은 이제 전통적인 공공 송전망 연계 모델을 영구히 폐기하고, 계통망을 물리적으로 단절한 독자적 온사이트 발전·저장</description>
-    </item>
-    <item>
-      <title>[2026.11.05] [10-Min English Podcast] Post-Election Permitting Moratoriums, On-Site Power Strategies, and Global Sovereign Cloud Pivots</title>
-      <link>https://ywmoon.github.io/article/2026-11-05-10min-tech-podcast/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-05-10min-tech-podcast/</guid>
-      <pubDate>Thu, 05 Nov 2026 05:57:00 +0900</pubDate>
-      <category>Podcast</category>
-      <description>2026년 11월 5일 DC InfraOps 데일리 인뎁스 브리핑은 미국 중간선거 블루 웨이브와 주민투표 가결로 촉발된 데이터센터 인허가 모라토리엄 위기, 빅테크의 설비투자 부채 리스크와 람다·테라울프의 메가 펀딩, 10년 송전망 적체를 뚫기 위한 연료전지 및 퇴역 항공기 제트엔진 자가발전 도입, 800V 직류 배전과 메가와트급 액체냉각 상용화, 오라클-텐</description>
-    </item>
-    <item>
-      <title>[인프라 용어사전] 데이터센터 모라토리엄 (Data Center Moratorium) - AI 전력·용수 쇼크와 주민 반발이 촉발한 인프라 신규 인허가 전면 동결</title>
-      <link>https://ywmoon.github.io/article/2026-11-05-glossary-data-center-moratorium/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-05-glossary-data-center-moratorium/</guid>
-      <pubDate>Thu, 05 Nov 2026 05:56:00 +0900</pubDate>
-      <category>Terminology</category>
-      <description>Infrastructure Operations &amp; Policy Glossary 지방정부 및 규제 당국이 전력망 포화, 수자원 고갈, 주민 생활환경 침해를 사유로 신규 데이터센터의 건축 허가, 토지 용도 변경, 유틸리티 계통 인입 승인을 한시적 또는 무기한 동결하는 공적 규제 조치 직관적 비유: 도로가 꽉 막혀 교통 체증이 한계에 도달하자, 시청에서 신규 대</description>
-    </item>
-    <item>
-      <title>DC InfraOps Trends - 2026년 11월 05일</title>
-      <link>https://ywmoon.github.io/article/2026-11-05-dc-infraops-trends-report/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-05-dc-infraops-trends-report/</guid>
-      <pubDate>Thu, 05 Nov 2026 05:55:00 +0900</pubDate>
-      <category>Newsletter</category>
-      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 美 중간선거 민주당 양원 장악과 텍사스·오하이오 등 거점 주민투표 가결發 인허가 연쇄 모라토리엄 쇼크 | 2026년 미국 중간선거에서 민주당이 상원과 하원 다수당 지위를 모두 탈환하는 블루 쓰나미가 현실화되면서 글로벌 빅테크의 AI 데이터센터 확... ͏</description>
     </item>
   </channel>
 </rss>
