@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[테크 딥다이브] PJM 순환정전 경고와 강제 백업전원 전환: 기가와트급 AI 데이터센터의 전용 발전 아키텍처와 전력 계통 거버넌스 분석</title>
+  <meta name="description" content="핵심 요약: 미국 최대 전력망 운영기관 PJM이 AI 데이터센터 수요 급증에 따른 2027년 여름 순환정전 가능성을 경고하며 신규 데이터센터의 강제 백업전원 전환 권한을 요구하고 나섰다. 공공 전력망의 수용 한계가 임계점에 도달하면서, 메타의 5.2GW(150억 달러) 전액 부담 전용 가스발전소 승인과 마이크로소프트의 2.7GW 셰브론 전용 발전소 환경허가" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://ywmoon.github.io/article/2026-12-18-deepdive-pjm-grid-curtailment-dedicated-gas-generation/" />
+  <!-- OpenGraph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="[테크 딥다이브] PJM 순환정전 경고와 강제 백업전원 전환: 기가와트급 AI 데이터센터의 전용 발전 아키텍처와 전력 계통 거버넌스 분석" />
+  <meta property="og:description" content="핵심 요약: 미국 최대 전력망 운영기관 PJM이 AI 데이터센터 수요 급증에 따른 2027년 여름 순환정전 가능성을 경고하며 신규 데이터센터의 강제 백업전원 전환 권한을 요구하고 나섰다. 공공 전력망의 수용 한계가 임계점에 도달하면서, 메타의 5.2GW(150억 달러) 전액 부담 전용 가스발전소 승인과 마이크로소프트의 2.7GW 셰브론 전용 발전소 환경허가" />
+  <meta property="og:url" content="https://ywmoon.github.io/article/2026-12-18-deepdive-pjm-grid-curtailment-dedicated-gas-generation/" />
+  <meta property="og:image" content="https://ywmoon.github.io/assets/avatar.jpg" />
+  <meta property="og:site_name" content="Datacenter InfraOps &amp; Cloud Industry Notes" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="[테크 딥다이브] PJM 순환정전 경고와 강제 백업전원 전환: 기가와트급 AI 데이터센터의 전용 발전 아키텍처와 전력 계통 거버넌스 분석" />
+  <meta name="twitter:description" content="핵심 요약: 미국 최대 전력망 운영기관 PJM이 AI 데이터센터 수요 급증에 따른 2027년 여름 순환정전 가능성을 경고하며 신규 데이터센터의 강제 백업전원 전환 권한을 요구하고 나섰다. 공공 전력망의 수용 한계가 임계점에 도달하면서, 메타의 5.2GW(150억 달러) 전액 부담 전용 가스발전소 승인과 마이크로소프트의 2.7GW 셰브론 전용 발전소 환경허가" />
+  <meta name="twitter:image" content="https://ywmoon.github.io/assets/avatar.jpg" />
+  <!-- Structured Data: Google Schema.org (Article) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "[테크 딥다이브] PJM 순환정전 경고와 강제 백업전원 전환: 기가와트급 AI 데이터센터의 전용 발전 아키텍처와 전력 계통 거버넌스 분석",
+  "description": "핵심 요약: 미국 최대 전력망 운영기관 PJM이 AI 데이터센터 수요 급증에 따른 2027년 여름 순환정전 가능성을 경고하며 신규 데이터센터의 강제 백업전원 전환 권한을 요구하고 나섰다. 공공 전력망의 수용 한계가 임계점에 도달하면서, 메타의 5.2GW(150억 달러) 전액 부담 전용 가스발전소 승인과 마이크로소프트의 2.7GW 셰브론 전용 발전소 환경허가",
+  "datePublished": "2026-12-18T05:45:00+09:00",
+  "dateModified": "2026-12-18 05:42:00+09:00",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ywmoon.github.io/article/2026-12-18-deepdive-pjm-grid-curtailment-dedicated-gas-generation/"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "James Moon (문연욱)",
+    "jobTitle": "AWS Data Center Engineering Operations Cluster Manager",
+    "url": "https://www.linkedin.com/in/ywmoon"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "James Moon",
+    "url": "https://ywmoon.github.io",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ywmoon.github.io/assets/avatar.jpg"
+    }
+  },
+  "image": "https://ywmoon.github.io/assets/avatar.jpg",
+  "keywords": "테크딥다이브, 전력계통, PJM, 전용발전소, AI데이터센터"
+}
+  </script>
+  <!-- Instant redirect for real users -->
+  <meta http-equiv="refresh" content="0; url=https://ywmoon.github.io/#article/2026-12-18-deepdive-pjm-grid-curtailment-dedicated-gas-generation" />
+  <script>window.location.replace('https://ywmoon.github.io/#article/2026-12-18-deepdive-pjm-grid-curtailment-dedicated-gas-generation');</script>
+</head>
+<body></body>
+</html>
