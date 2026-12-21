@@ -1,5 +1,117 @@
 [
   {
+    "id": "2026-12-22-daily-infraops-briefing",
+    "title": "[2026.12.22] 글로벌 인프라 브리핑: 아마존 960MW SMR·1.87GW 원전 장기계약 & 美 'GPU 킬스위치' 규제 예고",
+    "date": "2026-12-22",
+    "time": "05:45",
+    "updated": "2026-12-22 05:41",
+    "category": "Daily Briefing",
+    "labels": [
+      "AWS",
+      "클라우드",
+      "데이터센터",
+      "AI인프라",
+      "인프라동향"
+    ],
+    "summary": "원전·SMR 장기계약의 현실화: 아마존이 펜실베이니아 비버밸리 원전의 기존 용량 1.872GW 전력구매계약(PPA)과 엑스에너지 Xe-100 SMR 12기(960MW) 증설 협력을 확정하며, 42억 달러 규모 투자를 집행합니다. 국내 원전 밸류체인(DL이앤씨·두산에너빌리티)의 북미 참여 기대감도 함께 커지고 있습니다. 자본 조달 확대와 고차입 리스크의 분화",
+    "char_count": 6804,
+    "read_time": 9,
+    "status": "published",
+    "content_file": "data/posts/2026-12-22-daily-infraops-briefing.md"
+  },
+  {
+    "id": "2026-12-22-deepdive-gpu-killswitch-location-verification",
+    "title": "[테크 딥다이브] GPU 킬스위치와 하드웨어 위치 검증 메커니즘: 클라우드 보안·복원력 아키텍처의 새 변수",
+    "date": "2026-12-22",
+    "time": "05:44",
+    "updated": "2026-12-22 05:41",
+    "category": "Tech Deep Dive",
+    "labels": [
+      "테크딥다이브",
+      "GPU킬스위치",
+      "하드웨어보안",
+      "클라우드복원력",
+      "데이터센터"
+    ],
+    "summary": "미국 상무부가 첨단 인공지능(AI) 반도체의 중국 우회 반입을 차단하기 위해 칩 소프트웨어에 위치 추적과 원격 작동 중단(Bricking) 기능을 탑재하도록 의무화하는 이른바 ‘GPU 킬스위치’ 규칙을 향후 한 달 내 발표하겠다고 예고했다. 하워드 러트닉 미 상무장관이 상원 은행위원회 청문회에서 직접 언급한 이 조치는 기존 무역 규제의 집행 방식이 근본적으",
+    "char_count": 6729,
+    "read_time": 9,
+    "status": "published",
+    "content_file": "data/posts/2026-12-22-deepdive-gpu-killswitch-location-verification.md"
+  },
+  {
+    "id": "2026-12-22-10min-tech-podcast",
+    "title": "[2026.12.22] [10-Min English Podcast] Nuclear Baseload Deals, GPU Kill-Switch Rules, and Grid Realities",
+    "date": "2026-12-22",
+    "time": "05:43",
+    "updated": "2026-12-22 05:41",
+    "category": "Podcast",
+    "labels": [
+      "EnglishPodcast",
+      "TechEnglish",
+      "비즈니스영어",
+      "AWS",
+      "AI인프라",
+      "데이터센터",
+      "원전SMR"
+    ],
+    "summary": "오늘의 10분 심층 팟캐스트는 아마존·비스트라·엑스에너지의 960MW SMR 확장 및 42억 달러 원전 투자, 텍사스 15년 85% 수요 유지 의무화, 블랙스톤의 AWS 합작사 50억 달러 인수와 엔스케일 공사 중단 등 자본 양극화, 트레인·삼성전자·카먼의 냉각 M&A 및 기가컴퓨팅 컨테이너형 개조, 미 상무부 GPU 킬스위치 규제와 한국 우회경로 지목,",
+    "char_count": 13186,
+    "read_time": 12,
+    "status": "published",
+    "content_file": "data/posts/2026-12-22-10min-tech-podcast.md"
+  },
+  {
+    "id": "2026-12-22-glossary-gpu-kill-switch",
+    "title": "[인프라 용어사전] GPU 킬스위치 (GPU Kill Switch) - 위치 추적과 원격 비활성화로 바뀌는 AI 인프라 보안·컴플라이언스",
+    "date": "2026-12-22",
+    "time": "05:42",
+    "updated": "2026-12-22 05:41",
+    "category": "Terminology",
+    "labels": [
+      "인프라용어사전",
+      "IT백과사전",
+      "GPU킬스위치",
+      "AWS",
+      "데이터센터"
+    ],
+    "summary": "1일 1 IT 인프라 용어사전 · 클라우드 / 보안 거버넌스 GPU 킬스위치 (GPU Kill Switch) 하드웨어 기반 위치 검증 및 원격 비활성화 (Location Verification & Remote Deactivation) GPU 킬스위치(GPU Kill Switch) 는 고성능 AI 가속기(GPU)의 물리적 위치가 허가된 국가·데이터센터 범위를",
+    "char_count": 3400,
+    "read_time": 5,
+    "status": "published",
+    "content_file": "data/posts/2026-12-22-glossary-gpu-kill-switch.md"
+  },
+  {
+    "id": "2026-12-22-dc-infraops-trends-report",
+    "title": "DC InfraOps Trends - 2026년 12월 22일",
+    "date": "2026-12-22",
+    "time": "05:41",
+    "updated": "2026-12-22 05:41",
+    "category": "Newsletter",
+    "labels": [
+      "AWS",
+      "데이터센터",
+      "클라우드",
+      "AI인프라",
+      "DC-Trends",
+      "Daily-Newsletter",
+      "SMR",
+      "원전",
+      "엔비디아",
+      "액체냉각",
+      "전력망",
+      "마이크로소프트",
+      "구글",
+      "오라클",
+      "신재생에너지"
+    ],
+    "summary": "Datacenter & Cloud Industry InfraOps Daily (2-Column) 1. 원전·SMR 장기계약 본격화와 북미 전력·인력 확보전 | 북미 전력망 병목이 심화되는 가운데 빅테크의 원자력 기저전원 확보가 타당성 검토 단계를 넘어 대규모 장기 계약으로 구체화됨. 펜실베이니아 비버밸리 원전 SMR 확장을 추진하던 아마존은 비스... ͏",
+    "char_count": 51262,
+    "read_time": 47,
+    "status": "published",
+    "content_file": "data/posts/2026-12-22-dc-infraops-trends-report.md"
+  },
+  {
     "id": "2026-12-21-daily-infraops-briefing",
     "title": "[2026.12.21] 글로벌 인프라 브리핑: 새만금 10조·당진 300MW 착공과 직류 전력망 확산 & 엔비디아 GPU 임대 과금 전환",
     "date": "2026-12-21",
