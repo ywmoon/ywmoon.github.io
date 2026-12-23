@@ -1,5 +1,117 @@
 [
   {
+    "id": "2026-12-24-daily-infraops-briefing",
+    "title": "[2026.12.24] 글로벌 인프라 브리핑: 북미 PJM 전력망 16.3GW 부족과 규제 전환 & 빅테크 세제 혜택 포기·국내 AI 인프라 보안 점검",
+    "date": "2026-12-24",
+    "time": "06:33",
+    "updated": "2026-12-24 06:29",
+    "category": "Daily Briefing",
+    "labels": [
+      "데이터센터",
+      "AI인프라",
+      "전력망",
+      "클라우드보안",
+      "인프라동향"
+    ],
+    "summary": "북미 전력망 공급 부족 현실화: 미국 최대 전력망 PJM이 2029년 목표치 대비 16.3GW(원전 약 16기분) 공급 부족을 기록하며, 독립 감시기구가 신규 데이터센터 계통 연결 즉각 중단을 공식 촉구했습니다. 계통 비용 내재화 및 규제 법제화: 위스콘신 전력사의 마이크로소프트(MS) 송전 보강비 직접 청구와 오하이오주 전용 요금제 2종이 연이어 승인되며",
+    "char_count": 6067,
+    "read_time": 8,
+    "status": "published",
+    "content_file": "data/posts/2026-12-24-daily-infraops-briefing.md"
+  },
+  {
+    "id": "2026-12-24-deepdive-ai-factory-capex-intensity-site-governance",
+    "title": "[테크 딥다이브] MW당 4,350만 달러 AI 팩토리의 자본 집약도와 북미·한국 데이터센터 입지·규제 거버넌스 전환",
+    "date": "2026-12-24",
+    "time": "06:32",
+    "updated": "2026-12-24 06:29",
+    "category": "Tech Deep Dive",
+    "labels": [
+      "테크딥다이브",
+      "AI데이터센터",
+      "입지전략",
+      "코어위브",
+      "인프라규제"
+    ],
+    "summary": "핵심 요약 코어위브의 미시시피 140MW·61억 달러 투자와 인디애나주 세인트조셉 카운티 130억 달러 캠퍼스 제안은 AI 데이터센터가 전통적 부동산·설비 중심 인프라에서 MW당 4,350만 달러 이상이 투입되는 초고밀도 컴퓨팅 팩토리로 변모했음을 보여준다. 반면 상시 고용은 140MW 기준 40명 수준에 머무는 자본·고용 비대칭성이 심화되면서, 북미에서는",
+    "char_count": 6710,
+    "read_time": 9,
+    "status": "published",
+    "content_file": "data/posts/2026-12-24-deepdive-ai-factory-capex-intensity-site-governance.md"
+  },
+  {
+    "id": "2026-12-24-10min-tech-podcast",
+    "title": "[2026.12.24] [10-Min English Podcast] PJM 16.3GW Shortfall, Tax Break Forfeitures, CXL Memory Fabrics & Korea's AI Buildout",
+    "date": "2026-12-24",
+    "time": "06:31",
+    "updated": "2026-12-24 06:29",
+    "category": "Podcast",
+    "labels": [
+      "EnglishPodcast",
+      "TechEnglish",
+      "비즈니스영어",
+      "AWS",
+      "AI인프라",
+      "데이터센터",
+      "액체냉각"
+    ],
+    "summary": "오늘의 10분 심층 팟캐스트는 북미 PJM 전력망의 2029년 16.3GW 공급 부족 경고와 계통 비용 직접 청구 전환, 구글·마이크로소프트의 세제 혜택 자진 반납 및 오라클의 6억 달러 지역 환원책, 텍사스·캐나다·남미·일본·내몽골을 아우르는 글로벌 거점 분산과 송변전 병목을 다룹니다. 아울러 ST마이크로-AWS 광인터커넥트 계약, 파네시아-AMD CXL",
+    "char_count": 12977,
+    "read_time": 12,
+    "status": "published",
+    "content_file": "data/posts/2026-12-24-10min-tech-podcast.md"
+  },
+  {
+    "id": "2026-12-24-glossary-large-load-tariff",
+    "title": "[인프라 용어사전] 대규모 부하 요금제 (Large Load Tariff) - AI 데이터센터의 계통 보강 비용을 분리하는 전력 요금 규격",
+    "date": "2026-12-24",
+    "time": "06:30",
+    "updated": "2026-12-24 06:29",
+    "category": "Terminology",
+    "labels": [
+      "인프라용어사전",
+      "IT백과사전",
+      "대규모부하요금제",
+      "데이터센터",
+      "전력망"
+    ],
+    "summary": "인프라운영 | 전력 규제 및 데이터센터 비용 구조 수십~수백 MW 단위의 전력을 상시 소비하는 하이퍼스케일 및 AI 데이터센터가 기존 산업용 전력망에 연결될 때 발생하는 송·배전 설비 증설 비용과 수요 변동 리스크를 일반 소비자와 분리해 부과하는 전용 전기요금 체계입니다. 대규모 부하 요금제(Large Load Tariff)는 전력회사와 주(State) 공",
+    "char_count": 3623,
+    "read_time": 5,
+    "status": "published",
+    "content_file": "data/posts/2026-12-24-glossary-large-load-tariff.md"
+  },
+  {
+    "id": "2026-12-24-dc-infraops-trends-report",
+    "title": "DC InfraOps Trends - 2026년 12월 24일",
+    "date": "2026-12-24",
+    "time": "06:29",
+    "updated": "2026-12-24 06:29",
+    "category": "Newsletter",
+    "labels": [
+      "AWS",
+      "데이터센터",
+      "클라우드",
+      "AI인프라",
+      "DC-Trends",
+      "Daily-Newsletter",
+      "SMR",
+      "원전",
+      "엔비디아",
+      "액체냉각",
+      "전력망",
+      "마이크로소프트",
+      "구글",
+      "오라클",
+      "신재생에너지"
+    ],
+    "summary": "Datacenter & Cloud Industry InfraOps Daily (2-Column) 1. 북미 전력망 16.3GW 부족과 계통 규제 전환 | 전일 내년 여름 6,500MW 부족과 순환정전 위험이 경고된 북미 최대 전력망 PJM이 이번에는 2029년 목표치 대비 16.3GW 공급 부족을 기록하며 전력난 우려가 한층 확대됨 . 아마존과 ... ͏",
+    "char_count": 42532,
+    "read_time": 39,
+    "status": "published",
+    "content_file": "data/posts/2026-12-24-dc-infraops-trends-report.md"
+  },
+  {
     "id": "2026-12-23-daily-infraops-briefing",
     "title": "[2026.12.23] 글로벌 인프라 브리핑: 북미 전력망 6,500MW 부족 경고 & 미·일 대중국 데이터센터 원격접속 차단",
     "date": "2026-12-23",

@@ -5,8 +5,48 @@
     <link>https://ywmoon.github.io</link>
     <description>글로벌 AI 데이터센터 전력망, 냉각, 클라우드 인프라 엔지니어링 데일리 트렌드</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 05:42:16 -0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:29:14 -0000</lastBuildDate>
     <atom:link href="https://ywmoon.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[2026.12.24] 글로벌 인프라 브리핑: 북미 PJM 전력망 16.3GW 부족과 규제 전환 &amp; 빅테크 세제 혜택 포기·국내 AI 인프라 보안 점검</title>
+      <link>https://ywmoon.github.io/article/2026-12-24-daily-infraops-briefing/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-24-daily-infraops-briefing/</guid>
+      <pubDate>Thu, 24 Dec 2026 06:33:00 +0900</pubDate>
+      <category>Daily Briefing</category>
+      <description>북미 전력망 공급 부족 현실화: 미국 최대 전력망 PJM이 2029년 목표치 대비 16.3GW(원전 약 16기분) 공급 부족을 기록하며, 독립 감시기구가 신규 데이터센터 계통 연결 즉각 중단을 공식 촉구했습니다. 계통 비용 내재화 및 규제 법제화: 위스콘신 전력사의 마이크로소프트(MS) 송전 보강비 직접 청구와 오하이오주 전용 요금제 2종이 연이어 승인되며</description>
+    </item>
+    <item>
+      <title>[테크 딥다이브] MW당 4,350만 달러 AI 팩토리의 자본 집약도와 북미·한국 데이터센터 입지·규제 거버넌스 전환</title>
+      <link>https://ywmoon.github.io/article/2026-12-24-deepdive-ai-factory-capex-intensity-site-governance/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-24-deepdive-ai-factory-capex-intensity-site-governance/</guid>
+      <pubDate>Thu, 24 Dec 2026 06:32:00 +0900</pubDate>
+      <category>Tech Deep Dive</category>
+      <description>핵심 요약 코어위브의 미시시피 140MW·61억 달러 투자와 인디애나주 세인트조셉 카운티 130억 달러 캠퍼스 제안은 AI 데이터센터가 전통적 부동산·설비 중심 인프라에서 MW당 4,350만 달러 이상이 투입되는 초고밀도 컴퓨팅 팩토리로 변모했음을 보여준다. 반면 상시 고용은 140MW 기준 40명 수준에 머무는 자본·고용 비대칭성이 심화되면서, 북미에서는</description>
+    </item>
+    <item>
+      <title>[2026.12.24] [10-Min English Podcast] PJM 16.3GW Shortfall, Tax Break Forfeitures, CXL Memory Fabrics &amp; Korea's AI Buildout</title>
+      <link>https://ywmoon.github.io/article/2026-12-24-10min-tech-podcast/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-24-10min-tech-podcast/</guid>
+      <pubDate>Thu, 24 Dec 2026 06:31:00 +0900</pubDate>
+      <category>Podcast</category>
+      <description>오늘의 10분 심층 팟캐스트는 북미 PJM 전력망의 2029년 16.3GW 공급 부족 경고와 계통 비용 직접 청구 전환, 구글·마이크로소프트의 세제 혜택 자진 반납 및 오라클의 6억 달러 지역 환원책, 텍사스·캐나다·남미·일본·내몽골을 아우르는 글로벌 거점 분산과 송변전 병목을 다룹니다. 아울러 ST마이크로-AWS 광인터커넥트 계약, 파네시아-AMD CXL</description>
+    </item>
+    <item>
+      <title>[인프라 용어사전] 대규모 부하 요금제 (Large Load Tariff) - AI 데이터센터의 계통 보강 비용을 분리하는 전력 요금 규격</title>
+      <link>https://ywmoon.github.io/article/2026-12-24-glossary-large-load-tariff/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-24-glossary-large-load-tariff/</guid>
+      <pubDate>Thu, 24 Dec 2026 06:30:00 +0900</pubDate>
+      <category>Terminology</category>
+      <description>인프라운영 | 전력 규제 및 데이터센터 비용 구조 수십~수백 MW 단위의 전력을 상시 소비하는 하이퍼스케일 및 AI 데이터센터가 기존 산업용 전력망에 연결될 때 발생하는 송·배전 설비 증설 비용과 수요 변동 리스크를 일반 소비자와 분리해 부과하는 전용 전기요금 체계입니다. 대규모 부하 요금제(Large Load Tariff)는 전력회사와 주(State) 공</description>
+    </item>
+    <item>
+      <title>DC InfraOps Trends - 2026년 12월 24일</title>
+      <link>https://ywmoon.github.io/article/2026-12-24-dc-infraops-trends-report/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-24-dc-infraops-trends-report/</guid>
+      <pubDate>Thu, 24 Dec 2026 06:29:00 +0900</pubDate>
+      <category>Newsletter</category>
+      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 북미 전력망 16.3GW 부족과 계통 규제 전환 | 전일 내년 여름 6,500MW 부족과 순환정전 위험이 경고된 북미 최대 전력망 PJM이 이번에는 2029년 목표치 대비 16.3GW 공급 부족을 기록하며 전력난 우려가 한층 확대됨 . 아마존과 ... ͏</description>
+    </item>
     <item>
       <title>[2026.12.23] 글로벌 인프라 브리핑: 북미 전력망 6,500MW 부족 경고 &amp; 미·일 대중국 데이터센터 원격접속 차단</title>
       <link>https://ywmoon.github.io/article/2026-12-23-daily-infraops-briefing/</link>
@@ -1166,46 +1206,6 @@
       <pubDate>Mon, 16 Nov 2026 05:43:00 +0900</pubDate>
       <category>Terminology</category>
       <description>데이터센터 폐열 재활용(Data Center Waste Heat Reuse) 은 서버, 스토리지, 네트워크 장비 및 전력 변환 설비가 가동되면서 방출하는 열에너지를 대기 중으로 단순 방출하지 않고, 열교환기와 히트 펌프 등을 통해 회수하여 외부 시설의 난방, 온수 공급, 산업 공정에 재공급하는 열 관리 아키텍처다. 비유하자면 대형 제철소나 발전소에서 발생하</description>
-    </item>
-    <item>
-      <title>DC InfraOps Trends - 2026년 11월 16일</title>
-      <link>https://ywmoon.github.io/article/2026-11-16-dc-infraops-trends-report/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-16-dc-infraops-trends-report/</guid>
-      <pubDate>Mon, 16 Nov 2026 05:42:00 +0900</pubDate>
-      <category>Newsletter</category>
-      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 연준의 6,800억 달러 순환금융 경고와 네비우스 400억 달러 투자 리스크 및 구글·아마존 메가 캠퍼스 착공 | 인공지능(AI) 데이터센터 확장을 뒷받침하는 천문학적 자본 조달 구조에 대해 금융당국의 거시 건전성 경고가 제기된 가운데, 네오클라... ͏</description>
-    </item>
-    <item>
-      <title>[2026.11.13] 글로벌 인프라 브리핑: 스페이스X 740억 달러 자가발전 확장 &amp; 네이버 2조 원 GPU 클러스터 수주 및 고밀도 열관리 전환</title>
-      <link>https://ywmoon.github.io/article/2026-11-13-daily-infraops-briefing/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-13-daily-infraops-briefing/</guid>
-      <pubDate>Fri, 13 Nov 2026 06:53:00 +0900</pubDate>
-      <category>Daily Briefing</category>
-      <description>초대형 AI 캠퍼스 자금·전력 실행력 분화: 스페이스X가 텍사스(240억 달러·748MW 자가발전)와 애리조나(500억 달러)에 총 740억 달러(약 98.86조 원) 이상을 투입하는 반면, 소프트뱅크는 13GW 규모 가스터빈 주문을 취소하며 37억 달러의 위약금 손실을 기록했습니다. 전력망 10배 병목과 설비 슈퍼사이클: 미국 데이터센터 전력 수요(연 1</description>
-    </item>
-    <item>
-      <title>[테크 딥다이브] 스페이스X 740억 달러 확장과 소프트뱅크 13GW 터빈 취소로 본 AI 데이터센터 가스터빈 발전 아키텍처와 공급망 리스크</title>
-      <link>https://ywmoon.github.io/article/2026-11-13-deepdive-ai-datacenter-gasturbine-power-supplychain/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-13-deepdive-ai-datacenter-gasturbine-power-supplychain/</guid>
-      <pubDate>Fri, 13 Nov 2026 06:52:00 +0900</pubDate>
-      <category>Tech Deep Dive</category>
-      <description>DEEP DIVE COLUMN · POWER &amp; INFRASTRUCTURE ECONOMICS 미국 내 데이터센터 개발 계획 430GW 중 실착공 물량이 80GW에 머무는 가운데, 35기 소형 가스터빈 클러스터로 748MW 자가발전소를 짓는 스페이스X와 13GW 가스터빈 선주문을 취소하며 37억 달러 매몰 손실을 기록한 소프트뱅크의 대비를 통해 온사이트 발전</description>
-    </item>
-    <item>
-      <title>[2026.11.13] [10-Min English Podcast] SpaceX's $74B Compute Buildout, SoftBank's 13GW Turbine Cancellation, and Nvidia's Leadership Shock</title>
-      <link>https://ywmoon.github.io/article/2026-11-13-10min-tech-podcast/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-13-10min-tech-podcast/</guid>
-      <pubDate>Fri, 13 Nov 2026 06:51:00 +0900</pubDate>
-      <category>Podcast</category>
-      <description>오늘의 10분 심층 팟캐스트는 스페이스X의 740억 달러 메가 데이터센터 확장과 소프트뱅크의 13GW 가스터빈 주문 취소에 따른 37억 달러 매몰 비용, 지멘스 에너지의 150억 유로 수주와 미국 전력망 병목 현상, 엔비디아 젠슨 황 CEO 사임 파장 및 슈나이더 일렉트릭의 3.5MW 하이브리드 냉각 혁신, 네이버의 2조 원 규모 북미 AI 연산 수출과 메</description>
-    </item>
-    <item>
-      <title>[인프라 용어사전] CSB (클라우드 서비스 브로커리지) - 복잡한 멀티 클라우드와 공공 조달을 연결하는 통합 중개 아키텍처</title>
-      <link>https://ywmoon.github.io/article/2026-11-13-glossary-cloud-service-brokerage/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-13-glossary-cloud-service-brokerage/</guid>
-      <pubDate>Fri, 13 Nov 2026 06:50:00 +0900</pubDate>
-      <category>Terminology</category>
-      <description>1일 1 IT 인프라 용어사전 · CLOUD ARCHITECTURE 이기종 클라우드 서비스 제공자(CSP)와 수요 기관 사이에서 API 통합, 보안 규정 준수, 빌링 최적화 및 카탈로그 프로비저닝을 중개하는 클라우드 아키텍처 및 기술 플랫폼 계층 해외 직구로 수백 개의 부품을 각기 다른 국가의 제조사에서 직접 구매하려면 통관 절차, 현지 통화 결제, 규격</description>
     </item>
   </channel>
 </rss>
