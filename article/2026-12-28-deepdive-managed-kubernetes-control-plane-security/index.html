@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>[테크 딥다이브] 관리형 쿠버네티스 제어 평면 침해와 인증키 유출: 공공·금융 클라우드 격리 및 복원력 아키텍처 재설계</title>
+  <meta name="description" content="핵심 요약: 국내외 주요 클라우드 환경에서 관리형 쿠버네티스(NKS) 인증키 유출, MSP 파트너 경유 다중 테넌시 침해, 무단 접속에 따른 데이터 영구 손실 및 대규모 스토리지 장애가 연쇄적으로 발생했다. 본 분석은 공유 제어 평면과 정적 인증키 중심의 기존 클라우드 보안 구조가 지닌 공학적 한계를 해부하고, 단기 수명 자격 증명, 셀 기반 제어 평면 격" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://ywmoon.github.io/article/2026-12-28-deepdive-managed-kubernetes-control-plane-security/" />
+  <!-- OpenGraph -->
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="[테크 딥다이브] 관리형 쿠버네티스 제어 평면 침해와 인증키 유출: 공공·금융 클라우드 격리 및 복원력 아키텍처 재설계" />
+  <meta property="og:description" content="핵심 요약: 국내외 주요 클라우드 환경에서 관리형 쿠버네티스(NKS) 인증키 유출, MSP 파트너 경유 다중 테넌시 침해, 무단 접속에 따른 데이터 영구 손실 및 대규모 스토리지 장애가 연쇄적으로 발생했다. 본 분석은 공유 제어 평면과 정적 인증키 중심의 기존 클라우드 보안 구조가 지닌 공학적 한계를 해부하고, 단기 수명 자격 증명, 셀 기반 제어 평면 격" />
+  <meta property="og:url" content="https://ywmoon.github.io/article/2026-12-28-deepdive-managed-kubernetes-control-plane-security/" />
+  <meta property="og:image" content="https://ywmoon.github.io/assets/avatar.jpg" />
+  <meta property="og:site_name" content="Datacenter InfraOps &amp; Cloud Industry Notes" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="[테크 딥다이브] 관리형 쿠버네티스 제어 평면 침해와 인증키 유출: 공공·금융 클라우드 격리 및 복원력 아키텍처 재설계" />
+  <meta name="twitter:description" content="핵심 요약: 국내외 주요 클라우드 환경에서 관리형 쿠버네티스(NKS) 인증키 유출, MSP 파트너 경유 다중 테넌시 침해, 무단 접속에 따른 데이터 영구 손실 및 대규모 스토리지 장애가 연쇄적으로 발생했다. 본 분석은 공유 제어 평면과 정적 인증키 중심의 기존 클라우드 보안 구조가 지닌 공학적 한계를 해부하고, 단기 수명 자격 증명, 셀 기반 제어 평면 격" />
+  <meta name="twitter:image" content="https://ywmoon.github.io/assets/avatar.jpg" />
+  <!-- Structured Data: Google Schema.org (Article) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "[테크 딥다이브] 관리형 쿠버네티스 제어 평면 침해와 인증키 유출: 공공·금융 클라우드 격리 및 복원력 아키텍처 재설계",
+  "description": "핵심 요약: 국내외 주요 클라우드 환경에서 관리형 쿠버네티스(NKS) 인증키 유출, MSP 파트너 경유 다중 테넌시 침해, 무단 접속에 따른 데이터 영구 손실 및 대규모 스토리지 장애가 연쇄적으로 발생했다. 본 분석은 공유 제어 평면과 정적 인증키 중심의 기존 클라우드 보안 구조가 지닌 공학적 한계를 해부하고, 단기 수명 자격 증명, 셀 기반 제어 평면 격",
+  "datePublished": "2026-12-28T05:45:00+09:00",
+  "dateModified": "2026-12-28 05:42:00+09:00",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ywmoon.github.io/article/2026-12-28-deepdive-managed-kubernetes-control-plane-security/"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "James Moon (문연욱)",
+    "jobTitle": "AWS Data Center Engineering Operations Cluster Manager",
+    "url": "https://www.linkedin.com/in/ywmoon"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "James Moon",
+    "url": "https://ywmoon.github.io",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://ywmoon.github.io/assets/avatar.jpg"
+    }
+  },
+  "image": "https://ywmoon.github.io/assets/avatar.jpg",
+  "keywords": "테크딥다이브, 클라우드보안, 쿠버네티스, 인증키격리, 데이터센터"
+}
+  </script>
+  <!-- Instant redirect for real users -->
+  <meta http-equiv="refresh" content="0; url=https://ywmoon.github.io/#article/2026-12-28-deepdive-managed-kubernetes-control-plane-security" />
+  <script>window.location.replace('https://ywmoon.github.io/#article/2026-12-28-deepdive-managed-kubernetes-control-plane-security');</script>
+</head>
+<body></body>
+</html>
