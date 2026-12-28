@@ -5,8 +5,48 @@
     <link>https://ywmoon.github.io</link>
     <description>글로벌 AI 데이터센터 전력망, 냉각, 클라우드 인프라 엔지니어링 데일리 트렌드</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 05:42:26 -0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:17:38 -0000</lastBuildDate>
     <atom:link href="https://ywmoon.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[2026.12.29] 글로벌 인프라 브리핑: K-클라우드 연쇄 침해 및 책임론 확산 &amp; 춘천·장성 대형 AIDC 투자 가속</title>
+      <link>https://ywmoon.github.io/article/2026-12-29-daily-infraops-briefing/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-29-daily-infraops-briefing/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:21:00 +0900</pubDate>
+      <category>Daily Briefing</category>
+      <description>2026년 12월 29일 글로벌 및 국내 IT 인프라 시장은 클라우드 보안 신뢰성 위기와 책임 분담 체계 재검토 , 비수도권·금융권 AI 데이터센터(AIDC) 실물 투자 가속 , 그리고 빅테크의 자본 조달 양극화와 전력망 병목 대응 이 교차하는 국면에 놓여 있습니다. 본 리포트는 당일 주요 보도와 원문 데이터를 기반으로 아키텍처, 재무, 에너지, 규제 측면</description>
+    </item>
+    <item>
+      <title>[테크 딥다이브] 240MW 수열에너지 AI 데이터센터의 1차측 열교환 아키텍처와 공랭·액체 하이브리드 냉각 경제성 분석</title>
+      <link>https://ywmoon.github.io/article/2026-12-29-deepdive-hydrothermal-240mw-aidc-hybrid-cooling/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-29-deepdive-hydrothermal-240mw-aidc-hybrid-cooling/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:20:00 +0900</pubDate>
+      <category>Tech Deep Dive</category>
+      <description>EXECUTIVE SUMMARY 대규모 AI 데이터센터의 열관리 병목이 서버 랙 내부의 냉각 방식을 넘어, 수백 메가와트(MW) 규모의 폐열을 외부로 최종 방출하는 1차측 열원 인프라로 이동하고 있다. 춘천 수열에너지 융복합클러스터의 240MW급 AI 데이터센터(총사업비 약 4조 원) 사업계획 통과와 북미 대형 시설의 공랭·액체냉각 통합 발주 사례를 중심으</description>
+    </item>
+    <item>
+      <title>[2026.12.29] [10-Min English Podcast] K-Cloud Breaches, $1.4T CapEx Cash Gaps, SMR Pivots, and Record $450M Cooling Orders</title>
+      <link>https://ywmoon.github.io/article/2026-12-29-10min-tech-podcast/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-29-10min-tech-podcast/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:19:00 +0900</pubDate>
+      <category>Podcast</category>
+      <description>오늘의 10분 심층 팟캐스트는 카카오클라우드 해킹 확산과 공급사 책임 강화, 케이뱅크·장성·춘천 등 국내 AI 데이터센터 투자 가속, 빅테크 현금흐름 양극화와 2027년 1.4조 달러 설비투자 경고, 미국 전력망 비상 대응 및 SMR·태양광 기저전원 재편, 북미 인허가 급증과 모라토리엄·요금 규제, 문터스 4.5억 달러 냉각 수주와 글로벌 AI 팩토리·EU</description>
+    </item>
+    <item>
+      <title>[인프라 용어사전] 수열에너지 냉각 (Hydrothermal Energy Cooling) - 240MW AI 데이터센터의 냉방 전력을 낮추는 내수면 열원 활용 기술</title>
+      <link>https://ywmoon.github.io/article/2026-12-29-glossary-hydrothermal-energy-cooling/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-29-glossary-hydrothermal-energy-cooling/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:18:00 +0900</pubDate>
+      <category>Terminology</category>
+      <description>TECH GLOSSARY · 냉각 인프라 수열에너지 냉각 (Hydrothermal Energy Cooling) 하천수·댐 심층수·호수 등 내수면 수원의 연중 일정한 온도를 열원으로 활용해 데이터센터의 기계식 냉동기(Chiller) 가동 부담을 줄이는 친환경 열교환 냉각 아키텍처 수열에너지 냉각(Hydrothermal Energy Cooling) 은 강, 댐</description>
+    </item>
+    <item>
+      <title>DC InfraOps Trends - 2026년 12월 29일</title>
+      <link>https://ywmoon.github.io/article/2026-12-29-dc-infraops-trends-report/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-29-dc-infraops-trends-report/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:17:00 +0900</pubDate>
+      <category>Newsletter</category>
+      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 카카오클라우드까지 번진 K-클라우드 해킹과 책임론 | 국내 주요 클라우드 연쇄 해킹이 카카오클라우드까지 확산되며 공공·금융 인프라 전반의 신뢰성이 시험대에 오름. 카카오클라우드에서 관리자 계정이 탈취돼 사용자 개인정보와 접속 인증키가 유출됐으며,... ͏</description>
+    </item>
     <item>
       <title>[2026.12.28] 글로벌 인프라 브리핑: 네이버클라우드 등 보안 연쇄 침해 &amp; 뉴욕주 데이터센터 규제법 확정</title>
       <link>https://ywmoon.github.io/article/2026-12-28-daily-infraops-briefing/</link>
@@ -1166,46 +1206,6 @@
       <pubDate>Wed, 18 Nov 2026 05:42:00 +0900</pubDate>
       <category>Terminology</category>
       <description>오늘의 인프라 키워드: 광트랜시버 (Optical Transceiver / 광송수신기) · 카테고리: 네트워킹 광트랜시버(Optical Transceiver, 광송수신기) 는 데이터센터 내부의 스위치, 서버 네트워크 인터페이스 카드(NIC), AI 가속기 노드 사이에서 전기 신호(Electrical Signal)를 빛 신호(Optical Signal)로,</description>
-    </item>
-    <item>
-      <title>DC InfraOps Trends - 2026년 11월 18일</title>
-      <link>https://ywmoon.github.io/article/2026-11-18-dc-infraops-trends-report/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-18-dc-infraops-trends-report/</guid>
-      <pubDate>Wed, 18 Nov 2026 05:41:00 +0900</pubDate>
-      <category>Newsletter</category>
-      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 미 정부의 중국산 광송수신기 수입 금지 및 5개국 원격 접속 규제 확전과 앨리스 황 12조 원 공작 폭로·동남아 대출 중단 | 젠슨 황 전 엔비디아 최고경영자(CEO)의 사임 스캔들이 미·중 인공지능(AI) 인프라 공급망 전면전으로 비화하면서, ... ͏</description>
-    </item>
-    <item>
-      <title>[2026.11.17] 글로벌 인프라 브리핑: 블랙스톤-AWS 6.7조 원 세일앤리스백 &amp; SKT-효성중공업 GW급 전력 동맹</title>
-      <link>https://ywmoon.github.io/article/2026-11-17-daily-infraops-briefing/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-17-daily-infraops-briefing/</guid>
-      <pubDate>Tue, 17 Nov 2026 07:44:00 +0900</pubDate>
-      <category>Daily Briefing</category>
-      <description>2026년 11월 17일 글로벌 IT 및 데이터센터 인프라 시장은 대규모 설비투자(CapEx) 부담을 분산하기 위한 자본 구조 재편과 기가와트(GW)급 전력 설비 선점 경쟁이 동시에 전개되고 있습니다. 하이퍼스케일러들이 사모자본과 연계해 유동성을 확보하는 한편, 국내외 현장에서는 초고압 변전 설비와 직류 배전 기술 도입, 지역 사회 인허가 마찰, 클라우드</description>
-    </item>
-    <item>
-      <title>[테크 딥다이브] AWS·블랙스톤 50억 달러 합작법인으로 본 파워드 쉘(Powered Shell) 세일앤리스백 구조와 인프라 자산 분리 전략</title>
-      <link>https://ywmoon.github.io/article/2026-11-17-deepdive-aws-blackstone-powered-shell-sale-leaseback/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-17-deepdive-aws-blackstone-powered-shell-sale-leaseback/</guid>
-      <pubDate>Tue, 17 Nov 2026 07:43:00 +0900</pubDate>
-      <category>Tech Deep Dive</category>
-      <description>Next-Gen Infrastructure &amp; Capital Architecture 연간 수천억 달러에 달하는 하이퍼스케일 설비투자(CapEx) 병목 속에서 물리적 건축·수전 외피(Powered Shell)와 고밀도 IT·냉각 설비의 감가상각 주기를 분리하는 합작법인(JV) 기반 자본 유동화 메커니즘과 운영 통제권 설계 방식을 심층 분석한다. 글로벌 하이퍼</description>
-    </item>
-    <item>
-      <title>[2026.11.17] [10-Min English Podcast] Blackstone $5B AWS Sale-Leaseback, SKT-Hyosung 800V DC Alliance &amp; U.S. Remote Compute Rules</title>
-      <link>https://ywmoon.github.io/article/2026-11-17-10min-tech-podcast/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-17-10min-tech-podcast/</guid>
-      <pubDate>Tue, 17 Nov 2026 07:42:00 +0900</pubDate>
-      <category>Podcast</category>
-      <description>오늘의 10분 심층 팟캐스트는 블랙스톤(BXDC)의 50억 달러 규모 AWS 데이터센터 합작법인 세일앤리스백 인수와 오픈AI의 457MW AMD 클라우드 계약을 필두로 한 글로벌 CapEx 재편, SK텔레콤과 효성중공업의 기가와트급 345kV 변전·800V 직류배전 동맹 및 북미 전력·원전 수주 랠리, 미 상무부의 중국 클라우드 원격접속 허가제와 람다-엔비</description>
-    </item>
-    <item>
-      <title>[인프라 용어사전] 파워드 쉘 (Powered Shell) - 하이퍼스케일러의 AI 인프라 확장과 자본 효율화를 이끄는 데이터센터 구축 모델</title>
-      <link>https://ywmoon.github.io/article/2026-11-17-glossary-powered-shell-data-center/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-17-glossary-powered-shell-data-center/</guid>
-      <pubDate>Tue, 17 Nov 2026 07:41:00 +0900</pubDate>
-      <category>Terminology</category>
-      <description>파워드 쉘(Powered Shell) 은 데이터센터 건물 외벽(코어 앤 쉘)과 부지 내 대용량 전력 인입선·변전소·기초 상하수도 및 광통신 인입 배관 등 외부 기반 인프라까지만 완비해 공급하고, 내부의 무정전 전원장치(UPS), 냉각 설비, 서버 랙 등 핵심 IT·MEP(기계·전기·배관) 설비는 임차인(하이퍼스케일러 등)이 직접 구축하는 데이터센터 개발 및</description>
     </item>
   </channel>
 </rss>
