@@ -5,8 +5,48 @@
     <link>https://ywmoon.github.io</link>
     <description>글로벌 AI 데이터센터 전력망, 냉각, 클라우드 인프라 엔지니어링 데일리 트렌드</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:17:38 -0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:30:50 -0000</lastBuildDate>
     <atom:link href="https://ywmoon.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[2026.12.30] 글로벌 인프라 브리핑: 국내 변전소 113곳 확충과 계통 병목 &amp; 주요 클라우드 연쇄 침해 비상</title>
+      <link>https://ywmoon.github.io/article/2026-12-30-daily-infraops-briefing/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-30-daily-infraops-briefing/</guid>
+      <pubDate>Wed, 30 Dec 2026 06:34:00 +0900</pubDate>
+      <category>Daily Briefing</category>
+      <description>Daily InfraOps Digest | 2026년 12월 30일 | 글로벌 클라우드·데이터센터·전력 인프라 종합 분석 전력망 계통 연계 속도전: 정부와 한국전력공사가 2030년까지 154kV 변전소를 20곳에서 113곳으로 확충해 재생에너지 약 12.2GW를 추가 수용하는 계획을 내놓았습니다. 다만 통상 7년 반이 소요되는 변전소 건설 기간을 4년 내</description>
+    </item>
+    <item>
+      <title>[테크 딥다이브] 154kV 변전소 유연접속(50→60MW) 공학과 글로벌 AI 전력망 병목 해소 아키텍처</title>
+      <link>https://ywmoon.github.io/article/2026-12-30-deepdive-flexible-interconnection-154kv-substation/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-30-deepdive-flexible-interconnection-154kv-substation/</guid>
+      <pubDate>Wed, 30 Dec 2026 06:33:00 +0900</pubDate>
+      <category>Tech Deep Dive</category>
+      <description>POWER &amp; GRID INFRASTRUCTURE DEEP DIVE 발전 설비 총량보다 변전소 구축 속도와 계통 연계 효율이 AI 데이터센터 및 재생에너지 인프라의 성패를 가르는 국면에 진입했다. 국내 154kV 변전소 113곳 확충 및 유연접속 기준 상향과 일본·영국·인도의 전력망 보강 전략을 공학적·경제적 관점에서 교차 분석한다. 글로벌 클라우드 및 A</description>
+    </item>
+    <item>
+      <title>[2026.12.30] [10-Min English Podcast] Grid Bottlenecks, Cloud Breaches, and the $1 Trillion AI CapEx Cycle</title>
+      <link>https://ywmoon.github.io/article/2026-12-30-10min-tech-podcast/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-30-10min-tech-podcast/</guid>
+      <pubDate>Wed, 30 Dec 2026 06:32:00 +0900</pubDate>
+      <category>Podcast</category>
+      <description>오늘의 10분 심층 팟캐스트는 2026년 12월 30일 글로벌 및 국내 AI 데이터센터 인프라의 6대 핵심 이슈를 입체적으로 분석합니다. 국내 154kV 변전소 113곳 확충 계획과 일본·영국·인도의 전력망 병목 현황을 점검하고, 카카오클라우드·NHN클라우드 등 국내 연쇄 침해 사고와 마이크로소프트·시트릭스·구글 클라우드 보안 이슈를 짚습니다. 이어 블랙스</description>
+    </item>
+    <item>
+      <title>[인프라 용어사전] 유연접속 (Flexible Interconnection) - 변전소 증설 없이 전력망 병목을 넘는 동적 계통 연계</title>
+      <link>https://ywmoon.github.io/article/2026-12-30-glossary-flexible-interconnection/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-30-glossary-flexible-interconnection/</guid>
+      <pubDate>Wed, 30 Dec 2026 06:31:00 +0900</pubDate>
+      <category>Terminology</category>
+      <description>TECH GLOSSARY · 인프라운영 오늘자 변전소 확충 및 글로벌 계통 병목 이슈와 직결된 핵심 개념으로, 확정된 최대 용량 증설을 기다리지 않고 실시간 출력·부하 제어를 조건으로 전력망에 조기 연계하는 운영 방식 을 정리합니다. 비유로 이해하기: 기존 전력망 연계가 모든 차량이 언제나 시속 100km로 달릴 수 있도록 도로를 확장한 뒤에만 진입을 허용</description>
+    </item>
+    <item>
+      <title>DC InfraOps Trends - 2026년 12월 30일</title>
+      <link>https://ywmoon.github.io/article/2026-12-30-dc-infraops-trends-report/</link>
+      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-12-30-dc-infraops-trends-report/</guid>
+      <pubDate>Wed, 30 Dec 2026 06:30:00 +0900</pubDate>
+      <category>Newsletter</category>
+      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 국내 변전소 113곳 확충과 글로벌 전력망 병목 | 국내외 AI 인프라의 최대 병목으로 계통 연계 지연이 부각되면서 송배전 확충이 가속화됨. 정부와 한전은 2030년까지 154kV 변전소를 20곳에서 113곳으로 늘려 59곳 조기 준공·34곳 신... ͏</description>
+    </item>
     <item>
       <title>[2026.12.29] 글로벌 인프라 브리핑: K-클라우드 연쇄 침해 및 책임론 확산 &amp; 춘천·장성 대형 AIDC 투자 가속</title>
       <link>https://ywmoon.github.io/article/2026-12-29-daily-infraops-briefing/</link>
@@ -1166,46 +1206,6 @@
       <pubDate>Thu, 19 Nov 2026 05:43:00 +0900</pubDate>
       <category>Terminology</category>
       <description>BBU(Battery Backup Unit, 배터리 백업 유닛) 는 데이터센터의 별도 전기실이 아닌 IT 서버 랙(Rack) 내부에 직접 장착 되어, 정전이나 순간 전압 강하(Sag) 발생 시 수 밀리초(ms) 이내에 직류(DC) 전력을 서버와 AI 가속기에 공급하는 모듈형 비상 전원 하드웨어입니다. 건물 전체를 지키는 중앙 발전기나 대형 UPS가 도시의</description>
-    </item>
-    <item>
-      <title>DC InfraOps Trends - 2026년 11월 19일</title>
-      <link>https://ywmoon.github.io/article/2026-11-19-dc-infraops-trends-report/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-19-dc-infraops-trends-report/</guid>
-      <pubDate>Thu, 19 Nov 2026 05:42:00 +0900</pubDate>
-      <category>Newsletter</category>
-      <description>Datacenter &amp; Cloud Industry InfraOps Daily (2-Column) 1. 엔비디아 분기 매출 1,158억 달러 돌파·1,180억 달러 완공 조건부 보증 명문화와 빅테크 CapEx 총력전 | 젠슨 황 전 최고경영자(CEO) 사임 이후 처음 발표된 엔비디아의 3분기 실적에서 데이터센터 수요 폭발로 분기 매출이 사상 처음 ... ͏</description>
-    </item>
-    <item>
-      <title>[2026.11.18] 글로벌 인프라 브리핑: 미·중 광통신·클라우드 규제 전면전 &amp; 기가와트급 데이터센터 인허가 역풍</title>
-      <link>https://ywmoon.github.io/article/2026-11-18-daily-infraops-briefing/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-18-daily-infraops-briefing/</guid>
-      <pubDate>Wed, 18 Nov 2026 05:45:00 +0900</pubDate>
-      <category>Daily Briefing</category>
-      <description>오늘 글로벌 IT 인프라 시장은 미·중 간 인공지능(AI) 공급망 통제가 광통신 부품과 제3국 클라우드 원격 접속, 프로젝트 금융 조달까지 전방위로 확산하는 가운데, 미국과 유럽 각지에서 불거진 데이터센터 건설 반대 움직임이 기가와트(GW)급 설비투자 일정에 직접적인 변수를 던지고 있습니다. 동시에 대규모 전력 확보를 위한 원자력·분산에너지 협력과 개발 프</description>
-    </item>
-    <item>
-      <title>[테크 딥다이브] IaaS 연산 임계치 통제와 하이퍼스케일 클라우드 테넌트 거버넌스 아키텍처의 재편</title>
-      <link>https://ywmoon.github.io/article/2026-11-18-deepdive-cloud-compute-threshold-governance/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-18-deepdive-cloud-compute-threshold-governance/</guid>
-      <pubDate>Wed, 18 Nov 2026 05:44:00 +0900</pubDate>
-      <category>Tech Deep Dive</category>
-      <description>EXECUTIVE SUMMARY 인공지능(AI) 반도체 수출 통제의 초점이 물리적 하드웨어의 국경 이동에서 '클라우드 원격 접속을 통한 연산력(Compute Power) 임대'로 이동했다. 미국 상무부 산업안보국(BIS)이 제3국 데이터센터를 경유한 우회 접속을 차단하기 위해 특정 테넌트당 엔비디아 H100 약 750장 규모의 연산 제공 임계치를 설정하고</description>
-    </item>
-    <item>
-      <title>[2026.11.18] [10-Min English Podcast] US-China AI Hardware Curbs, Gigawatt Permitting Delays, and 800V DC Cooling Shifts</title>
-      <link>https://ywmoon.github.io/article/2026-11-18-10min-tech-podcast/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-18-10min-tech-podcast/</guid>
-      <pubDate>Wed, 18 Nov 2026 05:43:00 +0900</pubDate>
-      <category>Podcast</category>
-      <description>오늘의 10분 심층 팟캐스트는 미국의 중국산 광송수신기 수입 금지 및 동남아·브라질 AI 칩 원격 접속 규제와 말레이시아 틱톡 데이터센터 대출 중단 사태, 미국 중간선거 이후 오픈AI(14GW)·아마존(170억 달러)을 강타한 인허가 지연 및 모건스탠리의 2028년 파이프라인 20% 순연 경고, 블랙스톤의 50억 달러 세일앤리스백(Cap Rate 7%)이</description>
-    </item>
-    <item>
-      <title>[인프라 용어사전] 광트랜시버 (Optical Transceiver) - AI 데이터센터 초고속 인터커넥트의 혈관</title>
-      <link>https://ywmoon.github.io/article/2026-11-18-glossary-optical-transceiver/</link>
-      <guid isPermaLink="true">https://ywmoon.github.io/article/2026-11-18-glossary-optical-transceiver/</guid>
-      <pubDate>Wed, 18 Nov 2026 05:42:00 +0900</pubDate>
-      <category>Terminology</category>
-      <description>오늘의 인프라 키워드: 광트랜시버 (Optical Transceiver / 광송수신기) · 카테고리: 네트워킹 광트랜시버(Optical Transceiver, 광송수신기) 는 데이터센터 내부의 스위치, 서버 네트워크 인터페이스 카드(NIC), AI 가속기 노드 사이에서 전기 신호(Electrical Signal)를 빛 신호(Optical Signal)로,</description>
     </item>
   </channel>
 </rss>
